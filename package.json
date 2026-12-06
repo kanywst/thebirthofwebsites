@@ -30,7 +30,7 @@
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
     "happy-dom": "^21.0.4",
-    "simple-icons": "^16.38.1",
+    "simple-icons": "^16.39.0",
     "typescript": "^6.0.3",
     "vite": "^8.4.0",
     "vitest": "^5.1.2",
