@@ -8,7 +8,7 @@
 [![TypeScript](https://img.shields.io/badge/typescript-6.0-3178c6)](https://www.typescriptlang.org)
 [![pnpm](https://img.shields.io/badge/pnpm-10-f69220)](https://pnpm.io)
 
-From FORTRAN to Qwen4 — 295 cards covering companies, services,
+From FORTRAN to today's AI models — nearly 300 cards covering companies, services,
 programming languages, and tools, filterable by category, country, and
 Japanese era 元号. EN / JP, light & dark.
 
