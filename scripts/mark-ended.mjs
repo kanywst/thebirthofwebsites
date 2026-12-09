@@ -35,6 +35,15 @@ const ENDED = {
   LiveLeak: "2021-05-05",
   Napster: "2001-07-11",
   "Popcorn Time": "2022-01-05",
+  ARPANET: "1990-02-28",
+  "NCSA Mosaic": "1997-01",
+  Netscape: "2008-03-01",
+  "Internet Explorer": "2022-06-15",
+  Bard: "2024-02-08",
+  "i-mode": "2026-03-31",
+  "Ask.com": "2026-05-01",
+  "DALL·E 2": "2026-05-12",
+  Excite: "2026-08",
 }
 
 let updated = 0

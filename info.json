@@ -338,7 +338,8 @@
     "img": "ask.png",
     "nationality": "United-States-of-America",
     "description": "AskJeevesは1996年にギャレット・グルーナーややデイビッド・ウォーヘンらが設立した会社である。Mr.Jeevesとは、イギリスのユーモア小説「比類なきジーヴス」に登場する有能な執事のことである。AskJeevesの検索エンジンはグレイ・シェヴスキーが設計した質問応答システムを基に開発され、キーワード検索だけでなく質問文による自然語検索にも対応していた。AskJeevesは人気を得て、1999年にNASDAQに上場した。",
-    "description_en": "AskJeeves is a company founded in 1996 by Garrett Gruener and David Warthen. Mr. Jeeves is a capable butler who appears in the British humor novel \"Jeeves\". The AskJeeves search engine was developed based on a question answering system designed by Gary Chevsky, and supported not only keyword search but also natural language search using question sentences. AskJeeves gained popularity and went public on NASDAQ in 1999."
+    "description_en": "AskJeeves is a company founded in 1996 by Garrett Gruener and David Warthen. Mr. Jeeves is a capable butler who appears in the British humor novel \"Jeeves\". The AskJeeves search engine was developed based on a question answering system designed by Gary Chevsky, and supported not only keyword search but also natural language search using question sentences. AskJeeves gained popularity and went public on NASDAQ in 1999.",
+    "ended": "2026-05-01"
   },
   {
     "date": "1997",
@@ -1525,7 +1526,8 @@
     "img": "excite.png",
     "nationality": "United-States-of-America",
     "description": "1994年にJoe Krausら6人のスタンフォード大学出身の学生らによって、Exciteの前身であるアーキテクスト・ソフトウェアが設立された。ここで自動ハイパーテキスト・リンキング、サブジェクト・グルーピング、自動アブストラクティングなどの機能を備えた検索抽出ツール（エキサイトサーチ）が開発され、エキサイトサービスとしてサービスを開始した。",
-    "description_en": "In 1994, Architext Software, the predecessor of Excite, was established by six students from Stanford University including Joe Kraus. Here, a search extraction tool (Excite Search) equipped with functions such as automatic hypertext linking, subject grouping, and automatic abstracting was developed, and service was started as Excite Service."
+    "description_en": "In 1994, Architext Software, the predecessor of Excite, was established by six students from Stanford University including Joe Kraus. Here, a search extraction tool (Excite Search) equipped with functions such as automatic hypertext linking, subject grouping, and automatic abstracting was developed, and service was started as Excite Service.",
+    "ended": "2026-08"
   },
   {
     "date": "2005-03-15",
@@ -2310,7 +2312,8 @@
     "img": "netscape.svg",
     "nationality": "United-States-of-America",
     "description": "1994年にマーク・アンドリーセンとジム・クラークが設立。同年公開のWebブラウザ「Netscape Navigator」でインターネット初期の爆発的普及を牽引したが、Microsoftの「Internet Explorer」に押されて1990年代後半の「ブラウザ戦争」に敗れた。1999年にAOLが買収し、2008年にブランドは終了。オープンソース化されたコードはMozillaプロジェクトの母体となった。",
-    "description_en": "Founded in 1994 by Marc Andreessen and Jim Clark. Released Netscape Navigator the same year and drove the explosive early growth of the consumer Web, but lost the late-1990s 'browser wars' to Microsoft's Internet Explorer. Acquired by AOL in 1999; the brand was retired in 2008. Its open-sourced codebase became the foundation of the Mozilla project."
+    "description_en": "Founded in 1994 by Marc Andreessen and Jim Clark. Released Netscape Navigator the same year and drove the explosive early growth of the consumer Web, but lost the late-1990s 'browser wars' to Microsoft's Internet Explorer. Acquired by AOL in 1999; the brand was retired in 2008. Its open-sourced codebase became the foundation of the Mozilla project.",
+    "ended": "2008-03-01"
   },
   {
     "date": "1987-02-21",
@@ -2629,7 +2632,8 @@
     "img": "arpanet.svg",
     "nationality": "United-States-of-America",
     "description": "米国防総省の高等研究計画局（ARPA）によって構築された、世界初のパケット交換ネットワークであり、現代のインターネットの始祖。最初のメッセージは「LO」（LOGINと打とうとしてクラッシュした）だった。",
-    "description_en": "The world's first packet-switching network and the precursor to the modern Internet, built by the Advanced Research Projects Agency (ARPA). The first message sent was \"LO\" (it crashed while typing LOGIN)."
+    "description_en": "The world's first packet-switching network and the precursor to the modern Internet, built by the Advanced Research Projects Agency (ARPA). The first message sent was \"LO\" (it crashed while typing LOGIN).",
+    "ended": "1990-02-28"
   },
   {
     "date": "1990-12-20",
@@ -2655,7 +2659,8 @@
     "img": "mosaic.svg",
     "nationality": "United-States-of-America",
     "description": "イリノイ大学のマーク・アンドリーセンらによって開発された、画像とテキストを同一ウィンドウ内に表示できる最初の普及型Webブラウザ。インターネットを「見る」ものへと変え、後のNetscapeやIEの基礎となった。",
-    "description_en": "The first popular web browser capable of displaying images and text in the same window, developed by Marc Andreessen and others. It transformed the Internet into a visual medium and laid the foundation for Netscape and IE."
+    "description_en": "The first popular web browser capable of displaying images and text in the same window, developed by Marc Andreessen and others. It transformed the Internet into a visual medium and laid the foundation for Netscape and IE.",
+    "ended": "1997-01"
   },
   {
     "date": "1999-02-22",
@@ -2668,7 +2673,8 @@
     "img": "imode.svg",
     "nationality": "Japan",
     "description": "NTTドコモが開始した、世界初の成功したモバイルインターネットサービス。携帯電話だけでメールやWeb閲覧、チケット予約などができる画期的なシステムで、日本のガラケー文化の象徴となった。",
-    "description_en": "The world's first successful mobile internet service launched by NTT Docomo. A revolutionary system allowing email, web browsing, and ticket booking on mobile phones, symbolizing Japan's feature phone culture."
+    "description_en": "The world's first successful mobile internet service launched by NTT Docomo. A revolutionary system allowing email, web browsing, and ticket booking on mobile phones, symbolizing Japan's feature phone culture.",
+    "ended": "2026-03-31"
   },
   {
     "date": "1999-05-30",
@@ -3073,7 +3079,8 @@
     "img": "dalle2.svg",
     "nationality": "United-States-of-America",
     "description": "OpenAIが開発したテキストから画像を生成するAIモデル。2022年4月に発表、7月20日にパブリックベータを開始した。同じ夏に登場したMidjourneyやStable Diffusionと並び、生成AI画像ブームに火をつけた。",
-    "description_en": "OpenAI's text-to-image model. Announced April 2022, public beta opened July 20, 2022. Together with Midjourney and Stable Diffusion the same summer, ignited the generative-AI image boom."
+    "description_en": "OpenAI's text-to-image model. Announced April 2022, public beta opened July 20, 2022. Together with Midjourney and Stable Diffusion the same summer, ignited the generative-AI image boom.",
+    "ended": "2026-05-12"
   },
   {
     "date": "2022-08-22",
@@ -3181,7 +3188,8 @@
     "img": "bard.svg",
     "nationality": "United-States-of-America",
     "description": "Googleが2023年3月21日にUS・UKでウェイトリスト公開した対話型AIアシスタント。当初はLaMDAベース、後にPaLM 2、Geminiへ移行。2024年2月にアプリ名がGeminiへリブランドされ、Bardのブランドは2年弱で幕を閉じた。",
-    "description_en": "Google's conversational AI, opened to a US/UK waitlist on March 21, 2023. Initially LaMDA-based, then PaLM 2, then Gemini. The app was rebranded to Gemini in February 2024, retiring the Bard name after under two years."
+    "description_en": "Google's conversational AI, opened to a US/UK waitlist on March 21, 2023. Initially LaMDA-based, then PaLM 2, then Gemini. The app was rebranded to Gemini in February 2024, retiring the Bard name after under two years.",
+    "ended": "2024-02-08"
   },
   {
     "date": "2023-04-28",
@@ -3863,7 +3871,8 @@
     "img": "internetexplorer.svg",
     "nationality": "United-States-of-America",
     "description": "マイクロソフトが1995年8月16日に公開したWebブラウザ。NCSA Mosaicのライセンスを元に作られ、Windowsへの標準搭載でNetscapeとのブラウザ戦争に勝ち、2000年代前半にはシェア9割を超えた。その抱き合わせは米司法省の独禁法訴訟にもなった。2022年6月15日にサポートを終了し、Edgeに道を譲った。",
-    "description_en": "Microsoft's web browser, first released on August 16, 1995. Built on licensed NCSA Mosaic code and bundled with Windows, it won the browser war against Netscape and passed 90% share in the early 2000s; the bundling led to the US antitrust case against Microsoft. Support ended on June 15, 2022, in favor of Edge."
+    "description_en": "Microsoft's web browser, first released on August 16, 1995. Built on licensed NCSA Mosaic code and bundled with Windows, it won the browser war against Netscape and passed 90% share in the early 2000s; the bundling led to the US antitrust case against Microsoft. Support ended on June 15, 2022, in favor of Edge.",
+    "ended": "2022-06-15"
   },
   {
     "date": "2004-04-01",
