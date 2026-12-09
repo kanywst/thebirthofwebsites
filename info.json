@@ -297,8 +297,8 @@
     ],
     "img": "twitter.png",
     "nationality": "United-States-of-America",
-    "description": "創成期にブログ・サービス「ブロガー」を開発し、その後Googleに売却したエヴァン・ウィリアムズや、ジャック・ドーシー、ビズ・ストーンらが中心となって2006年に開発した。LiveJournalよりリアルタイム性の高い、どこにいても自分の状況を共有・把握できるサービスというドーシーの構想が原点。2022年10月にイーロン・マスクが440億ドルで買収し、2023年7月にサービス名が「X」へとリブランドされた。",
-    "description_en": "Microblogging service launched in 2006 by Evan Williams, Jack Dorsey, and Biz Stone. Acquired by Elon Musk for $44B in October 2022 and rebranded to X in July 2023."
+    "description": "創成期にブログ・サービス「ブロガー」を開発し、その後Googleに売却したエヴァン・ウィリアムズや、ジャック・ドーシー、ビズ・ストーンらが中心となって2006年に開発した。LiveJournalよりリアルタイム性の高い、どこにいても自分の状況を共有・把握できるサービスというドーシーの構想が原点。2022年10月にイーロン・マスクが440億ドルで買収し、2023年7月にサービス名が「X」へとリブランドされた。2025年3月にxAIの傘下に入り、2026年2月にはxAIごとSpaceXの傘下となった。",
+    "description_en": "Microblogging service launched in 2006 by Evan Williams, Jack Dorsey, and Biz Stone. Acquired by Elon Musk for $44B in October 2022 and rebranded to X in July 2023. It came under xAI in March 2025, and under SpaceX along with xAI in February 2026."
   },
   {
     "date": "1982",
@@ -337,8 +337,8 @@
     ],
     "img": "ask.png",
     "nationality": "United-States-of-America",
-    "description": "AskJeevesは1996年にギャレット・グルーナーややデイビッド・ウォーヘンらが設立した会社である。Mr.Jeevesとは、イギリスのユーモア小説「比類なきジーヴス」に登場する有能な執事のことである。AskJeevesの検索エンジンはグレイ・シェヴスキーが設計した質問応答システムを基に開発され、キーワード検索だけでなく質問文による自然語検索にも対応していた。AskJeevesは人気を得て、1999年にNASDAQに上場した。",
-    "description_en": "AskJeeves is a company founded in 1996 by Garrett Gruener and David Warthen. Mr. Jeeves is a capable butler who appears in the British humor novel \"Jeeves\". The AskJeeves search engine was developed based on a question answering system designed by Gary Chevsky, and supported not only keyword search but also natural language search using question sentences. AskJeeves gained popularity and went public on NASDAQ in 1999.",
+    "description": "AskJeevesは1996年にギャレット・グルーナーややデイビッド・ウォーヘンらが設立した会社である。Mr.Jeevesとは、イギリスのユーモア小説「比類なきジーヴス」に登場する有能な執事のことである。AskJeevesの検索エンジンはグレイ・シェヴスキーが設計した質問応答システムを基に開発され、キーワード検索だけでなく質問文による自然語検索にも対応していた。AskJeevesは人気を得て、1999年にNASDAQに上場した。親会社IACが検索事業からの撤退を決め、Ask.comは2026年5月1日に閉鎖された。",
+    "description_en": "AskJeeves is a company founded in 1996 by Garrett Gruener and David Warthen. Mr. Jeeves is a capable butler who appears in the British humor novel \"Jeeves\". The AskJeeves search engine was developed based on a question answering system designed by Gary Chevsky, and supported not only keyword search but also natural language search using question sentences. AskJeeves gained popularity and went public on NASDAQ in 1999. After its parent IAC exited the search business, Ask.com closed on May 1, 2026.",
     "ended": "2026-05-01"
   },
   {
@@ -1525,8 +1525,8 @@
     ],
     "img": "excite.png",
     "nationality": "United-States-of-America",
-    "description": "1994年にJoe Krausら6人のスタンフォード大学出身の学生らによって、Exciteの前身であるアーキテクスト・ソフトウェアが設立された。ここで自動ハイパーテキスト・リンキング、サブジェクト・グルーピング、自動アブストラクティングなどの機能を備えた検索抽出ツール（エキサイトサーチ）が開発され、エキサイトサービスとしてサービスを開始した。",
-    "description_en": "In 1994, Architext Software, the predecessor of Excite, was established by six students from Stanford University including Joe Kraus. Here, a search extraction tool (Excite Search) equipped with functions such as automatic hypertext linking, subject grouping, and automatic abstracting was developed, and service was started as Excite Service.",
+    "description": "1994年にJoe Krausら6人のスタンフォード大学出身の学生らによって、Exciteの前身であるアーキテクスト・ソフトウェアが設立された。ここで自動ハイパーテキスト・リンキング、サブジェクト・グルーピング、自動アブストラクティングなどの機能を備えた検索抽出ツール（エキサイトサーチ）が開発され、エキサイトサービスとしてサービスを開始した。米国のExcite.comは、Ask.comに続いて2026年8月に閉鎖された（日本のエキサイトは別会社で存続している）。",
+    "description_en": "In 1994, Architext Software, the predecessor of Excite, was established by six students from Stanford University including Joe Kraus. Here, a search extraction tool (Excite Search) equipped with functions such as automatic hypertext linking, subject grouping, and automatic abstracting was developed, and service was started as Excite Service. The US Excite.com was shut down in August 2026, following Ask.com. (Excite Japan is a separate company and continues.)",
     "ended": "2026-08"
   },
   {
@@ -1552,8 +1552,8 @@
     ],
     "img": "vimeo.svg",
     "nationality": "United-States-of-America",
-    "description": "プロ・セミプロのクリエイターに支持されてきた動画共有プラットフォーム。2017年9月にライブ配信会社Livestreamを買収。2021年5月にIACからスピンオフしてニューヨーク証券取引所に上場（VMEO）。2025年9月10日、伊Bending Spoonsが約13.8億ドルで全株を取得し、再び非上場化することが発表された。",
-    "description_en": "Video sharing platform favored by professional and semi-pro creators. Acquired live-streaming firm Livestream in September 2017. Spun off from IAC and listed on NYSE (VMEO) in May 2021. On September 10, 2025, Italy's Bending Spoons announced a $1.38B all-cash deal to take Vimeo private."
+    "description": "プロ・セミプロのクリエイターに支持されてきた動画共有プラットフォーム。2017年9月にライブ配信会社Livestreamを買収。2021年5月にIACからスピンオフしてニューヨーク証券取引所に上場（VMEO）。2025年9月10日、伊Bending Spoonsが約13.8億ドルで全株を取得し、再び非上場化することが発表された。買収は2025年11月24日に完了した。",
+    "description_en": "Video sharing platform favored by professional and semi-pro creators. Acquired live-streaming firm Livestream in September 2017. Spun off from IAC and listed on NYSE (VMEO) in May 2021. On September 10, 2025, Italy's Bending Spoons announced a $1.38B all-cash deal to take Vimeo private. The deal closed on November 24, 2025."
   },
   {
     "date": "2007",
@@ -1822,8 +1822,8 @@
     ],
     "img": "spacex.svg",
     "nationality": "United-States-of-America",
-    "description": "イーロン・マスクによって設立された宇宙開発企業。再利用可能なロケット「Falcon 9」や衛星インターネット「Starlink」など、宇宙産業に革命をもたらしている。",
-    "description_en": "An American spacecraft manufacturer, launch service provider and satellite communications company founded by Elon Musk."
+    "description": "イーロン・マスクによって設立された宇宙開発企業。再利用可能なロケット「Falcon 9」や衛星インターネット「Starlink」など、宇宙産業に革命をもたらしている。2026年2月2日にxAI（Xを含む）を買収し、6月12日にNasdaqへ上場した。当時として史上最大のIPOだった。",
+    "description_en": "An American spacecraft manufacturer, launch service provider and satellite communications company founded by Elon Musk. It acquired xAI, including X, on February 2, 2026, and listed on Nasdaq on June 12, 2026 in what was then the largest IPO in history."
   },
   {
     "date": "2013-01-01",
@@ -2088,8 +2088,8 @@
     ],
     "img": "huggingface.svg",
     "nationality": "United-States-of-America",
-    "description": "機械学習モデルやデータセットのオープンソース共有プラットフォーム。AI開発におけるデファクトスタンダードとなっており、AIの民主化を推進している。",
-    "description_en": "A company and community that develops tools for building applications using machine learning."
+    "description": "機械学習モデルやデータセットのオープンソース共有プラットフォーム。AI開発におけるデファクトスタンダードとなっており、AIの民主化を推進している。2026年9月2日、NVIDIAが約129億ドルで買収する契約を結んだ。ブランドとオープンなプラットフォームは維持するとしている。",
+    "description_en": "A company and community that develops tools for building applications using machine learning. On September 2, 2026, NVIDIA agreed to acquire it for about $12.9 billion, pledging to keep the brand and the platform open."
   },
   {
     "date": "2009-07-26",
@@ -2631,8 +2631,8 @@
     ],
     "img": "arpanet.svg",
     "nationality": "United-States-of-America",
-    "description": "米国防総省の高等研究計画局（ARPA）によって構築された、世界初のパケット交換ネットワークであり、現代のインターネットの始祖。最初のメッセージは「LO」（LOGINと打とうとしてクラッシュした）だった。",
-    "description_en": "The world's first packet-switching network and the precursor to the modern Internet, built by the Advanced Research Projects Agency (ARPA). The first message sent was \"LO\" (it crashed while typing LOGIN).",
+    "description": "米国防総省の高等研究計画局（ARPA）によって構築された、世界初のパケット交換ネットワークであり、現代のインターネットの始祖。最初のメッセージは「LO」（LOGINと打とうとしてクラッシュした）だった。インターネットへの移行を終え、1990年2月28日に運用を終了した。",
+    "description_en": "The world's first packet-switching network and the precursor to the modern Internet, built by the Advanced Research Projects Agency (ARPA). The first message sent was \"LO\" (it crashed while typing LOGIN). Having handed over to the Internet, it was decommissioned on February 28, 1990.",
     "ended": "1990-02-28"
   },
   {
@@ -2658,8 +2658,8 @@
     ],
     "img": "mosaic.svg",
     "nationality": "United-States-of-America",
-    "description": "イリノイ大学のマーク・アンドリーセンらによって開発された、画像とテキストを同一ウィンドウ内に表示できる最初の普及型Webブラウザ。インターネットを「見る」ものへと変え、後のNetscapeやIEの基礎となった。",
-    "description_en": "The first popular web browser capable of displaying images and text in the same window, developed by Marc Andreessen and others. It transformed the Internet into a visual medium and laid the foundation for Netscape and IE.",
+    "description": "イリノイ大学のマーク・アンドリーセンらによって開発された、画像とテキストを同一ウィンドウ内に表示できる最初の普及型Webブラウザ。インターネットを「見る」ものへと変え、後のNetscapeやIEの基礎となった。開発とサポートは1997年1月に終了した。",
+    "description_en": "The first popular web browser capable of displaying images and text in the same window, developed by Marc Andreessen and others. It transformed the Internet into a visual medium and laid the foundation for Netscape and IE. Development and support ended in January 1997.",
     "ended": "1997-01"
   },
   {
@@ -2672,8 +2672,8 @@
     ],
     "img": "imode.svg",
     "nationality": "Japan",
-    "description": "NTTドコモが開始した、世界初の成功したモバイルインターネットサービス。携帯電話だけでメールやWeb閲覧、チケット予約などができる画期的なシステムで、日本のガラケー文化の象徴となった。",
-    "description_en": "The world's first successful mobile internet service launched by NTT Docomo. A revolutionary system allowing email, web browsing, and ticket booking on mobile phones, symbolizing Japan's feature phone culture.",
+    "description": "NTTドコモが開始した、世界初の成功したモバイルインターネットサービス。携帯電話だけでメールやWeb閲覧、チケット予約などができる画期的なシステムで、日本のガラケー文化の象徴となった。3G（FOMA）の停波と同じ2026年3月31日にサービスを終了した。",
+    "description_en": "The world's first successful mobile internet service launched by NTT Docomo. A revolutionary system allowing email, web browsing, and ticket booking on mobile phones, symbolizing Japan's feature phone culture. The service ended on March 31, 2026, the same day Docomo shut down its 3G (FOMA) network.",
     "ended": "2026-03-31"
   },
   {
@@ -2792,8 +2792,8 @@
     ],
     "img": "commodore.svg",
     "nationality": "United-States-of-America",
-    "description": "「Commodore 64」は単一機種として歴史上最も売れたパソコンであり、PCを家庭に普及させた立役者。Amigaシリーズは高度なグラフィックとマルチメディア機能でクリエイターに愛された。",
-    "description_en": "The \"Commodore 64\" remains the best-selling single computer model in history, popularizing PCs in homes. The Amiga series was beloved by creators for its advanced graphics and multimedia capabilities."
+    "description": "「Commodore 64」は単一機種として歴史上最も売れたパソコンであり、PCを家庭に普及させた立役者。Amigaシリーズは高度なグラフィックとマルチメディア機能でクリエイターに愛された。1994年4月29日に破産・清算を発表した。ブランドは2025年にレトロPC愛好家のグループが買い取り、再始動している。",
+    "description_en": "The \"Commodore 64\" remains the best-selling single computer model in history, popularizing PCs in homes. The Amiga series was beloved by creators for its advanced graphics and multimedia capabilities. It announced bankruptcy and liquidation on April 29, 1994. A group from the retro-computing community bought the brand in 2025 and revived it."
   },
   {
     "date": "1995-03-01",
@@ -2845,8 +2845,8 @@
     ],
     "img": "aol.svg",
     "nationality": "United-States-of-America",
-    "description": "アメリカ・オンライン。1990年代のインターネット普及期に、ダイヤルアップ接続と独自のポータルサービスで圧倒的なシェアを誇った。キャッチフレーズ「You've Got Mail」は一世を風靡した。",
-    "description_en": "America Online. Dominated with dial-up connections and its own portal service during the internet adoption era of the 1990s. The catchphrase \"You've Got Mail\" became a cultural phenomenon."
+    "description": "アメリカ・オンライン。1990年代のインターネット普及期に、ダイヤルアップ接続と独自のポータルサービスで圧倒的なシェアを誇った。キャッチフレーズ「You've Got Mail」は一世を風靡した。2026年1月2日、伊Bending Spoonsが買収を完了した。",
+    "description_en": "America Online. Dominated with dial-up connections and its own portal service during the internet adoption era of the 1990s. The catchphrase \"You've Got Mail\" became a cultural phenomenon. Italy's Bending Spoons completed its acquisition of AOL on January 2, 2026."
   },
   {
     "date": "1969-05-01",
@@ -2910,8 +2910,8 @@
     ],
     "img": "anthropic.svg",
     "nationality": "United-States-of-America",
-    "description": "OpenAIの元研究幹部であるダリオ・アモデイ、ダニエラ・アモデイ兄妹らによって設立されたAI安全性・研究企業。「Claude」シリーズを開発し、AIの憲法（Constitutional AI）などの概念で、安全性と有益性を重視したAI開発を推進している。",
-    "description_en": "An AI safety and research company founded by former OpenAI executives Dario and Daniela Amodei. Developer of the \"Claude\" series, promoting helpful and harmless AI development through concepts like Constitutional AI."
+    "description": "OpenAIの元研究幹部であるダリオ・アモデイ、ダニエラ・アモデイ兄妹らによって設立されたAI安全性・研究企業。「Claude」シリーズを開発し、AIの憲法（Constitutional AI）などの概念で、安全性と有益性を重視したAI開発を推進している。2026年11月19日にNasdaqへ上場した（ティッカーANT）。調達額約813億ドルは史上最大のIPOとなった。",
+    "description_en": "An AI safety and research company founded by former OpenAI executives Dario and Daniela Amodei. Developer of the \"Claude\" series, promoting helpful and harmless AI development through concepts like Constitutional AI. It listed on Nasdaq on November 19, 2026 under the ticker ANT, raising about $81 billion in the largest IPO in history."
   },
   {
     "date": "2005-10-07",
@@ -3078,8 +3078,8 @@
     ],
     "img": "dalle2.svg",
     "nationality": "United-States-of-America",
-    "description": "OpenAIが開発したテキストから画像を生成するAIモデル。2022年4月に発表、7月20日にパブリックベータを開始した。同じ夏に登場したMidjourneyやStable Diffusionと並び、生成AI画像ブームに火をつけた。",
-    "description_en": "OpenAI's text-to-image model. Announced April 2022, public beta opened July 20, 2022. Together with Midjourney and Stable Diffusion the same summer, ignited the generative-AI image boom.",
+    "description": "OpenAIが開発したテキストから画像を生成するAIモデル。2022年4月に発表、7月20日にパブリックベータを開始した。同じ夏に登場したMidjourneyやStable Diffusionと並び、生成AI画像ブームに火をつけた。後継のモデルに置き換えられ、2026年5月12日にAPIから削除された。",
+    "description_en": "OpenAI's text-to-image model. Announced April 2022, public beta opened July 20, 2022. Together with Midjourney and Stable Diffusion the same summer, ignited the generative-AI image boom. Superseded by newer image models, it was removed from the API on May 12, 2026.",
     "ended": "2026-05-12"
   },
   {
@@ -3148,8 +3148,8 @@
     ],
     "img": "cursor.svg",
     "nationality": "United-States-of-America",
-    "description": "Anysphere社が2023年3月にローンチしたVS CodeベースのAI統合エディタ。LLMをエディタ全体に組み込み、コード補完・チャット・エージェント実行をネイティブ体験として実装。AIファーストIDEというカテゴリを確立した。",
-    "description_en": "VS Code-based AI-native editor launched in March 2023 by Anysphere. Treats LLMs as a first-class part of the editor — completion, chat, and agentic execution — and effectively created the \"AI-first IDE\" category."
+    "description": "Anysphere社が2023年3月にローンチしたVS CodeベースのAI統合エディタ。LLMをエディタ全体に組み込み、コード補完・チャット・エージェント実行をネイティブ体験として実装。AIファーストIDEというカテゴリを確立した。2026年8月14日にSpaceXが買収を完了し、11月30日に名前が「Grok Build」に変わった。",
+    "description_en": "VS Code-based AI-native editor launched in March 2023 by Anysphere. Treats LLMs as a first-class part of the editor — completion, chat, and agentic execution — and effectively created the \"AI-first IDE\" category. SpaceX completed its acquisition on August 14, 2026, and renamed it Grok Build on November 30, 2026."
   },
   {
     "date": "2023-03-14",
@@ -3227,8 +3227,8 @@
     ],
     "img": "xai.svg",
     "nationality": "United-States-of-America",
-    "description": "イーロン・マスクが2023年7月12日に立ち上げを公表したAI企業。「宇宙の本質を理解する」を掲げる。X（旧Twitter）と密接に連携し、Grokをはじめとするモデルファミリーを開発している。",
-    "description_en": "AI company publicly launched by Elon Musk on July 12, 2023, with the stated mission to \"understand the universe\". Closely integrated with X (formerly Twitter), it develops the Grok model family."
+    "description": "イーロン・マスクが2023年7月12日に立ち上げを公表したAI企業。「宇宙の本質を理解する」を掲げる。X（旧Twitter）と密接に連携し、Grokをはじめとするモデルファミリーを開発している。2025年3月にX（旧Twitter）を買収し、2026年2月2日には自らがSpaceXに買収されて、その傘下に入った。",
+    "description_en": "AI company publicly launched by Elon Musk on July 12, 2023, with the stated mission to \"understand the universe\". Closely integrated with X (formerly Twitter), it develops the Grok model family. It acquired X (formerly Twitter) in March 2025, and was itself acquired by SpaceX on February 2, 2026."
   },
   {
     "date": "2023-07-17",
@@ -3267,8 +3267,8 @@
     ],
     "img": "bun.svg",
     "nationality": "United-States-of-America",
-    "description": "Jarred SumnerがOven社で開発し、2023年9月8日に1.0をリリースしたJavaScriptランタイム兼パッケージマネージャ兼バンドラ。Zigで実装され、Node.js互換性と桁違いの起動速度を売りにJSツールチェーンの新潮流となった。",
-    "description_en": "JavaScript runtime, package manager, and bundler hit v1.0 on September 8, 2023. Developed by Jarred Sumner at Oven and implemented in Zig. Pitches Node.js compatibility with order-of-magnitude faster startup."
+    "description": "Jarred SumnerがOven社で開発し、2023年9月8日に1.0をリリースしたJavaScriptランタイム兼パッケージマネージャ兼バンドラ。Zigで実装され、Node.js互換性と桁違いの起動速度を売りにJSツールチェーンの新潮流となった。2025年12月2日、Anthropicによる買収が発表された。Anthropic初の企業買収だった。",
+    "description_en": "JavaScript runtime, package manager, and bundler hit v1.0 on September 8, 2023. Developed by Jarred Sumner at Oven and implemented in Zig. Pitches Node.js compatibility with order-of-magnitude faster startup. On December 2, 2025, Anthropic announced it had acquired Bun, its first acquisition."
   },
   {
     "date": "2023-11-04",
