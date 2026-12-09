@@ -598,8 +598,8 @@
     ],
     "img": "imdb.png",
     "nationality": "United-States-of-America",
-    "description": "IMDbでは映画上映スケジュールや予告編をチェックできるほか、写真ギャラリーやテレビ番組の放送予定、DVDの発売情報、 人気チャートの閲覧や、映画情報を共有することができ、150万本以上の映画とテレビ番組にアクセスできる。",
-    "description_en": "IMDb is an online database of information related to films, television programs, home videos, video games, and streaming content online – including cast, production crew and personal biographies, plot summaries, trivia, ratings, and fan and critical reviews."
+    "description": "1990年10月17日、Col NeedhamがUsenetで映画データベースの公開を始めたのが起点で、1993年にWebサイトとなり、1998年にAmazonの子会社となった。IMDbでは映画上映スケジュールや予告編をチェックできるほか、写真ギャラリーやテレビ番組の放送予定、DVDの発売情報、 人気チャートの閲覧や、映画情報を共有することができ、150万本以上の映画とテレビ番組にアクセスできる。",
+    "description_en": "It began on October 17, 1990, when Col Needham started publishing movie lists on Usenet; it moved to the web in 1993 and became an Amazon subsidiary in 1998. IMDb is an online database of information related to films, television programs, home videos, video games, and streaming content online – including cast, production crew and personal biographies, plot summaries, trivia, ratings, and fan and critical reviews."
   },
   {
     "date": "1938-03-01",
@@ -2231,7 +2231,7 @@
       "フィンランド",
       "平成"
     ],
-    "img": "linux.svg",
+    "img": "linux.png",
     "nationality": "Finland",
     "description": "リーナス・トーバルズによって開発された、UNIXライクなOSカーネル。オープンソース開発モデルの象徴的存在であり、サーバー、デスクトップ、組み込みシステムなど幅広く利用されている。",
     "description_en": "A UNIX-like OS kernel developed by Linus Torvalds. It is a symbol of the open source development model and is widely used in servers, desktops, embedded systems, etc."
@@ -2467,7 +2467,7 @@
       "スウェーデン",
       "平成"
     ],
-    "img": "thepiratebay.svg",
+    "img": "thepiratebay.png",
     "nationality": "Sweden",
     "description": "スウェーデンの反著作権団体「Piratbyrån」によって設立された、世界で最も有名なBitTorrentインデックスサイト。数々の法的措置や強制捜査を受けながらも復活を繰り返し、インターネットの自由と著作権を巡る議論の象徴となった。",
     "description_en": "The world's most notorious BitTorrent index site, founded by the Swedish anti-copyright group Piratbyrån. Despite numerous legal battles and raids, it repeatedly resurfaced, becoming a symbol of the debate over internet freedom and copyright."
@@ -2763,7 +2763,7 @@
       "日本",
       "平成"
     ],
-    "img": "mtgox.svg",
+    "img": "mtgox.png",
     "nationality": "Japan",
     "description": "かつて世界最大のビットコイン取引所だった東京の企業。2014年に約85万BTC（当時のレートで約480億円）が消失し破綻。仮想通貨のセキュリティと規制の重要性を世界に知らしめた事件。",
     "description_en": "Once the world's largest Bitcoin exchange, based in Tokyo. It collapsed in 2014 after losing about 850,000 BTC, highlighting the critical need for security and regulation in cryptocurrency.",
