@@ -1,4 +1,4 @@
-import { existsSync } from "node:fs"
+import { existsSync, readFileSync } from "node:fs"
 import { resolve } from "node:path"
 import { describe, expect, test } from "vitest"
 import { type Item, items } from "./items"
@@ -9,6 +9,7 @@ import {
   lifespanYears,
   MAX_BORN_YEAR,
   MIN_BORN_YEAR,
+  ogFingerprints,
   pageTitle,
   parseRoute,
   routePath,
@@ -121,6 +122,16 @@ describe("OG images", () => {
     expect(og("site.png")).toBe(true)
     expect(og("graveyard.png")).toBe(true)
     expect(items.filter((x) => !og(`c/${slugify(x.name)}.png`)).map((x) => x.name)).toEqual([])
+  })
+
+  test("drawn from the current data (re-run scripts/build-og.mjs <path>)", () => {
+    const manifest = JSON.parse(
+      readFileSync(resolve(__dirname, "../../public/og/manifest.json"), "utf8"),
+    ) as Record<string, string>
+    const stale = [...ogFingerprints(items)]
+      .filter(([path, print]) => manifest[path] !== print)
+      .map(([path]) => path)
+    expect(stale).toEqual([])
   })
 
   test("every birth year", () => {

@@ -173,9 +173,16 @@ function toggleGraveyard() {
 const targetSlug = computed(() => (route.value.kind === "card" ? route.value.slug : null))
 
 async function scrollToTarget(behavior: ScrollBehavior = "smooth") {
-  if (targetSlug.value == null) return
+  const slug = targetSlug.value
+  if (slug == null) return
+  // A filter or search left over from before (e.g. after Back) can hide the
+  // card; clear them so the permalink always shows its card.
+  if (!filteredItems.value.some((item) => slugify(item.name) === slug)) {
+    activeFilter.value = "All"
+    keyword.value = ""
+  }
   await nextTick()
-  document.getElementById(`card-${targetSlug.value}`)?.scrollIntoView({ block: "start", behavior })
+  document.getElementById(`card-${slug}`)?.scrollIntoView({ block: "start", behavior })
 }
 
 watch(targetSlug, () => scrollToTarget())

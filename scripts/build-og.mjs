@@ -6,22 +6,24 @@
  * Local only: needs `rsvg-convert` (librsvg) and `magick` (ImageMagick) on
  * PATH. The PNGs are committed, so CI and Pages never run this. Re-run it
  * after adding, renaming or re-dating cards; src/lib/share.test.ts fails
- * when an image is missing.
+ * when an image is missing or public/og/manifest.json shows it was drawn
+ * from different data.
  *
  *   node scripts/build-og.mjs            # everything
  *   node scripts/build-og.mjs c/google   # one image (path without .png)
  */
 import { execFileSync } from "node:child_process"
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { dirname, extname, join, resolve } from "node:path"
 import {
-  FAMOUS,
   famousYounger,
   graveyard,
+  graveyardPicks,
   lifespanYears,
   MAX_BORN_YEAR,
   MIN_BORN_YEAR,
+  ogFingerprints,
   slugify,
   youngerThan,
 } from "../src/lib/share.ts"
@@ -150,17 +152,7 @@ function born(year) {
 
 function graveyardImg() {
   const dead = graveyard(items)
-  const famous = new Set([
-    ...FAMOUS,
-    "Vine",
-    "Skype",
-    "GeoCities",
-    "Internet Explorer",
-    "Napster",
-    "Google+",
-    "Stadia",
-  ])
-  const picks = dead.filter((x) => famous.has(x.name)).slice(0, 6)
+  const picks = graveyardPicks(items)
   return page(
     // tombstone
     `<path d="M70 220 v-80 a70 70 0 0 1 140 0 v80 z" fill="#ddd" stroke="#000" stroke-width="5"/>` +
@@ -187,6 +179,8 @@ function wareki(item) {
   const era = item.type.find((t) => t in ERA_START)
   if (!era) return ""
   const n = Number(item.date.slice(0, 4)) - ERA_START[era]
+  // A year before the era began (Nokia, 1865, is tagged 明治) has no wareki.
+  if (n < 1) return ""
   return `${era}${n === 1 ? "元" : n}年生まれ`
 }
 
@@ -234,4 +228,14 @@ try {
 } finally {
   rmSync(tmp, { recursive: true, force: true })
 }
+
+// Record what each image was drawn from (see ogFingerprints in share.ts).
+const manifestPath = join(OUT, "manifest.json")
+const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "utf8")) : {}
+const prints = ogFingerprints(items)
+for (const path of jobs.keys()) {
+  if (!only.length || only.includes(path)) manifest[path] = prints.get(path)
+}
+const sorted = Object.fromEntries(Object.entries(manifest).sort(([a], [b]) => a.localeCompare(b)))
+writeFileSync(manifestPath, `${JSON.stringify(sorted, null, 2)}\n`)
 console.log(`✓ ${n} OG images in public/og`)

@@ -148,3 +148,54 @@ export function pageTitle(route: Route, items: readonly Item[]): string {
     }
   }
 }
+
+// Shutdowns a general reader remembers, on top of FAMOUS, for the graveyard preview.
+const FAMOUS_DEAD = [
+  "Vine",
+  "Skype",
+  "GeoCities",
+  "Internet Explorer",
+  "Napster",
+  "Google+",
+  "Stadia",
+]
+
+/** The well-known shutdowns shown in the graveyard preview image. */
+export function graveyardPicks(items: readonly Item[], n = 6): Item[] {
+  const famous = new Set<string>([...FAMOUS, ...FAMOUS_DEAD])
+  return graveyard(items)
+    .filter((item) => famous.has(item.name))
+    .slice(0, n)
+}
+
+const ERAS = ["令和", "平成", "昭和", "大正", "明治"]
+
+/**
+ * Every OG image path (without .png) mapped to the data it is drawn from.
+ * scripts/build-og.mjs stores these in public/og/manifest.json next to the
+ * images, and a test compares them with the current data, so an edited card
+ * whose image was not regenerated fails CI instead of going stale.
+ */
+export function ogFingerprints(items: readonly Item[]): Map<string, string> {
+  const out = new Map<string, string>()
+  const total = items.length
+  const years = items.map((x) => yearOf(x.date))
+  out.set("site", `${total}|${Math.min(...years)}|${Math.max(...years)}`)
+  const dead = graveyard(items)
+  out.set(
+    "graveyard",
+    `${dead.length}|${graveyardPicks(items)
+      .map((x) => `${x.name}:${x.img}:${lifespanYears(x)}`)
+      .join(",")}`,
+  )
+  for (let y = MIN_BORN_YEAR; y <= MAX_BORN_YEAR; y++) {
+    const younger = youngerThan(items, y).length
+    const names = famousYounger(items, y, 4).map((x) => `${x.name}:${x.img}`)
+    out.set(`born/${y}`, `${total}|${younger}|${names.join(",")}`)
+  }
+  for (const x of items) {
+    const era = x.type.find((t) => ERAS.includes(t)) ?? ""
+    out.set(`c/${slugify(x.name)}`, `${x.name}|${x.date}|${x.ended ?? ""}|${x.img}|${era}`)
+  }
+  return out
+}
