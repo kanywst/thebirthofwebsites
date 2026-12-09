@@ -275,7 +275,7 @@
     "description_en": "A photo and video sharing social networking service owned by Meta Platforms."
   },
   {
-    "date": "2006-08",
+    "date": "2006-08-26",
     "name": "YouPorn",
     "type": [
       "porn",
@@ -297,11 +297,11 @@
     ],
     "img": "twitter.png",
     "nationality": "United-States-of-America",
-    "description": "創成期にブログ・サービス「ブロガー」を開発し、その後Googleに売却したエヴァン・ウィリアムズや、ジャック・ドーシー、ビズ・ストーンらが中心となって2006年に開発した。LiveJournalよりリアルタイム性の高い、どこにいても自分の状況を共有・把握できるサービスというドーシーの構想が原点。2022年10月にイーロン・マスクが440億ドルで買収し、2023年7月にサービス名が「X」へとリブランドされた。",
-    "description_en": "Microblogging service launched in 2006 by Evan Williams, Jack Dorsey, and Biz Stone. Acquired by Elon Musk for $44B in October 2022 and rebranded to X in July 2023."
+    "description": "創成期にブログ・サービス「ブロガー」を開発し、その後Googleに売却したエヴァン・ウィリアムズや、ジャック・ドーシー、ビズ・ストーンらが中心となって2006年に開発した。LiveJournalよりリアルタイム性の高い、どこにいても自分の状況を共有・把握できるサービスというドーシーの構想が原点。2022年10月にイーロン・マスクが440億ドルで買収し、2023年7月にサービス名が「X」へとリブランドされた。2025年3月にxAIの傘下に入り、2026年2月にはxAIごとSpaceXの傘下となった。",
+    "description_en": "Microblogging service launched in 2006 by Evan Williams, Jack Dorsey, and Biz Stone. Acquired by Elon Musk for $44B in October 2022 and rebranded to X in July 2023. It came under xAI in March 2025, and under SpaceX along with xAI in February 2026."
   },
   {
-    "date": "1982",
+    "date": "1982-12",
     "name": "Adobe",
     "type": [
       "IT",
@@ -314,7 +314,7 @@
     "description_en": "Charles Geschke and John Warnock, who were at PARC, were researching and developing the page description language Interpress, but Xerox did not try to use it for business, so they decided to become independent and founded Adobe Systems in 1982. The company name is said to be taken from the name of Adobe Creek, a 22.9 km stream that flowed behind Warnock's home in Los Altos at the time."
   },
   {
-    "date": "1996",
+    "date": "1996-04-01",
     "name": "Alexa Internet",
     "type": [
       "service",
@@ -328,7 +328,7 @@
     "ended": "2022-05-01"
   },
   {
-    "date": "1996",
+    "date": "1996-06-03",
     "name": "Ask.com",
     "type": [
       "portal site",
@@ -337,11 +337,12 @@
     ],
     "img": "ask.png",
     "nationality": "United-States-of-America",
-    "description": "AskJeevesは1996年にギャレット・グルーナーややデイビッド・ウォーヘンらが設立した会社である。Mr.Jeevesとは、イギリスのユーモア小説「比類なきジーヴス」に登場する有能な執事のことである。AskJeevesの検索エンジンはグレイ・シェヴスキーが設計した質問応答システムを基に開発され、キーワード検索だけでなく質問文による自然語検索にも対応していた。AskJeevesは人気を得て、1999年にNASDAQに上場した。",
-    "description_en": "AskJeeves is a company founded in 1996 by Garrett Gruener and David Warthen. Mr. Jeeves is a capable butler who appears in the British humor novel \"Jeeves\". The AskJeeves search engine was developed based on a question answering system designed by Gary Chevsky, and supported not only keyword search but also natural language search using question sentences. AskJeeves gained popularity and went public on NASDAQ in 1999."
+    "description": "AskJeevesは1996年にギャレット・グルーナーややデイビッド・ウォーヘンらが設立した会社である。Mr.Jeevesとは、イギリスのユーモア小説「比類なきジーヴス」に登場する有能な執事のことである。AskJeevesの検索エンジンはグレイ・シェヴスキーが設計した質問応答システムを基に開発され、キーワード検索だけでなく質問文による自然語検索にも対応していた。AskJeevesは人気を得て、1999年にNASDAQに上場した。親会社IACが検索事業からの撤退を決め、Ask.comは2026年5月1日に閉鎖された。",
+    "description_en": "AskJeeves is a company founded in 1996 by Garrett Gruener and David Warthen. Mr. Jeeves is a capable butler who appears in the British humor novel \"Jeeves\". The AskJeeves search engine was developed based on a question answering system designed by Gary Chevsky, and supported not only keyword search but also natural language search using question sentences. AskJeeves gained popularity and went public on NASDAQ in 1999. After its parent IAC exited the search business, Ask.com closed on May 1, 2026.",
+    "ended": "2026-05-01"
   },
   {
-    "date": "1997",
+    "date": "2007-03-01",
     "name": "Xvideos",
     "type": [
       "porn",
@@ -367,7 +368,7 @@
     "description_en": "The world's largest game company by revenue, dominating Chinese digital life with apps like WeChat. As of 2024, it remains one of the world's top technology companies by market capitalization."
   },
   {
-    "date": "1999-03",
+    "date": "1999-06-28",
     "name": "Alibaba",
     "type": [
       "EC",
@@ -393,7 +394,7 @@
     "description_en": "Founded in December 1998 under the name PayPal Inc. It was acquired by eBay in 2002 and became its subsidiary, but became independent under the name PayPal Holdings Inc. in July 2015. The company's international division, including Japan, is based in Singapore."
   },
   {
-    "date": "1999-06",
+    "date": "1999-06-02",
     "name": "NAVER",
     "type": [
       "search engine",
@@ -432,7 +433,7 @@
     "description_en": "Founder Robin Li studied at the State University of New York after graduating from Peking University. After working for Dow Jones & Company, Inc. and Infoseek, he returned to China and founded Baidu, Inc. in January 2000. It subsequently grew rapidly and was listed on NASDAQ in May 2005."
   },
   {
-    "date": "2000-05",
+    "date": "2008-09-15",
     "name": "Stack Overflow",
     "type": [
       "knowledge market",
@@ -445,7 +446,7 @@
     "description_en": "The name Stack Overflow was decided by a vote of readers of the blog run by Atwood in April 2008. The service is characterized by covering a wide range of computer programming topics. The website features question and answer functions, ratings for them, and document editing functions similar to wiki and digg, encouraging active user participation."
   },
   {
-    "date": "2004-02",
+    "date": "2004-02-10",
     "name": "flickr",
     "type": [
       "SNS",
@@ -458,7 +459,7 @@
     "description_en": "Flickr was launched in February 2004 by Ludicorp, based in Vancouver, Canada. The Flickr service was a diversion of tools developed for the massively multiplayer online game \"Game Neverending\" that Ludicorp was developing. However, since Flickr turned out to be a more viable business, the development of \"Game Neverending\" was shelved."
   },
   {
-    "date": "2005",
+    "date": "2005-06-23",
     "name": "Reddit",
     "type": [
       "service",
@@ -471,7 +472,7 @@
     "description_en": "reddit is based in San Francisco. Founded in 2005 by Steve Huffman and Alexis Ohanian, it received initial funding from Y Combinator. Christopher Slowe joined the founding team in January 2006, and Aaron Swartz joined in February of the same year as a result of the merger with Infogami. The merged company is also known as not a bug."
   },
   {
-    "date": "2007",
+    "date": "2007-05",
     "name": "Dropbox",
     "type": [
       "service",
@@ -484,7 +485,7 @@
     "description_en": "Dropbox is a service founded in 2007 by Drew Houston and Arash Ferdowsi, who were students at the Massachusetts Institute of Technology at the time. Closed beta began in March 2008, and the official service started in September of the same year. Japanese was officially supported in April 2011."
   },
   {
-    "date": "2008-04",
+    "date": "2008-04-10",
     "name": "GitHub",
     "type": [
       "service",
@@ -497,7 +498,7 @@
     "description_en": "Written in Ruby on Rails and Erlang, and maintained by GitHub, Inc. based in San Francisco, California, USA. On June 4, 2018, Microsoft announced it would acquire GitHub for $7.5 billion."
   },
   {
-    "date": "2009",
+    "date": "2009-02-24",
     "name": "WhatsApp",
     "type": [
       "SNS",
@@ -549,7 +550,7 @@
     "description_en": "Snapchat was started by Spiegel, Bobby Murphy, and Reggie Brown as main designers in a project in Spiegel's class at Stanford University. Spiegel came up with the idea in his final product design class in April 2011, but classmates balked at the idea of impermanent photos. It launched as Picaboo in Spiegel's father's living room in September of the same year."
   },
   {
-    "date": "2011-06",
+    "date": "2011-06-06",
     "name": "Twitch",
     "type": [
       "video",
@@ -588,7 +589,7 @@
     "description_en": "In early 2007, a group of anonymous individuals decided to create a new adult video service, and xHamster was launched on April 2, 2007. xHamster became the third most popular porn website in 2015, following XVideos and Pornhub."
   },
   {
-    "date": "1998",
+    "date": "1990-10-17",
     "name": "Internet Movie Database",
     "type": [
       "service",
@@ -597,8 +598,8 @@
     ],
     "img": "imdb.png",
     "nationality": "United-States-of-America",
-    "description": "IMDbでは映画上映スケジュールや予告編をチェックできるほか、写真ギャラリーやテレビ番組の放送予定、DVDの発売情報、 人気チャートの閲覧や、映画情報を共有することができ、150万本以上の映画とテレビ番組にアクセスできる。",
-    "description_en": "IMDb is an online database of information related to films, television programs, home videos, video games, and streaming content online – including cast, production crew and personal biographies, plot summaries, trivia, ratings, and fan and critical reviews."
+    "description": "1990年10月17日、Col NeedhamがUsenetで映画データベースの公開を始めたのが起点で、1993年にWebサイトとなり、1998年にAmazonの子会社となった。IMDbでは映画上映スケジュールや予告編をチェックできるほか、写真ギャラリーやテレビ番組の放送予定、DVDの発売情報、 人気チャートの閲覧や、映画情報を共有することができ、150万本以上の映画とテレビ番組にアクセスできる。",
+    "description_en": "It began on October 17, 1990, when Col Needham started publishing movie lists on Usenet; it moved to the web in 1993 and became an Amazon subsidiary in 1998. IMDb is an online database of information related to films, television programs, home videos, video games, and streaming content online – including cast, production crew and personal biographies, plot summaries, trivia, ratings, and fan and critical reviews."
   },
   {
     "date": "1938-03-01",
@@ -614,7 +615,7 @@
     "description_en": "Lee Byung-chul founded a cooperative rice mill in Masan with two friends investing 10,000 yen each after dropping out of Waseda University, but the business failed. Samsung Sanghoe (now Samsung C&T), founded in Daegu on March 1, 1938, is the beginning of today's Samsung Group."
   },
   {
-    "date": "2008",
+    "date": "2008-07-08",
     "name": "Bitly",
     "type": [
       "service",
@@ -623,8 +624,8 @@
     ],
     "img": "bitly.png",
     "nationality": "United-States-of-America",
-    "description": "サービス開始は2009年。創業から間もなくTwitterが同社の短縮URLサービスを採用したことで、短縮URL業界でも大手といえるシェアを獲得した。なお、Twitterは後に自社独自の短縮URLに移行した。",
-    "description_en": "Service started in 2009. Shortly after its founding, Twitter adopted the company's URL shortening service, gaining a major share in the URL shortening industry. Twitter later switched to its own URL shortening service."
+    "description": "2008年7月にBetaworksからサービスを開始。創業から間もなくTwitterが同社の短縮URLサービスを採用したことで、短縮URL業界でも大手といえるシェアを獲得した。なお、Twitterは後に自社独自の短縮URLに移行した。",
+    "description_en": "Launched out of Betaworks in July 2008. Shortly after its founding, Twitter adopted the company's URL shortening service, gaining a major share in the URL shortening industry. Twitter later switched to its own URL shortening service."
   },
   {
     "date": "1962-11-15",
@@ -653,7 +654,7 @@
     "description_en": "Founded jointly by Adam D'Angelo and Charlie Cheever, who formerly worked at Facebook. D'Angelo left Facebook in January 2010 to launch Quora. D'Angelo stated that the reason he and Cheever started Quora was \"we thought that questions and answers were on a ton of sites on the internet no matter what field, but no one had come along and built something that was actually good\". In December 2010, Quora saw a surge in users."
   },
   {
-    "date": "1998-09",
+    "date": "2000-11-01",
     "name": "Amazon Japan",
     "type": [
       "EC",
@@ -705,7 +706,7 @@
     "description_en": "In March 2006, SoftBank Group, which was planning to enter the mobile phone business through BB Mobile, announced that it would acquire shares and assets/liabilities of Vodafone Japan from Vodafone UK for 1.75 trillion yen, the highest amount for a Japanese company. On October 1 of the same year, Vodafone Japan changed its name to SoftBank Mobile and Japan Telecom to SoftBank Telecom."
   },
   {
-    "date": "1911",
+    "date": "1911-06-16",
     "name": "IBM",
     "type": [
       "hardware",
@@ -744,7 +745,7 @@
     "description_en": "In the PC business, it was content with second place after Dell, but in the third quarter of 2006, it became number one in the world in PC sales. Since then, it remained the number one PC company in the world market share until it was overtaken by Lenovo in the third quarter of 2013. It remained in second place in 2014 and 2015, but regained first place in 2016."
   },
   {
-    "date": "1906",
+    "date": "1906-04-18",
     "name": "Xerox",
     "type": [
       "hardware",
@@ -757,7 +758,7 @@
     "description_en": "Xerox is also a purveyor to Queen Elizabeth II and Charles. Founded in Rochester in 1906 as The Haloid Photographic Company. Initially manufactured photographic paper and related equipment. Renamed to \"Haloid Xerox\" in 1958 and \"Xerox\" in 1961. The name Xerox was devised as a word with a powerful sound starting and ending with the same letter, following Kodak which was founded in the same Rochester, and has no special meaning."
   },
   {
-    "date": "1984-12",
+    "date": "1984-12-10",
     "name": "Cisco",
     "type": [
       "IT",
@@ -848,7 +849,7 @@
     "description_en": "Messaging app developed by NHN Japan (now LINE Corporation), inspired by victims of the 2011 Tōhoku earthquake using messengers to reach family. Dominant in Japan, Taiwan, and Thailand. In October 2023 the parent merged with Z Holdings to form LY Corporation."
   },
   {
-    "date": "1984",
+    "date": "1984-05-03",
     "name": "DELL",
     "type": [
       "hardware",
@@ -861,7 +862,7 @@
     "description_en": "Founded in 1984 by Michael Dell, a student at the University of Texas, as a company that performed personal computer maintenance. Taking advantage of the fact that IBM PC compatibles were standardized at the component level and anyone could manufacture a personal computer, he embarked on the manufacturing and sales of personal computers. Currently, it is top class in sales volume in the world."
   },
   {
-    "date": "1984",
+    "date": "1984-11-01",
     "name": "Lenovo",
     "type": [
       "hardware",
@@ -874,7 +875,7 @@
     "description_en": "Lenovo Group used the brand \"Legend\" for a long time, but in 2003, with the strengthening of overseas business, it abandoned this name, which could cause trademark disputes, and adopted \"Lenovo\". On April 1, 2004, the English company name was also changed from \"Legend\" to \"Lenovo\". \"Lenovo\" is a portmanteau word, with \"le\" from \"Legend\" and \"novo\" from the Latin \"nova\" meaning \"new\"."
   },
   {
-    "date": "1972",
+    "date": "1972-04-01",
     "name": "SAP",
     "type": [
       "IT",
@@ -913,7 +914,7 @@
     "description_en": "Geert-Jan Bruinsma, who majored in information engineering at the University of Twente in the Netherlands, was a university student who aspired to start a business using the Internet. He got the idea for online hotel reservations during dinner with friends, and established \"Booking.nl\" in November 1996 after graduating from university. Started service using a website in January 1997 (10 accommodations registered). For about two years after establishment, it was a sole proprietorship where Bruinsma did all the work alone, but at the time of establishment, a system was considered where users could view photos, read descriptions in their own language, and book hotels in simple steps."
   },
   {
-    "date": "1996-10",
+    "date": "1996-10-22",
     "name": "Expedia",
     "type": [
       "service",
@@ -978,7 +979,7 @@
     "description_en": "Brian Chesky and Joe Gebbia, who met at RISD, an art college in Rhode Island, created the initial concept of AirBed & Breakfast in October 2007, shortly after moving to San Francisco after graduation, during an industrial design conference hosted by the Industrial Designers Society of America. The original site provided attendees who could not book a hotel in a saturated market with short-term lodging and breakfast, and a unique business networking opportunity."
   },
   {
-    "date": "1993",
+    "date": "1993-03",
     "name": "Red Hat",
     "type": [
       "IT",
@@ -1004,7 +1005,7 @@
     "description_en": "The C language was born as an improvement of the B language developed by Ken Thompson of AT&T Bell Laboratories. It is sometimes said that \"C language was created to develop UNIX\", but according to \"The Development of the C Language\", this is incorrect, and the circumstances are as follows. C language was initially created solely for the purpose of creating utilities that run on the OS."
   },
   {
-    "date": "1995",
+    "date": "1995-05-23",
     "name": "Java",
     "type": [
       "language",
@@ -1017,7 +1018,7 @@
     "description_en": "The Java platform and the programming language Java began with a single internal project launched by Sun Microsystems in December 1990. This internal project developed a programming language to replace C/C++. This language was developed as the standard language for the Green operating system (Green OS) in the project. This language was called Oak within the project around 1992, but was later changed to Java. The reason for the name change was that Oak was already used as a trademark by another company."
   },
   {
-    "date": "1991",
+    "date": "1991-02-20",
     "name": "Python",
     "type": [
       "language",
@@ -1056,7 +1057,7 @@
     "description_en": "Rasmus Lerdorf created a set of CGI binaries written in C in 1994 for use on his own web page, and named it Personal Home Page Tools. This CGI software seems to have been often abbreviated as PHP Tools. Later, as requests for functions from users increased, the original PHP Tools was largely rewritten and became able to use databases. From a simple group of tools, it came to have functions as a kind of framework. Lerdorf released PHP Tools under the GPL on June 8, 1995, the first release as open source software."
   },
   {
-    "date": "1995",
+    "date": "1995-12-04",
     "name": "JavaScript",
     "type": [
       "language",
@@ -1095,7 +1096,7 @@
     "description_en": "US video streaming service founded in 2007 as a joint venture between NBCUniversal and Fox. Disney took operational control in 2019 and acquired Comcast's remaining 33% stake in November 2023, making Hulu a wholly-owned subsidiary. Since 2024 the service has been progressively integrated with Disney+."
   },
   {
-    "date": "1981-10",
+    "date": "1981-10-01",
     "name": "Bloomberg",
     "type": [
       "IT",
@@ -1160,7 +1161,7 @@
     "description_en": "Founded in Tokyo in 1912 by Tokuji Hayakawa. It started with the invention of a belt buckle called \"Tokubijo\". In 1915, he invented a mechanical pencil (Hayakawa mechanical pencil). After sales began, the product name was changed to Ever-Ready Sharp Pencil. It became an explosive hit in the US. The current company name is derived from this. In 1962, it became the first Japanese home appliance company to release a microwave oven (initially for commercial use), and in 1966 developed the world's first turntable microwave oven."
   },
   {
-    "date": "1957",
+    "date": "1957-04",
     "name": "Fortran",
     "type": [
       "language",
@@ -1212,12 +1213,12 @@
     "description_en": "Devised around 1972 by Alain Colmerauer and Philippe Roussel in France. Due to the circumstances of its establishment, Prolog programs are regarded as logical formulas, and their execution is often interpreted as simulating theorem proving in an environment where predicates are defined by predicate logic. Users can understand most of the basic structure of this language, which is extremely faithful to this framework, by learning the framework of logic programming, especially predicate logic."
   },
   {
-    "date": "1985",
+    "date": "1990-04-01",
     "name": "Haskell",
     "type": [
       "language",
       "イギリス",
-      "昭和"
+      "平成"
     ],
     "img": "haskell.svg",
     "nationality": "United-Kingdom",
@@ -1225,7 +1226,7 @@
     "description_en": "In 1985, Miranda, a lazy functional language, was announced by Research Software. In 1987, more than a dozen such non-strict purely functional programming languages existed, but Miranda, the most widely used of them, was not public domain. During a meeting held at FPCA '87 in Portland, Oregon, a strong consensus was formed among participants that a committee should be established to create an open standard for lazy functional languages."
   },
   {
-    "date": "1881",
+    "date": "1881-01",
     "name": "Oki",
     "type": [
       "hardware",
@@ -1303,7 +1304,7 @@
     "description_en": "In the state of competition with various vendors accompanying the UNIX wars, Sun showed an aspect of being the sole winner in the world market centered on the United States in the early 1990s due to the achievements of super engineers such as Bill Joy who left their names in UNIX mythology and efforts toward server groups for the early Internet. In the Japanese market, it partnered with Fujitsu, Toshiba, CTC, etc., and entered the UNIX market, which was permeating communication systems and corporate backbone systems, with its price-performance ratio and name recognition. As a result, it became a leading commercial UNIX vendor in the Japanese market, alongside the competing HP/NEC camp and IBM/Hitachi camp."
   },
   {
-    "date": "1993-04",
+    "date": "1993-04-05",
     "name": "NVIDIA",
     "type": [
       "hardware",
@@ -1316,7 +1317,7 @@
     "description_en": "Famous for the GeForce series of GPUs for desktop and laptop computers, and the Quadro and NVS series for professionals installed in workstations, but also develops and sells Tesla, a dedicated processor for calculations for supercomputers, and Tegra, a SoC (System on a Chip) for mobile phones, smartphones, and tablets. In recent years, it has also been focusing on the development of autonomous driving technology."
   },
   {
-    "date": "1998",
+    "date": "1998-02-10",
     "name": "VMware",
     "type": [
       "IT",
@@ -1342,7 +1343,7 @@
     "description_en": "Uber was founded in March 2009 by Travis Kalanick and Garrett Camp. Booking sales in 2015 are estimated at $10.84 billion (about 1.3 trillion yen). Features include building a mechanism where ordinary people transport others using their free time and private cars in addition to general taxi dispatch, and implementing \"mutual evaluation\" where customers evaluate drivers and drivers evaluate customers."
   },
   {
-    "date": "2003-08",
+    "date": "2003-08-01",
     "name": "Myspace",
     "type": [
       "SNS",
@@ -1355,7 +1356,7 @@
     "description_en": "Before social networking services as we see them today were created, the domain MySpace.com was taken by a company providing online file storage and file sharing services in 1998. This service was free to register, users were assigned a small amount of space, and the usable capacity increased for each new user introduced. However, due to slow service and sluggish revenue growth, this site was closed and all user information was sold in 2001."
   },
   {
-    "date": "2002",
+    "date": "2002-03-22",
     "name": "Friendster",
     "type": [
       "SNS",
@@ -1409,7 +1410,7 @@
     "description_en": "Since it was dedicated to mobile phone terminals, access from PCs and PHS terminals was not possible at all, but after July 2, 2008, a closed beta of the PC version for support for PCs and smartphones such as iPhone and W-ZERO3 series was released for all members, and it shifted to open beta for all members from July 24. Since then, PC services have shifted to \"Yahoo! Mobage\" and smartphone services to \"Mobage for Smartphone\". It is not an official site by a mobile phone company, but a so-called unofficial site."
   },
   {
-    "date": "1999-02",
+    "date": "1999-02-10",
     "name": "Tencent QQ",
     "type": [
       "SNS",
@@ -1422,7 +1423,7 @@
     "description_en": "It is the most popular communication tool in mainland China, especially supported by young people, and is used with the same feeling as mobile phones and email. It is often installed not only in ordinary households but also in public computers such as internet cafes, workplaces, and schools."
   },
   {
-    "date": "2003-04",
+    "date": "2003-08-29",
     "name": "Skype",
     "type": [
       "SNS",
@@ -1502,12 +1503,12 @@
     "ended": "2019-04-02"
   },
   {
-    "date": "1990",
+    "date": "1990-09-10",
     "name": "Archie",
     "type": [
       "search engine",
       "カナダ",
-      "昭和"
+      "平成"
     ],
     "img": "archie.jpg",
     "nationality": "Canada",
@@ -1524,8 +1525,9 @@
     ],
     "img": "excite.png",
     "nationality": "United-States-of-America",
-    "description": "1994年にJoe Krausら6人のスタンフォード大学出身の学生らによって、Exciteの前身であるアーキテクスト・ソフトウェアが設立された。ここで自動ハイパーテキスト・リンキング、サブジェクト・グルーピング、自動アブストラクティングなどの機能を備えた検索抽出ツール（エキサイトサーチ）が開発され、エキサイトサービスとしてサービスを開始した。",
-    "description_en": "In 1994, Architext Software, the predecessor of Excite, was established by six students from Stanford University including Joe Kraus. Here, a search extraction tool (Excite Search) equipped with functions such as automatic hypertext linking, subject grouping, and automatic abstracting was developed, and service was started as Excite Service."
+    "description": "1994年にJoe Krausら6人のスタンフォード大学出身の学生らによって、Exciteの前身であるアーキテクスト・ソフトウェアが設立された。ここで自動ハイパーテキスト・リンキング、サブジェクト・グルーピング、自動アブストラクティングなどの機能を備えた検索抽出ツール（エキサイトサーチ）が開発され、エキサイトサービスとしてサービスを開始した。米国のExcite.comは、Ask.comに続いて2026年8月に閉鎖された（日本のエキサイトは別会社で存続している）。",
+    "description_en": "In 1994, Architext Software, the predecessor of Excite, was established by six students from Stanford University including Joe Kraus. Here, a search extraction tool (Excite Search) equipped with functions such as automatic hypertext linking, subject grouping, and automatic abstracting was developed, and service was started as Excite Service. The US Excite.com was shut down in August 2026, following Ask.com. (Excite Japan is a separate company and continues.)",
+    "ended": "2026-08"
   },
   {
     "date": "2005-03-15",
@@ -1550,8 +1552,8 @@
     ],
     "img": "vimeo.svg",
     "nationality": "United-States-of-America",
-    "description": "プロ・セミプロのクリエイターに支持されてきた動画共有プラットフォーム。2017年9月にライブ配信会社Livestreamを買収。2021年5月にIACからスピンオフしてニューヨーク証券取引所に上場（VMEO）。2025年9月10日、伊Bending Spoonsが約13.8億ドルで全株を取得し、再び非上場化することが発表された。",
-    "description_en": "Video sharing platform favored by professional and semi-pro creators. Acquired live-streaming firm Livestream in September 2017. Spun off from IAC and listed on NYSE (VMEO) in May 2021. On September 10, 2025, Italy's Bending Spoons announced a $1.38B all-cash deal to take Vimeo private."
+    "description": "プロ・セミプロのクリエイターに支持されてきた動画共有プラットフォーム。2017年9月にライブ配信会社Livestreamを買収。2021年5月にIACからスピンオフしてニューヨーク証券取引所に上場（VMEO）。2025年9月10日、伊Bending Spoonsが約13.8億ドルで全株を取得し、再び非上場化することが発表された。買収は2025年11月24日に完了した。",
+    "description_en": "Video sharing platform favored by professional and semi-pro creators. Acquired live-streaming firm Livestream in September 2017. Spun off from IAC and listed on NYSE (VMEO) in May 2021. On September 10, 2025, Italy's Bending Spoons announced a $1.38B all-cash deal to take Vimeo private. The deal closed on November 24, 2025."
   },
   {
     "date": "2007",
@@ -1581,7 +1583,7 @@
     "ended": "2023-01-31"
   },
   {
-    "date": "2016-09",
+    "date": "2016-09-20",
     "name": "TikTok",
     "type": [
       "SNS",
@@ -1820,8 +1822,8 @@
     ],
     "img": "spacex.svg",
     "nationality": "United-States-of-America",
-    "description": "イーロン・マスクによって設立された宇宙開発企業。再利用可能なロケット「Falcon 9」や衛星インターネット「Starlink」など、宇宙産業に革命をもたらしている。",
-    "description_en": "An American spacecraft manufacturer, launch service provider and satellite communications company founded by Elon Musk."
+    "description": "イーロン・マスクによって設立された宇宙開発企業。再利用可能なロケット「Falcon 9」や衛星インターネット「Starlink」など、宇宙産業に革命をもたらしている。2026年2月2日にxAI（Xを含む）を買収し、6月12日にNasdaqへ上場した。当時として史上最大のIPOだった。",
+    "description_en": "An American spacecraft manufacturer, launch service provider and satellite communications company founded by Elon Musk. It acquired xAI, including X, on February 2, 2026, and listed on Nasdaq on June 12, 2026 in what was then the largest IPO in history."
   },
   {
     "date": "2013-01-01",
@@ -2086,8 +2088,8 @@
     ],
     "img": "huggingface.svg",
     "nationality": "United-States-of-America",
-    "description": "機械学習モデルやデータセットのオープンソース共有プラットフォーム。AI開発におけるデファクトスタンダードとなっており、AIの民主化を推進している。",
-    "description_en": "A company and community that develops tools for building applications using machine learning."
+    "description": "機械学習モデルやデータセットのオープンソース共有プラットフォーム。AI開発におけるデファクトスタンダードとなっており、AIの民主化を推進している。2026年9月2日、NVIDIAが約129億ドルで買収する契約を結んだ。ブランドとオープンなプラットフォームは維持するとしている。",
+    "description_en": "A company and community that develops tools for building applications using machine learning. On September 2, 2026, NVIDIA agreed to acquire it for about $12.9 billion, pledging to keep the brand and the platform open."
   },
   {
     "date": "2009-07-26",
@@ -2229,7 +2231,7 @@
       "フィンランド",
       "平成"
     ],
-    "img": "linux.svg",
+    "img": "linux.png",
     "nationality": "Finland",
     "description": "リーナス・トーバルズによって開発された、UNIXライクなOSカーネル。オープンソース開発モデルの象徴的存在であり、サーバー、デスクトップ、組み込みシステムなど幅広く利用されている。",
     "description_en": "A UNIX-like OS kernel developed by Linus Torvalds. It is a symbol of the open source development model and is widely used in servers, desktops, embedded systems, etc."
@@ -2310,7 +2312,8 @@
     "img": "netscape.svg",
     "nationality": "United-States-of-America",
     "description": "1994年にマーク・アンドリーセンとジム・クラークが設立。同年公開のWebブラウザ「Netscape Navigator」でインターネット初期の爆発的普及を牽引したが、Microsoftの「Internet Explorer」に押されて1990年代後半の「ブラウザ戦争」に敗れた。1999年にAOLが買収し、2008年にブランドは終了。オープンソース化されたコードはMozillaプロジェクトの母体となった。",
-    "description_en": "Founded in 1994 by Marc Andreessen and Jim Clark. Released Netscape Navigator the same year and drove the explosive early growth of the consumer Web, but lost the late-1990s 'browser wars' to Microsoft's Internet Explorer. Acquired by AOL in 1999; the brand was retired in 2008. Its open-sourced codebase became the foundation of the Mozilla project."
+    "description_en": "Founded in 1994 by Marc Andreessen and Jim Clark. Released Netscape Navigator the same year and drove the explosive early growth of the consumer Web, but lost the late-1990s 'browser wars' to Microsoft's Internet Explorer. Acquired by AOL in 1999; the brand was retired in 2008. Its open-sourced codebase became the foundation of the Mozilla project.",
+    "ended": "2008-03-01"
   },
   {
     "date": "1987-02-21",
@@ -2464,7 +2467,7 @@
       "スウェーデン",
       "平成"
     ],
-    "img": "thepiratebay.svg",
+    "img": "thepiratebay.png",
     "nationality": "Sweden",
     "description": "スウェーデンの反著作権団体「Piratbyrån」によって設立された、世界で最も有名なBitTorrentインデックスサイト。数々の法的措置や強制捜査を受けながらも復活を繰り返し、インターネットの自由と著作権を巡る議論の象徴となった。",
     "description_en": "The world's most notorious BitTorrent index site, founded by the Swedish anti-copyright group Piratbyrån. Despite numerous legal battles and raids, it repeatedly resurfaced, becoming a symbol of the debate over internet freedom and copyright."
@@ -2628,8 +2631,9 @@
     ],
     "img": "arpanet.svg",
     "nationality": "United-States-of-America",
-    "description": "米国防総省の高等研究計画局（ARPA）によって構築された、世界初のパケット交換ネットワークであり、現代のインターネットの始祖。最初のメッセージは「LO」（LOGINと打とうとしてクラッシュした）だった。",
-    "description_en": "The world's first packet-switching network and the precursor to the modern Internet, built by the Advanced Research Projects Agency (ARPA). The first message sent was \"LO\" (it crashed while typing LOGIN)."
+    "description": "米国防総省の高等研究計画局（ARPA）によって構築された、世界初のパケット交換ネットワークであり、現代のインターネットの始祖。最初のメッセージは「LO」（LOGINと打とうとしてクラッシュした）だった。インターネットへの移行を終え、1990年2月28日に運用を終了した。",
+    "description_en": "The world's first packet-switching network and the precursor to the modern Internet, built by the Advanced Research Projects Agency (ARPA). The first message sent was \"LO\" (it crashed while typing LOGIN). Having handed over to the Internet, it was decommissioned on February 28, 1990.",
+    "ended": "1990-02-28"
   },
   {
     "date": "1990-12-20",
@@ -2654,8 +2658,9 @@
     ],
     "img": "mosaic.svg",
     "nationality": "United-States-of-America",
-    "description": "イリノイ大学のマーク・アンドリーセンらによって開発された、画像とテキストを同一ウィンドウ内に表示できる最初の普及型Webブラウザ。インターネットを「見る」ものへと変え、後のNetscapeやIEの基礎となった。",
-    "description_en": "The first popular web browser capable of displaying images and text in the same window, developed by Marc Andreessen and others. It transformed the Internet into a visual medium and laid the foundation for Netscape and IE."
+    "description": "イリノイ大学のマーク・アンドリーセンらによって開発された、画像とテキストを同一ウィンドウ内に表示できる最初の普及型Webブラウザ。インターネットを「見る」ものへと変え、後のNetscapeやIEの基礎となった。開発とサポートは1997年1月に終了した。",
+    "description_en": "The first popular web browser capable of displaying images and text in the same window, developed by Marc Andreessen and others. It transformed the Internet into a visual medium and laid the foundation for Netscape and IE. Development and support ended in January 1997.",
+    "ended": "1997-01"
   },
   {
     "date": "1999-02-22",
@@ -2667,8 +2672,9 @@
     ],
     "img": "imode.svg",
     "nationality": "Japan",
-    "description": "NTTドコモが開始した、世界初の成功したモバイルインターネットサービス。携帯電話だけでメールやWeb閲覧、チケット予約などができる画期的なシステムで、日本のガラケー文化の象徴となった。",
-    "description_en": "The world's first successful mobile internet service launched by NTT Docomo. A revolutionary system allowing email, web browsing, and ticket booking on mobile phones, symbolizing Japan's feature phone culture."
+    "description": "NTTドコモが開始した、世界初の成功したモバイルインターネットサービス。携帯電話だけでメールやWeb閲覧、チケット予約などができる画期的なシステムで、日本のガラケー文化の象徴となった。3G（FOMA）の停波と同じ2026年3月31日にサービスを終了した。",
+    "description_en": "The world's first successful mobile internet service launched by NTT Docomo. A revolutionary system allowing email, web browsing, and ticket booking on mobile phones, symbolizing Japan's feature phone culture. The service ended on March 31, 2026, the same day Docomo shut down its 3G (FOMA) network.",
+    "ended": "2026-03-31"
   },
   {
     "date": "1999-05-30",
@@ -2757,7 +2763,7 @@
       "日本",
       "平成"
     ],
-    "img": "mtgox.svg",
+    "img": "mtgox.png",
     "nationality": "Japan",
     "description": "かつて世界最大のビットコイン取引所だった東京の企業。2014年に約85万BTC（当時のレートで約480億円）が消失し破綻。仮想通貨のセキュリティと規制の重要性を世界に知らしめた事件。",
     "description_en": "Once the world's largest Bitcoin exchange, based in Tokyo. It collapsed in 2014 after losing about 850,000 BTC, highlighting the critical need for security and regulation in cryptocurrency.",
@@ -2786,8 +2792,8 @@
     ],
     "img": "commodore.svg",
     "nationality": "United-States-of-America",
-    "description": "「Commodore 64」は単一機種として歴史上最も売れたパソコンであり、PCを家庭に普及させた立役者。Amigaシリーズは高度なグラフィックとマルチメディア機能でクリエイターに愛された。",
-    "description_en": "The \"Commodore 64\" remains the best-selling single computer model in history, popularizing PCs in homes. The Amiga series was beloved by creators for its advanced graphics and multimedia capabilities."
+    "description": "「Commodore 64」は単一機種として歴史上最も売れたパソコンであり、PCを家庭に普及させた立役者。Amigaシリーズは高度なグラフィックとマルチメディア機能でクリエイターに愛された。1994年4月29日に破産・清算を発表した。ブランドは2025年にレトロPC愛好家のグループが買い取り、再始動している。",
+    "description_en": "The \"Commodore 64\" remains the best-selling single computer model in history, popularizing PCs in homes. The Amiga series was beloved by creators for its advanced graphics and multimedia capabilities. It announced bankruptcy and liquidation on April 29, 1994. A group from the retro-computing community bought the brand in 2025 and revived it."
   },
   {
     "date": "1995-03-01",
@@ -2839,8 +2845,8 @@
     ],
     "img": "aol.svg",
     "nationality": "United-States-of-America",
-    "description": "アメリカ・オンライン。1990年代のインターネット普及期に、ダイヤルアップ接続と独自のポータルサービスで圧倒的なシェアを誇った。キャッチフレーズ「You've Got Mail」は一世を風靡した。",
-    "description_en": "America Online. Dominated with dial-up connections and its own portal service during the internet adoption era of the 1990s. The catchphrase \"You've Got Mail\" became a cultural phenomenon."
+    "description": "アメリカ・オンライン。1990年代のインターネット普及期に、ダイヤルアップ接続と独自のポータルサービスで圧倒的なシェアを誇った。キャッチフレーズ「You've Got Mail」は一世を風靡した。2026年1月2日、伊Bending Spoonsが買収を完了した。",
+    "description_en": "America Online. Dominated with dial-up connections and its own portal service during the internet adoption era of the 1990s. The catchphrase \"You've Got Mail\" became a cultural phenomenon. Italy's Bending Spoons completed its acquisition of AOL on January 2, 2026."
   },
   {
     "date": "1969-05-01",
@@ -2904,8 +2910,8 @@
     ],
     "img": "anthropic.svg",
     "nationality": "United-States-of-America",
-    "description": "OpenAIの元研究幹部であるダリオ・アモデイ、ダニエラ・アモデイ兄妹らによって設立されたAI安全性・研究企業。「Claude」シリーズを開発し、AIの憲法（Constitutional AI）などの概念で、安全性と有益性を重視したAI開発を推進している。",
-    "description_en": "An AI safety and research company founded by former OpenAI executives Dario and Daniela Amodei. Developer of the \"Claude\" series, promoting helpful and harmless AI development through concepts like Constitutional AI."
+    "description": "OpenAIの元研究幹部であるダリオ・アモデイ、ダニエラ・アモデイ兄妹らによって設立されたAI安全性・研究企業。「Claude」シリーズを開発し、AIの憲法（Constitutional AI）などの概念で、安全性と有益性を重視したAI開発を推進している。2026年11月19日にNasdaqへ上場した（ティッカーANT）。調達額約813億ドルは史上最大のIPOとなった。",
+    "description_en": "An AI safety and research company founded by former OpenAI executives Dario and Daniela Amodei. Developer of the \"Claude\" series, promoting helpful and harmless AI development through concepts like Constitutional AI. It listed on Nasdaq on November 19, 2026 under the ticker ANT, raising about $81 billion in the largest IPO in history."
   },
   {
     "date": "2005-10-07",
@@ -3072,8 +3078,9 @@
     ],
     "img": "dalle2.svg",
     "nationality": "United-States-of-America",
-    "description": "OpenAIが開発したテキストから画像を生成するAIモデル。2022年4月に発表、7月20日にパブリックベータを開始した。同じ夏に登場したMidjourneyやStable Diffusionと並び、生成AI画像ブームに火をつけた。",
-    "description_en": "OpenAI's text-to-image model. Announced April 2022, public beta opened July 20, 2022. Together with Midjourney and Stable Diffusion the same summer, ignited the generative-AI image boom."
+    "description": "OpenAIが開発したテキストから画像を生成するAIモデル。2022年4月に発表、7月20日にパブリックベータを開始した。同じ夏に登場したMidjourneyやStable Diffusionと並び、生成AI画像ブームに火をつけた。後継のモデルに置き換えられ、2026年5月12日にAPIから削除された。",
+    "description_en": "OpenAI's text-to-image model. Announced April 2022, public beta opened July 20, 2022. Together with Midjourney and Stable Diffusion the same summer, ignited the generative-AI image boom. Superseded by newer image models, it was removed from the API on May 12, 2026.",
+    "ended": "2026-05-12"
   },
   {
     "date": "2022-08-22",
@@ -3141,8 +3148,8 @@
     ],
     "img": "cursor.svg",
     "nationality": "United-States-of-America",
-    "description": "Anysphere社が2023年3月にローンチしたVS CodeベースのAI統合エディタ。LLMをエディタ全体に組み込み、コード補完・チャット・エージェント実行をネイティブ体験として実装。AIファーストIDEというカテゴリを確立した。",
-    "description_en": "VS Code-based AI-native editor launched in March 2023 by Anysphere. Treats LLMs as a first-class part of the editor — completion, chat, and agentic execution — and effectively created the \"AI-first IDE\" category."
+    "description": "Anysphere社が2023年3月にローンチしたVS CodeベースのAI統合エディタ。LLMをエディタ全体に組み込み、コード補完・チャット・エージェント実行をネイティブ体験として実装。AIファーストIDEというカテゴリを確立した。2026年8月14日にSpaceXが買収を完了し、11月30日に名前が「Grok Build」に変わった。",
+    "description_en": "VS Code-based AI-native editor launched in March 2023 by Anysphere. Treats LLMs as a first-class part of the editor — completion, chat, and agentic execution — and effectively created the \"AI-first IDE\" category. SpaceX completed its acquisition on August 14, 2026, and renamed it Grok Build on November 30, 2026."
   },
   {
     "date": "2023-03-14",
@@ -3181,7 +3188,8 @@
     "img": "bard.svg",
     "nationality": "United-States-of-America",
     "description": "Googleが2023年3月21日にUS・UKでウェイトリスト公開した対話型AIアシスタント。当初はLaMDAベース、後にPaLM 2、Geminiへ移行。2024年2月にアプリ名がGeminiへリブランドされ、Bardのブランドは2年弱で幕を閉じた。",
-    "description_en": "Google's conversational AI, opened to a US/UK waitlist on March 21, 2023. Initially LaMDA-based, then PaLM 2, then Gemini. The app was rebranded to Gemini in February 2024, retiring the Bard name after under two years."
+    "description_en": "Google's conversational AI, opened to a US/UK waitlist on March 21, 2023. Initially LaMDA-based, then PaLM 2, then Gemini. The app was rebranded to Gemini in February 2024, retiring the Bard name after under two years.",
+    "ended": "2024-02-08"
   },
   {
     "date": "2023-04-28",
@@ -3219,8 +3227,8 @@
     ],
     "img": "xai.svg",
     "nationality": "United-States-of-America",
-    "description": "イーロン・マスクが2023年7月12日に立ち上げを公表したAI企業。「宇宙の本質を理解する」を掲げる。X（旧Twitter）と密接に連携し、Grokをはじめとするモデルファミリーを開発している。",
-    "description_en": "AI company publicly launched by Elon Musk on July 12, 2023, with the stated mission to \"understand the universe\". Closely integrated with X (formerly Twitter), it develops the Grok model family."
+    "description": "イーロン・マスクが2023年7月12日に立ち上げを公表したAI企業。「宇宙の本質を理解する」を掲げる。X（旧Twitter）と密接に連携し、Grokをはじめとするモデルファミリーを開発している。2025年3月にX（旧Twitter）を買収し、2026年2月2日には自らがSpaceXに買収されて、その傘下に入った。",
+    "description_en": "AI company publicly launched by Elon Musk on July 12, 2023, with the stated mission to \"understand the universe\". Closely integrated with X (formerly Twitter), it develops the Grok model family. It acquired X (formerly Twitter) in March 2025, and was itself acquired by SpaceX on February 2, 2026."
   },
   {
     "date": "2023-07-17",
@@ -3259,8 +3267,8 @@
     ],
     "img": "bun.svg",
     "nationality": "United-States-of-America",
-    "description": "Jarred SumnerがOven社で開発し、2023年9月8日に1.0をリリースしたJavaScriptランタイム兼パッケージマネージャ兼バンドラ。Zigで実装され、Node.js互換性と桁違いの起動速度を売りにJSツールチェーンの新潮流となった。",
-    "description_en": "JavaScript runtime, package manager, and bundler hit v1.0 on September 8, 2023. Developed by Jarred Sumner at Oven and implemented in Zig. Pitches Node.js compatibility with order-of-magnitude faster startup."
+    "description": "Jarred SumnerがOven社で開発し、2023年9月8日に1.0をリリースしたJavaScriptランタイム兼パッケージマネージャ兼バンドラ。Zigで実装され、Node.js互換性と桁違いの起動速度を売りにJSツールチェーンの新潮流となった。2025年12月2日、Anthropicによる買収が発表された。Anthropic初の企業買収だった。",
+    "description_en": "JavaScript runtime, package manager, and bundler hit v1.0 on September 8, 2023. Developed by Jarred Sumner at Oven and implemented in Zig. Pitches Node.js compatibility with order-of-magnitude faster startup. On December 2, 2025, Anthropic announced it had acquired Bun, its first acquisition."
   },
   {
     "date": "2023-11-04",
@@ -3811,5 +3819,99 @@
     "nationality": "United-States-of-America",
     "description": "Googleが2026年9月30日に発表したGemini第4世代（Gemini 4 Argon）。100万トークンの出力上限を持ち、コーディング・業務知識・サイバー防御に特化。まずFairwindプログラムのセキュリティ担当者向けに限定提供された。",
     "description_en": "Google's fourth Gemini generation (Gemini 4 Argon), announced September 30, 2026. With a one-million-token output limit and a focus on coding, enterprise knowledge work, and cyber defense, it rolled out first to vetted cyber defenders in the Fairwind Program."
+  },
+  {
+    "date": "2026-03-16",
+    "name": "Mistral 4",
+    "type": [
+      "AI",
+      "フランス",
+      "令和"
+    ],
+    "img": "mistral3.svg",
+    "nationality": "France",
+    "description": "フランスのMistral AIの第4世代モデル群。2026年3月16日に、推論・コーディング・マルチモーダルを1つにまとめたMoEモデルMistral Small 4をApache 2.0で公開し、10月6日には総パラメータ1兆・アクティブ52Bの旗艦Mistral Large 4を発表した。",
+    "description_en": "The fourth generation of France's Mistral AI models. On March 16, 2026 it released Mistral Small 4, an Apache 2.0 MoE model that folds reasoning, coding and multimodal work into one, and on October 6 it announced the flagship Mistral Large 4, with 1 trillion total and 52B active parameters."
+  },
+  {
+    "date": "2026-11-16",
+    "name": "Qwen4",
+    "type": [
+      "AI",
+      "中国",
+      "令和"
+    ],
+    "img": "qwen.svg",
+    "nationality": "China",
+    "description": "アリババが2026年11月16日に発表した第4世代の大規模言語モデル。旗艦のQwen4-Maxは総パラメータ2.4兆・トークンあたりアクティブ71BのスパースMoEで、画像入力と100万トークンの文脈長を備える。12月には小型モデルのオープンウェイトも公開された。",
+    "description_en": "Alibaba's fourth-generation LLM family, announced on November 16, 2026. The flagship Qwen4-Max is a sparse MoE with 2.4 trillion total and 71B active parameters per token, native vision and a one-million-token context window. Smaller open-weight models followed in December."
+  },
+  {
+    "date": "1994-12-03",
+    "name": "PlayStation",
+    "type": [
+      "Game",
+      "hardware",
+      "日本",
+      "平成"
+    ],
+    "img": "playstation.svg",
+    "nationality": "Japan",
+    "description": "ソニー・コンピュータエンタテインメントが1994年12月3日に日本で発売した家庭用ゲーム機。CD-ROMと3Dポリゴン描画を武器に、任天堂とセガが握っていた市場をひっくり返し、初代だけで1億台以上を売った。以後PS2〜PS5と続くシリーズの起点。",
+    "description_en": "Sony Computer Entertainment's home console, released in Japan on December 3, 1994. Built around CD-ROMs and 3D polygon graphics, it upended a market held by Nintendo and Sega and sold more than 100 million units, starting the line that runs through PS2 to PS5."
+  },
+  {
+    "date": "1995-08-16",
+    "name": "Internet Explorer",
+    "type": [
+      "service",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "internetexplorer.svg",
+    "nationality": "United-States-of-America",
+    "description": "マイクロソフトが1995年8月16日に公開したWebブラウザ。NCSA Mosaicのライセンスを元に作られ、Windowsへの標準搭載でNetscapeとのブラウザ戦争に勝ち、2000年代前半にはシェア9割を超えた。その抱き合わせは米司法省の独禁法訴訟にもなった。2022年6月15日にサポートを終了し、Edgeに道を譲った。",
+    "description_en": "Microsoft's web browser, first released on August 16, 1995. Built on licensed NCSA Mosaic code and bundled with Windows, it won the browser war against Netscape and passed 90% share in the early 2000s; the bundling led to the US antitrust case against Microsoft. Support ended on June 15, 2022, in favor of Edge.",
+    "ended": "2022-06-15"
+  },
+  {
+    "date": "2004-04-01",
+    "name": "Gmail",
+    "type": [
+      "service",
+      "Communication",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "gmail.svg",
+    "nationality": "United-States-of-America",
+    "description": "Googleが2004年4月1日に招待制で公開したWebメール。当時の無料メールが数MBだった時代に1GBの容量を配り、エイプリルフールの冗談と疑われた。Ajaxを使った軽快な画面とスレッド表示で、Webアプリの可能性を広く示した。",
+    "description_en": "Google's webmail, opened by invitation on April 1, 2004. It offered 1 GB of storage when free mail gave a few megabytes, so many took it for an April Fools' joke. Its Ajax interface and threaded conversations showed how capable a web app could be."
+  },
+  {
+    "date": "2004-11-09",
+    "name": "Firefox",
+    "type": [
+      "service",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "firefox.svg",
+    "nationality": "United-States-of-America",
+    "description": "Mozillaが2004年11月9日に1.0を公開したオープンソースのWebブラウザ。Netscapeのソースコードを源流に持ち、タブブラウズやポップアップブロック、拡張機能で、停滞していたInternet Explorerの独占を崩した。",
+    "description_en": "Mozilla's open-source web browser, which reached 1.0 on November 9, 2004. Descended from Netscape's source code, it broke Internet Explorer's stagnant monopoly with tabbed browsing, pop-up blocking and extensions."
+  },
+  {
+    "date": "2008-09-02",
+    "name": "Google Chrome",
+    "type": [
+      "service",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "chrome.svg",
+    "nationality": "United-States-of-America",
+    "description": "Googleが2008年9月2日にベータ公開したWebブラウザ。タブごとにプロセスを分ける設計と高速なJavaScriptエンジンV8で、Webアプリを前提にしたブラウザの基準を作った。2012年ごろから世界シェア首位に立ち、オープンソース版のChromiumはEdgeなど多くのブラウザの土台になっている。",
+    "description_en": "Google's web browser, released in beta on September 2, 2008. Its process-per-tab design and fast V8 JavaScript engine set the bar for browsers built for web apps. It has led global share since around 2012, and its open-source base, Chromium, underpins Edge and many other browsers."
   }
 ]

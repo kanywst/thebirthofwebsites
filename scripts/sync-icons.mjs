@@ -132,9 +132,31 @@ const MAP = {
   // Discontinued
   "stadia.svg": { si: "stadia" },
 
-  // Not in either source
-  "heroku.svg": { fallback: "H" },
-  "googlewave.svg": { fallback: "GW" },
+  // Long-standing brands that used to be letter placeholders
+  "cpp.svg": { si: "cplusplus" },
+  "go.svg": { si: "go" },
+  "rust.svg": { si: "rust" },
+  "swift.svg": { si: "swift" },
+  "kotlin.svg": { si: "kotlin" },
+  "typescript.svg": { si: "typescript" },
+  "macos.svg": { si: "macos" },
+  "android.svg": { si: "android" },
+  "ios.svg": { si: "ios" },
+  "git.svg": { si: "git" },
+  "nokia.svg": { si: "nokia" },
+  "grab.svg": { si: "grab" },
+  "infosys.svg": { si: "infosys" },
+  "sega.svg": { si: "sega" },
+  "amd.svg": { si: "amd" },
+  "arm.svg": { si: "arm" },
+  "qualcomm.svg": { si: "qualcomm" },
+  "tesla.svg": { si: "tesla" },
+  "commodore.svg": { si: "commodore" },
+  "anthropic.svg": { lh: "anthropic", hex: "D97757" },
+  "deepmind.svg": { lh: "deepmind-color", fallback: "DM" },
+
+  // Not in either source. heroku.svg and googlewave.svg come from
+  // Wikimedia Commons and are not generated here.
   "googlereader.svg": { fallback: "GR" },
 
   // Malware / security incidents — no brand logos exist, use glyph fallbacks
