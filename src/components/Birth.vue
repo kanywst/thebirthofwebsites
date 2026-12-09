@@ -1,19 +1,30 @@
 <script setup lang="ts">
-import { computed, ref } from "vue"
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue"
 import { useI18n } from "vue-i18n"
 import {
   items as allItems,
   countByTag,
   countEnded,
   filterByTag,
-  filterEnded,
+  type Item,
   searchByKeyword,
   sortByDate,
 } from "@/lib/items"
-
-// Sentinel filter value for the "discontinued" chip — `ended` lives outside the
-// `type` array, so it can't go through filterByTag like the other filters.
-const ENDED_FILTER = "__ended__"
+import {
+  famousYounger,
+  graveyard as graveyardOf,
+  isBornYear,
+  lifespanYears,
+  MAX_BORN_YEAR,
+  MIN_BORN_YEAR,
+  pageTitle,
+  parseRoute,
+  type Route,
+  routePath,
+  slugify,
+  yearOf,
+  youngerThan,
+} from "@/lib/share"
 
 const TYPE_FILTERS = [
   "All",
@@ -81,29 +92,184 @@ const NATIONALITY_FILTERS = [
 
 const ERA_FILTERS = ["令和", "平成", "昭和", "大正", "明治"] as const
 
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 
 const keyword = ref("")
 const activeFilter = ref<string>("All")
 const publicPath = import.meta.env.BASE_URL
+const total = allItems.length
 
 const sortedItems = sortByDate(allItems)
+const graveyardItems = graveyardOf(allItems)
 
+// ---- Routing: /born/<year>/, /graveyard/, /c/<slug>/ (see src/lib/share.ts).
+// scripts/build-pages.mjs writes a static HTML file for each of these paths so
+// link previews work; here we only read and push the path.
+const slugs = new Map(allItems.map((item) => [item.name, slugify(item.name)]))
+const slugSet = new Set(slugs.values())
+const slugOf = (item: Item) => slugs.get(item.name) ?? ""
+
+function currentPath(): string {
+  const { pathname } = window.location
+  return pathname.startsWith(publicPath) ? pathname.slice(publicPath.length) : ""
+}
+
+const route = ref<Route>(parseRoute(currentPath(), slugSet))
+
+function navigate(next: Route) {
+  const url = publicPath + routePath(next)
+  if (window.location.pathname !== url) window.history.pushState(null, "", url)
+  route.value = next
+}
+
+watch(route, (r) => {
+  document.title = pageTitle(r, allItems)
+})
+
+const onPopState = () => {
+  route.value = parseRoute(currentPath(), slugSet)
+}
+
+// ---- Birth year
+const bornYear = computed(() => (route.value.kind === "born" ? route.value.year : null))
+const yearInput = ref(bornYear.value == null ? "" : String(bornYear.value))
+const onlyYounger = ref(false)
+
+watch(bornYear, (year) => {
+  if (year != null) yearInput.value = String(year)
+})
+
+function onYearInput() {
+  const raw = String(yearInput.value ?? "")
+  const year = Number(raw)
+  if (raw.length === 4 && isBornYear(year)) navigate({ kind: "born", year })
+  else if (raw === "" && route.value.kind === "born") navigate({ kind: "home" })
+}
+
+const youngerCount = computed(() =>
+  bornYear.value == null ? 0 : youngerThan(allItems, bornYear.value).length,
+)
+const youngerExamples = computed(() =>
+  bornYear.value == null ? [] : famousYounger(allItems, bornYear.value, 3).map((x) => x.name),
+)
+
+function listNames(names: readonly string[]): string {
+  return new Intl.ListFormat(locale.value === "ja" ? "ja" : "en", { type: "conjunction" }).format(
+    names,
+  )
+}
+
+const isYounger = (item: Item) => bornYear.value != null && yearOf(item.date) > bornYear.value
+
+// ---- Graveyard
+const isGraveyard = computed(() => route.value.kind === "graveyard")
+
+function toggleGraveyard() {
+  activeFilter.value = "All"
+  navigate(isGraveyard.value ? { kind: "home" } : { kind: "graveyard" })
+}
+
+// ---- Card permalinks
+const targetSlug = computed(() => (route.value.kind === "card" ? route.value.slug : null))
+
+async function scrollToTarget(behavior: ScrollBehavior = "smooth") {
+  const slug = targetSlug.value
+  if (slug == null) return
+  // A filter or search left over from before (e.g. after Back) can hide the
+  // card; clear them so the permalink always shows its card.
+  if (!filteredItems.value.some((item) => slugify(item.name) === slug)) {
+    activeFilter.value = "All"
+    keyword.value = ""
+  }
+  await nextTick()
+  document.getElementById(`card-${slug}`)?.scrollIntoView({ block: "start", behavior })
+}
+
+watch(targetSlug, () => scrollToTarget())
+
+// On a direct visit, logos and fonts above the card are still loading and shift
+// the layout, so jump now and again once the page has finished loading.
+const rescroll = () => scrollToTarget("instant")
+
+onMounted(() => {
+  window.addEventListener("popstate", onPopState)
+  scrollToTarget("instant")
+  if (document.readyState !== "complete") window.addEventListener("load", rescroll, { once: true })
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener("popstate", onPopState)
+  window.removeEventListener("load", rescroll)
+})
+
+// ---- Sharing
+function shareUrl(r: Route): string {
+  return new URL(publicPath + routePath(r), window.location.origin).href
+}
+
+function xIntent(text: string, url: string): string {
+  return `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`
+}
+
+const copied = ref<string | null>(null)
+
+async function copyLink(url: string, key: string) {
+  try {
+    await navigator.clipboard.writeText(url)
+  } catch {
+    // Clipboard can be blocked (insecure context, permissions); the URL bar
+    // already shows the link, so there is nothing else to do.
+  }
+  copied.value = key
+  window.setTimeout(() => {
+    if (copied.value === key) copied.value = null
+  }, 1500)
+}
+
+function cardLink(item: Item) {
+  const next: Route = { kind: "card", slug: slugOf(item) }
+  navigate(next)
+  copyLink(shareUrl(next), slugOf(item))
+}
+
+function cardShareText(item: Item): string {
+  return item.ended
+    ? t("share.cardTextEnded", {
+        name: item.name,
+        date: item.date,
+        ended: item.ended,
+        n: lifespanYears(item) ?? 0,
+      })
+    : t("share.cardText", { name: item.name, date: item.date })
+}
+
+const bornShareText = computed(() =>
+  bornYear.value == null
+    ? ""
+    : t("born.share", {
+        year: bornYear.value,
+        younger: youngerCount.value,
+        total,
+        names: listNames(youngerExamples.value),
+      }),
+)
+
+// ---- Filtering
 const filteredItems = computed(() => {
-  const base =
-    activeFilter.value === ENDED_FILTER
-      ? filterEnded(sortedItems)
-      : filterByTag(sortedItems, activeFilter.value)
-  return searchByKeyword(base, keyword.value)
+  let list = isGraveyard.value ? graveyardItems : filterByTag(sortedItems, activeFilter.value)
+  if (onlyYounger.value && bornYear.value != null) list = list.filter(isYounger)
+  return searchByKeyword(list, keyword.value)
 })
 
 function selectFilter(filter: string) {
   activeFilter.value = activeFilter.value === filter ? "All" : filter
+  if (isGraveyard.value) navigate({ kind: "home" })
 }
 
 // Counts are over the full, constant dataset, so they never change — compute
 // them once instead of re-running countByTag on every render inside v-for.
-const counts: Record<string, number> = { [ENDED_FILTER]: countEnded(allItems) }
+const endedCount = countEnded(allItems)
+const counts: Record<string, number> = {}
 for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) {
   counts[filter] = countByTag(allItems, filter)
 }
@@ -120,6 +286,45 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
         class="search-input"
       >
     </div>
+
+    <section class="born-box" :aria-label="$t('born.label')">
+      <label class="born-label" for="born-year">{{ $t("born.label") }}</label>
+      <input
+        id="born-year"
+        v-model="yearInput"
+        type="text"
+        inputmode="numeric"
+        maxlength="4"
+        pattern="[0-9]{4}"
+        :placeholder="$t('born.placeholder')"
+        :title="`${MIN_BORN_YEAR}–${MAX_BORN_YEAR}`"
+        class="born-input"
+        @input="onYearInput"
+      >
+      <template v-if="bornYear != null">
+        <p class="born-result">
+          <strong>{{ $t("born.result", { younger: youngerCount, total }) }}</strong>
+          <span v-if="youngerExamples.length">
+            · {{ $t("born.examples", { names: listNames(youngerExamples) }) }}
+          </span>
+        </p>
+        <div class="share-row">
+          <label class="only-younger">
+            <input v-model="onlyYounger" type="checkbox">
+            {{ $t("born.onlyYounger") }}
+          </label>
+          <a
+            :href="xIntent(bornShareText, shareUrl(route))"
+            target="_blank"
+            rel="noopener"
+            class="share-btn"
+          >{{ $t("share.x") }}</a>
+          <button type="button" class="share-btn" @click="copyLink(shareUrl(route), 'born')">
+            {{ copied === "born" ? $t("share.copied") : $t("share.copy") }}
+          </button>
+        </div>
+      </template>
+    </section>
 
     <section class="filters-container" :aria-label="$t('filters.label.section')">
       <div class="filter-group">
@@ -186,29 +391,70 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
         <div class="filter-scroll" role="group" aria-labelledby="filter-label-status">
           <button
             type="button"
-            :aria-pressed="activeFilter === ENDED_FILTER"
-            :class="['filter-chip', 'chip-ended', { active: activeFilter === ENDED_FILTER }]"
-            @click="selectFilter(ENDED_FILTER)"
+            :aria-pressed="isGraveyard"
+            :class="['filter-chip', 'chip-ended', { active: isGraveyard }]"
+            @click="toggleGraveyard"
           >
             <span aria-hidden="true">🪦</span> {{ $t("filters.status.ended") }}
-            <span class="count">{{ counts[ENDED_FILTER] }}</span>
+            <span class="count">{{ endedCount }}</span>
           </button>
         </div>
+      </div>
+    </section>
+
+    <section v-if="isGraveyard" class="graveyard-banner">
+      <h2 class="graveyard-title">
+        <span aria-hidden="true">🪦</span> {{ $t("graveyard.title", { count: endedCount }) }}
+      </h2>
+      <p class="graveyard-subtitle">{{ $t("graveyard.subtitle") }}</p>
+      <div class="share-row">
+        <a
+          :href="xIntent($t('graveyard.share', { count: endedCount }), shareUrl(route))"
+          target="_blank"
+          rel="noopener"
+          class="share-btn"
+        >{{ $t("share.x") }}</a>
+        <button type="button" class="share-btn" @click="copyLink(shareUrl(route), 'graveyard')">
+          {{ copied === "graveyard" ? $t("share.copied") : $t("share.copy") }}
+        </button>
+        <button type="button" class="share-btn" @click="toggleGraveyard">
+          {{ $t("graveyard.back") }}
+        </button>
       </div>
     </section>
 
     <section class="grid-container" aria-label="Timeline">
       <article
         v-for="item in filteredItems"
+        :id="`card-${slugOf(item)}`"
         :key="item.name"
-        :class="['card', { 'is-ended': item.ended }]"
+        :class="[
+          'card',
+          {
+            'is-ended': item.ended,
+            'is-younger': isYounger(item),
+            'is-target': targetSlug === slugOf(item),
+          },
+        ]"
       >
         <span v-if="item.ended" class="ended-badge">
           <span aria-hidden="true">🪦</span> {{ $t("filters.badge.ended") }}
-          <span class="ended-date">{{ item.ended }}</span>
+          <span class="ended-date">
+            {{ item.ended }} · {{ $t("graveyard.lived", { n: lifespanYears(item) ?? 0 }) }}
+          </span>
         </span>
+        <span v-else-if="isYounger(item)" class="younger-badge">{{ $t("born.badge") }}</span>
         <header class="card-header">
           <span class="date">{{ item.date }}</span>
+          <button
+            type="button"
+            class="card-link"
+            :aria-label="$t('share.card')"
+            :title="$t('share.card')"
+            @click="cardLink(item)"
+          >
+            {{ copied === slugOf(item) ? "✓" : "🔗" }}
+          </button>
           <img
             :src="`${publicPath}flag/${item.nationality}.png`"
             class="flag"
@@ -223,6 +469,14 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
           <p class="desc">
             {{ locale === "en" && item.description_en ? item.description_en : item.description }}
           </p>
+          <div v-if="targetSlug === slugOf(item)" class="share-row card-share">
+            <a
+              :href="xIntent(cardShareText(item), shareUrl(route))"
+              target="_blank"
+              rel="noopener"
+              class="share-btn"
+            >{{ $t("share.x") }}</a>
+          </div>
         </div>
       </article>
     </section>
@@ -326,6 +580,153 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
   font-size: 0.8em;
   margin-left: 4px;
   opacity: 0.8;
+}
+
+.born-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem 1rem;
+  margin: -1rem auto 2.5rem;
+  max-width: 800px;
+  text-align: center;
+}
+
+.born-label {
+  font-family: var(--font-heading);
+  font-weight: bold;
+}
+
+.born-input {
+  width: 7.5rem;
+  padding: 0.5rem 0.9rem;
+  font-size: 1.1rem;
+  font-family: var(--font-heading);
+  text-align: center;
+  background: var(--bg-color);
+  color: var(--text-color);
+  border: var(--border-width) solid var(--text-color);
+  border-radius: var(--border-radius);
+  box-shadow: 3px 3px 0 var(--text-color);
+}
+
+.born-result {
+  flex-basis: 100%;
+  margin: 0.4rem 0 0;
+  font-size: 1.15rem;
+}
+
+.share-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.share-btn,
+.share-btn:hover,
+.share-btn:focus-visible {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--bg-color);
+  background: var(--text-color);
+  border: var(--border-width) solid var(--text-color);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.share-btn:hover {
+  opacity: 0.85;
+}
+
+.only-younger {
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.graveyard-banner {
+  margin: -1rem 0 2.5rem;
+  padding: 1.2rem 1.5rem;
+  text-align: center;
+  background: var(--ended-bg);
+  border: var(--border-width) dashed var(--ended-badge-border);
+  border-radius: var(--border-radius);
+}
+
+.graveyard-title {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.graveyard-subtitle {
+  margin: 0.2rem 0 0.8rem;
+  color: var(--muted-color);
+}
+
+.younger-badge {
+  position: absolute;
+  top: -0.7rem;
+  right: -0.5rem;
+  z-index: 1;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.72rem;
+  font-weight: bold;
+  color: var(--bg-color);
+  background: var(--text-color);
+  border-radius: 999px;
+  transform: rotate(4deg);
+}
+
+.card.is-younger {
+  outline: 3px solid var(--text-color);
+  outline-offset: 3px;
+}
+
+.card.is-target {
+  scroll-margin-top: 130px;
+  animation: target-pulse 1.2s ease 2;
+  outline: 4px solid #f5a623;
+  outline-offset: 4px;
+}
+
+/* The header stacks into three rows on narrow screens (see Header.vue). */
+@media (max-width: 600px) {
+  .card.is-target {
+    scroll-margin-top: 215px;
+  }
+}
+
+@keyframes target-pulse {
+  50% {
+    outline-offset: 10px;
+  }
+}
+
+.card-link {
+  margin-left: auto;
+  margin-right: 0.6rem;
+  padding: 0 0.3rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0.45;
+}
+
+.card:hover .card-link,
+.card-link:focus-visible {
+  opacity: 1;
+  border-color: var(--flag-border);
+}
+
+.card-share {
+  margin-top: 0.8rem;
 }
 
 .grid-container {
