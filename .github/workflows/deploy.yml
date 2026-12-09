@@ -12,8 +12,11 @@ permissions:
   pages: write
   id-token: write
 
+# One group per ref. A single shared group let a newer pull request's
+# pending run replace another pull request's pending run, so that one never
+# got CI. Deploys only happen on master, so they still never overlap.
 concurrency:
-  group: "pages"
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
