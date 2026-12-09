@@ -1807,7 +1807,7 @@
       "アメリカ",
       "平成"
     ],
-    "img": "snowflake.svg",
+    "img": "snowflake.png",
     "nationality": "United-States-of-America",
     "description": "クラウドネイティブなデータウェアハウスプラットフォーム。コンピュートとストレージを分離したアーキテクチャにより、柔軟なスケーリングとデータ共有を実現した。",
     "description_en": "A cloud computing-based data cloud company. It offers a data-storage and analytics service, generally termed \"data-as-a-service\"."
