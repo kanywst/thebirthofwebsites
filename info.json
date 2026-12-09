@@ -3811,5 +3811,31 @@
     "nationality": "United-States-of-America",
     "description": "Googleが2026年9月30日に発表したGemini第4世代（Gemini 4 Argon）。100万トークンの出力上限を持ち、コーディング・業務知識・サイバー防御に特化。まずFairwindプログラムのセキュリティ担当者向けに限定提供された。",
     "description_en": "Google's fourth Gemini generation (Gemini 4 Argon), announced September 30, 2026. With a one-million-token output limit and a focus on coding, enterprise knowledge work, and cyber defense, it rolled out first to vetted cyber defenders in the Fairwind Program."
+  },
+  {
+    "date": "2026-03-16",
+    "name": "Mistral 4",
+    "type": [
+      "AI",
+      "フランス",
+      "令和"
+    ],
+    "img": "mistral3.svg",
+    "nationality": "France",
+    "description": "フランスのMistral AIの第4世代モデル群。2026年3月16日に、推論・コーディング・マルチモーダルを1つにまとめたMoEモデルMistral Small 4をApache 2.0で公開し、10月6日には総パラメータ1兆・アクティブ52Bの旗艦Mistral Large 4を発表した。",
+    "description_en": "The fourth generation of France's Mistral AI models. On March 16, 2026 it released Mistral Small 4, an Apache 2.0 MoE model that folds reasoning, coding and multimodal work into one, and on October 6 it announced the flagship Mistral Large 4, with 1 trillion total and 52B active parameters."
+  },
+  {
+    "date": "2026-11-16",
+    "name": "Qwen4",
+    "type": [
+      "AI",
+      "中国",
+      "令和"
+    ],
+    "img": "qwen.svg",
+    "nationality": "China",
+    "description": "アリババが2026年11月16日に発表した第4世代の大規模言語モデル。旗艦のQwen4-Maxは総パラメータ2.4兆・トークンあたりアクティブ71BのスパースMoEで、画像入力と100万トークンの文脈長を備える。12月には小型モデルのオープンウェイトも公開された。",
+    "description_en": "Alibaba's fourth-generation LLM family, announced on November 16, 2026. The flagship Qwen4-Max is a sparse MoE with 2.4 trillion total and 71B active parameters per token, native vision and a one-million-token context window. Smaller open-weight models followed in December."
   }
 ]
