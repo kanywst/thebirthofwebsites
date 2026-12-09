@@ -3837,5 +3837,72 @@
     "nationality": "China",
     "description": "アリババが2026年11月16日に発表した第4世代の大規模言語モデル。旗艦のQwen4-Maxは総パラメータ2.4兆・トークンあたりアクティブ71BのスパースMoEで、画像入力と100万トークンの文脈長を備える。12月には小型モデルのオープンウェイトも公開された。",
     "description_en": "Alibaba's fourth-generation LLM family, announced on November 16, 2026. The flagship Qwen4-Max is a sparse MoE with 2.4 trillion total and 71B active parameters per token, native vision and a one-million-token context window. Smaller open-weight models followed in December."
+  },
+  {
+    "date": "1994-12-03",
+    "name": "PlayStation",
+    "type": [
+      "Game",
+      "hardware",
+      "日本",
+      "平成"
+    ],
+    "img": "playstation.svg",
+    "nationality": "Japan",
+    "description": "ソニー・コンピュータエンタテインメントが1994年12月3日に日本で発売した家庭用ゲーム機。CD-ROMと3Dポリゴン描画を武器に、任天堂とセガが握っていた市場をひっくり返し、初代だけで1億台以上を売った。以後PS2〜PS5と続くシリーズの起点。",
+    "description_en": "Sony Computer Entertainment's home console, released in Japan on December 3, 1994. Built around CD-ROMs and 3D polygon graphics, it upended a market held by Nintendo and Sega and sold more than 100 million units, starting the line that runs through PS2 to PS5."
+  },
+  {
+    "date": "1995-08-16",
+    "name": "Internet Explorer",
+    "type": [
+      "service",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "internetexplorer.svg",
+    "nationality": "United-States-of-America",
+    "description": "マイクロソフトが1995年8月16日に公開したWebブラウザ。NCSA Mosaicのライセンスを元に作られ、Windowsへの標準搭載でNetscapeとのブラウザ戦争に勝ち、2000年代前半にはシェア9割を超えた。その抱き合わせは米司法省の独禁法訴訟にもなった。2022年6月15日にサポートを終了し、Edgeに道を譲った。",
+    "description_en": "Microsoft's web browser, first released on August 16, 1995. Built on licensed NCSA Mosaic code and bundled with Windows, it won the browser war against Netscape and passed 90% share in the early 2000s; the bundling led to the US antitrust case against Microsoft. Support ended on June 15, 2022, in favor of Edge."
+  },
+  {
+    "date": "2004-04-01",
+    "name": "Gmail",
+    "type": [
+      "service",
+      "Communication",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "gmail.svg",
+    "nationality": "United-States-of-America",
+    "description": "Googleが2004年4月1日に招待制で公開したWebメール。当時の無料メールが数MBだった時代に1GBの容量を配り、エイプリルフールの冗談と疑われた。Ajaxを使った軽快な画面とスレッド表示で、Webアプリの可能性を広く示した。",
+    "description_en": "Google's webmail, opened by invitation on April 1, 2004. It offered 1 GB of storage when free mail gave a few megabytes, so many took it for an April Fools' joke. Its Ajax interface and threaded conversations showed how capable a web app could be."
+  },
+  {
+    "date": "2004-11-09",
+    "name": "Firefox",
+    "type": [
+      "service",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "firefox.svg",
+    "nationality": "United-States-of-America",
+    "description": "Mozillaが2004年11月9日に1.0を公開したオープンソースのWebブラウザ。Netscapeのソースコードを源流に持ち、タブブラウズやポップアップブロック、拡張機能で、停滞していたInternet Explorerの独占を崩した。",
+    "description_en": "Mozilla's open-source web browser, which reached 1.0 on November 9, 2004. Descended from Netscape's source code, it broke Internet Explorer's stagnant monopoly with tabbed browsing, pop-up blocking and extensions."
+  },
+  {
+    "date": "2008-09-02",
+    "name": "Google Chrome",
+    "type": [
+      "service",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "chrome.svg",
+    "nationality": "United-States-of-America",
+    "description": "Googleが2008年9月2日にベータ公開したWebブラウザ。タブごとにプロセスを分ける設計と高速なJavaScriptエンジンV8で、Webアプリを前提にしたブラウザの基準を作った。2012年ごろから世界シェア首位に立ち、オープンソース版のChromiumはEdgeなど多くのブラウザの土台になっている。",
+    "description_en": "Google's web browser, released in beta on September 2, 2008. Its process-per-tab design and fast V8 JavaScript engine set the bar for browsers built for web apps. It has led global share since around 2012, and its open-source base, Chromium, underpins Edge and many other browsers."
   }
 ]
