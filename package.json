@@ -9,7 +9,7 @@
   "packageManager": "pnpm@10.33.2",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc -b --noEmit && vite build",
+    "build": "vue-tsc -b --noEmit && vite build && node scripts/build-pages.mjs",
     "preview": "vite preview",
     "typecheck": "vue-tsc -b --noEmit",
     "lint": "biome check",
@@ -37,7 +37,7 @@
     "vue-tsc": "^3.3.14"
   },
   "engines": {
-    "node": "^20.19.0 || >=22.12.0",
+    "node": ">=22.18.0",
     "pnpm": ">=10.0.0"
   },
   "pnpm": {
