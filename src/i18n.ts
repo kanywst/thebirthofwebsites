@@ -95,6 +95,31 @@ const en = {
       ended: "R.I.P.",
     },
   },
+  born: {
+    label: "Your birth year",
+    placeholder: "e.g. 1995",
+    result: "{younger} of {total} are younger than you",
+    examples: "including {names}",
+    onlyYounger: "Show only the younger ones",
+    badge: "Younger than you",
+    share:
+      "Born in {year}: {younger} of {total} IT services are younger than me, including {names}.",
+  },
+  graveyard: {
+    title: "{count} services that died",
+    subtitle: "Most recent first, with how long each one lived.",
+    back: "Back to the full timeline",
+    lived: "lived {n}y",
+    share: "{count} services that died, and how long each one lived.",
+  },
+  share: {
+    x: "Share on X",
+    copy: "Copy link",
+    copied: "Link copied",
+    card: "Link to this card",
+    cardText: "{name}: born {date}.",
+    cardTextEnded: "{name}: born {date}, died {ended} ({n} years).",
+  },
 }
 
 export type MessageSchema = typeof en
@@ -193,6 +218,31 @@ const ja: MessageSchema = {
     badge: {
       ended: "R.I.P.",
     },
+  },
+  born: {
+    label: "生まれ年",
+    placeholder: "例: 1995",
+    result: "{total}件中 {younger}件があなたより年下",
+    examples: "{names} も年下",
+    onlyYounger: "年下だけ表示",
+    badge: "あなたより年下",
+    share:
+      "{year}年生まれの自分より、{names} も年下だった。IT 企業・サービス {total}件中 {younger}件が年下。",
+  },
+  graveyard: {
+    title: "サービス終了 {count}件",
+    subtitle: "終了が新しい順に。それぞれ何年生きたか。",
+    back: "年表すべてに戻る",
+    lived: "享年{n}",
+    share: "終了した IT サービス {count}件と、それぞれ何年生きたか。",
+  },
+  share: {
+    x: "X でシェア",
+    copy: "リンクをコピー",
+    copied: "コピーしました",
+    card: "このカードへのリンク",
+    cardText: "{name} の誕生日は {date}。",
+    cardTextEnded: "{name}: {date} 誕生、{ended} 終了（享年{n}）。",
   },
 }
 
