@@ -3752,8 +3752,8 @@
     ],
     "img": "musespark.svg",
     "nationality": "United-States-of-America",
-    "description": "Meta Superintelligence Labsが2026年4月8日に発表した新シリーズ最初の大規模言語モデル。オープンウェイトのLlamaに代わってMeta AIアシスタントの基盤となり、推論とマルチモーダル認識を強化した。重みは非公開。",
-    "description_en": "The first model in a new series from Meta Superintelligence Labs, announced April 8, 2026. Replacing the open-weight Llama line as the foundation of the Meta AI assistant, it strengthened reasoning and multimodal perception; its weights are not public."
+    "description": "Meta Superintelligence Labsが2026年4月8日に発表した新シリーズ最初の大規模言語モデル。オープンウェイトのLlamaに代わってMeta AIアシスタントの基盤となり、推論とマルチモーダル認識を強化した。当初は重みを公開しなかったが、2026年10月15日に816B（アクティブ42B）のMoEモデル「Muse Spark Open」として独自のMuse Model Licenseで重みを公開した。",
+    "description_en": "The first model in a new series from Meta Superintelligence Labs, announced April 8, 2026. Replacing the open-weight Llama line as the foundation of the Meta AI assistant, it strengthened reasoning and multimodal perception. Its weights were closed at first; on October 15, 2026 Meta released them as Muse Spark Open, an 816B (42B active) MoE model under its own Muse Model License."
   },
   {
     "date": "2026-07-16",
