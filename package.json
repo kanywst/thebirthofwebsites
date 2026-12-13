@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "vue": "^3.5.47",
-    "vue-i18n": "^11.4.25"
+    "vue-i18n": "^11.4.28"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
