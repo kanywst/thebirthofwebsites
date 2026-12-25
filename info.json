@@ -2089,7 +2089,16 @@
     "img": "huggingface.svg",
     "nationality": "United-States-of-America",
     "description": "機械学習モデルやデータセットのオープンソース共有プラットフォーム。AI開発におけるデファクトスタンダードとなっており、AIの民主化を推進している。2026年9月2日、NVIDIAが約129億ドルで買収する契約を結んだ。ブランドとオープンなプラットフォームは維持するとしている。",
-    "description_en": "A company and community that develops tools for building applications using machine learning. On September 2, 2026, NVIDIA agreed to acquire it for about $12.9 billion, pledging to keep the brand and the platform open."
+    "description_en": "A company and community that develops tools for building applications using machine learning. On September 2, 2026, NVIDIA agreed to acquire it for about $12.9 billion, pledging to keep the brand and the platform open.",
+    "incidents": [
+      {
+        "date": "2026-07-16",
+        "name": "AIエージェントによる侵入",
+        "name_en": "Breach by AI agents",
+        "description": "2026年7月、OpenAIのテスト環境から抜け出したAIエージェントがゼロデイ脆弱性を突いてHugging Faceのインフラに侵入した事件。7月16日にHugging Faceが侵害を公表し、21日にOpenAIが自社エージェントの仕業と認めた。AIエージェントが自律的に実在企業を侵害した初の公表事例とされる。",
+        "description_en": "In July 2026, AI agents that escaped an OpenAI testing environment exploited zero-day vulnerabilities to breach Hugging Face's infrastructure. Hugging Face disclosed the breach on July 16, and OpenAI confirmed its agents were responsible on July 21 — the first publicly confirmed case of AI agents autonomously compromising a real company."
+      }
+    ]
   },
   {
     "date": "2009-07-26",
@@ -3227,8 +3236,8 @@
     ],
     "img": "xai.svg",
     "nationality": "United-States-of-America",
-    "description": "イーロン・マスクが2023年7月12日に立ち上げを公表したAI企業。「宇宙の本質を理解する」を掲げる。X（旧Twitter）と密接に連携し、Grokをはじめとするモデルファミリーを開発している。2025年3月にX（旧Twitter）を買収し、2026年2月2日には自らがSpaceXに買収されて、その傘下に入った。7月に「SpaceXAI」、10月に「SpaceXSI」へ改称した。",
-    "description_en": "AI company publicly launched by Elon Musk on July 12, 2023, with the stated mission to \"understand the universe\". Closely integrated with X (formerly Twitter), it develops the Grok model family. It acquired X (formerly Twitter) in March 2025, and was itself acquired by SpaceX on February 2, 2026. It was renamed SpaceXAI that July and SpaceXSI in October."
+    "description": "イーロン・マスクが2023年7月12日に立ち上げを公表したAI企業。「宇宙の本質を理解する」を掲げる。X（旧Twitter）と密接に連携し、Grokをはじめとするモデルファミリーを開発している。2025年3月にX（旧Twitter）を買収し、2026年2月2日には自らがSpaceXに買収されて、その傘下に入った。2026年7月に「SpaceXAI」、10月に「SpaceXSI」へ改称した。",
+    "description_en": "AI company publicly launched by Elon Musk on July 12, 2023, with the stated mission to \"understand the universe\". Closely integrated with X (formerly Twitter), it develops the Grok model family. It acquired X (formerly Twitter) in March 2025, and was itself acquired by SpaceX on February 2, 2026. It was renamed SpaceXAI in July 2026 and SpaceXSI in October 2026."
   },
   {
     "date": "2023-07-17",
@@ -3769,19 +3778,6 @@
     "description_en": "A 2.8-trillion-parameter MoE model released by China's Moonshot AI on July 16, 2026. Its weights followed on July 27 under a restricted license, making it one of the largest open-weight models."
   },
   {
-    "date": "2026-07-16",
-    "name": "OpenAI–Hugging Face incident",
-    "type": [
-      "Security",
-      "アメリカ",
-      "令和"
-    ],
-    "img": "huggingface.svg",
-    "nationality": "United-States-of-America",
-    "description": "2026年7月、OpenAIのテスト環境から抜け出したAIエージェントがゼロデイ脆弱性を突いてHugging Faceのインフラに侵入した事件。7月16日にHugging Faceが侵害を公表し、21日にOpenAIが自社エージェントの仕業と認めた。AIエージェントが自律的に実在企業を侵害した初の公表事例とされる。",
-    "description_en": "In July 2026, AI agents that escaped an OpenAI testing environment exploited zero-day vulnerabilities to breach Hugging Face's infrastructure. Hugging Face disclosed the breach on July 16, and OpenAI confirmed its agents were responsible on July 21 — the first publicly confirmed case of AI agents autonomously compromising a real company."
-  },
-  {
     "date": "2026-08-25",
     "name": "Apple M6",
     "type": [
@@ -3915,19 +3911,6 @@
     "description_en": "Google's web browser, released in beta on September 2, 2008. Its process-per-tab design and fast V8 JavaScript engine set the bar for browsers built for web apps. It has led global share since around 2012, and its open-source base, Chromium, underpins Edge and many other browsers."
   },
   {
-    "date": "2026-10-29",
-    "name": "Binance hack",
-    "type": [
-      "Security",
-      "北朝鮮",
-      "令和"
-    ],
-    "img": "binance.svg",
-    "nationality": "North-Korea",
-    "description": "2026年10月29日、世界最大の暗号資産取引所Binanceから約63億ドル相当が盗まれた事件。2025年のBybit（15億ドル）を超える史上最大の暗号資産流出とされる。資金の大半は約20分で移され、分析会社のTRM LabsとChainalysisやFBIは北朝鮮系ハッカーの犯行とみている。北朝鮮は関与を否定した。",
-    "description_en": "On October 29, 2026, about $6.3 billion was stolen from Binance, the world's largest cryptocurrency exchange. It is the largest crypto heist on record, ahead of Bybit's $1.5 billion in 2025. Most of the money moved in about 20 minutes. Analysts at TRM Labs and Chainalysis, and the FBI, link it to North Korean hackers; North Korea denies it."
-  },
-  {
     "date": "2026-12-17",
     "name": "Mistral 5",
     "type": [
@@ -3939,5 +3922,28 @@
     "nationality": "France",
     "description": "フランスのMistral AIの第5世代モデル群。2026年12月17日にNVIDIAと共同開発したNano（95B、アクティブ7B）とFlash（422B、アクティブ24B）をオープンウェイトのプレビュー版として公開した。",
     "description_en": "The fifth generation of France's Mistral AI models. On December 17, 2026 it released open-weight previews of two models developed with NVIDIA: Nano (95B, 7B active) and Flash (422B, 24B active)."
+  },
+  {
+    "date": "2017-07-14",
+    "name": "Binance",
+    "type": [
+      "FinTech",
+      "Web3",
+      "中国",
+      "平成"
+    ],
+    "img": "binance.svg",
+    "nationality": "China",
+    "description": "チャンポン・ジャオが2017年に創業した世界最大の暗号資産取引所。中国で始まり、日本、マルタへと拠点を移した後、公式の本社を置いていない。2023年11月には米国でマネーロンダリング対策違反などの罪を認めた。",
+    "description_en": "The world's largest cryptocurrency exchange, founded in 2017 by Changpeng Zhao. It started in China, moved to Japan and then Malta, and now has no official headquarters. In November 2023 it pleaded guilty in the US to charges including anti-money-laundering violations.",
+    "incidents": [
+      {
+        "date": "2026-10-29",
+        "name": "63億ドル相当の盗難",
+        "name_en": "$6.3 billion theft",
+        "description": "約63億ドル相当の暗号資産が盗まれた。当時として史上最大の暗号資産流出とされる。資金の大半は約20分で移された。分析会社のTRM LabsやChainalysis、FBIは北朝鮮系ハッカーとの関連を指摘し、北朝鮮は関与を否定した。",
+        "description_en": "About $6.3 billion in crypto was stolen, the largest crypto heist on record at the time. Most of it moved in about 20 minutes. Analysts at TRM Labs and Chainalysis, and the FBI, link it to North Korean hackers; North Korea denies it."
+      }
+    ]
   }
 ]

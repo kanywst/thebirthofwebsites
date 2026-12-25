@@ -112,6 +112,7 @@ const en = {
     lived: "lived {n}y",
     share: "{count} services that died, and how long each one lived.",
   },
+  incidents: "Incidents ({count})",
   share: {
     x: "Share on X",
     copy: "Copy link",
@@ -236,6 +237,7 @@ const ja: MessageSchema = {
     lived: "享年{n}",
     share: "終了した IT サービス {count}件と、それぞれ何年生きたか。",
   },
+  incidents: "事件 {count}件",
   share: {
     x: "X でシェア",
     copy: "リンクをコピー",
