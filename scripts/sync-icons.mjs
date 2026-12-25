@@ -159,6 +159,8 @@ const MAP = {
   // Wikimedia Commons and are not generated here.
   "googlereader.svg": { fallback: "GR" },
 
+  "binance.svg": { si: "binance" },
+
   // Malware / security incidents — no brand logos exist, use glyph fallbacks
   "stuxnet.svg": { fallback: "SX" },
   "morrisworm.svg": { fallback: "MW" },

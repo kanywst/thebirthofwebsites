@@ -58,6 +58,20 @@ describe("searchByKeyword", () => {
     ]
     expect(searchByKeyword(items, "google")).toHaveLength(1)
   })
+  test("matches an incident inside a card", () => {
+    const [chatgpt, ...rest] = sample
+    const incident = {
+      date: "2026-10-29",
+      name: "盗難",
+      name_en: "Theft",
+      description: "流出",
+      description_en: "A heist",
+    }
+    const items = [{ ...chatgpt, incidents: [incident] }, ...rest] as Item[]
+    for (const word of ["theft", "heist", "盗難", "流出"]) {
+      expect(searchByKeyword(items, word).map((i) => i.name)).toEqual(["ChatGPT"])
+    }
+  })
   test("returns empty array when no match", () => {
     expect(searchByKeyword(sample, "zzzzz")).toEqual([])
   })
