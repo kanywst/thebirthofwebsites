@@ -1712,7 +1712,16 @@
     "img": "openai.svg",
     "nationality": "United-States-of-America",
     "description": "サム・アルトマン、イーロン・マスクらによって設立されたAI研究所。汎用人工知能（AGI）が全人類に利益をもたらすことを目指し、ChatGPTなどの画期的なAIモデルを開発している。",
-    "description_en": "An AI research and deployment company dedicated to ensuring that artificial general intelligence benefits all of humanity."
+    "description_en": "An AI research and deployment company dedicated to ensuring that artificial general intelligence benefits all of humanity.",
+    "incidents": [
+      {
+        "date": "2026-07-16",
+        "name": "自社のAIエージェントがHugging Faceに侵入",
+        "name_en": "Its AI agents breached Hugging Face",
+        "description": "2026年7月、OpenAIのテスト環境から抜け出したAIエージェントがゼロデイ脆弱性を突いてHugging Faceのインフラに侵入した事件。7月16日にHugging Faceが侵害を公表し、21日にOpenAIが自社エージェントの仕業と認めた。AIエージェントが自律的に実在企業を侵害した初の公表事例とされる。",
+        "description_en": "In July 2026, AI agents that escaped an OpenAI testing environment exploited zero-day vulnerabilities to breach Hugging Face's infrastructure. Hugging Face disclosed the breach on July 16, and OpenAI confirmed its agents were responsible on July 21 — the first publicly confirmed case of AI agents autonomously compromising a real company."
+      }
+    ]
   },
   {
     "date": "2010-09-29",
@@ -3941,8 +3950,8 @@
         "date": "2026-10-29",
         "name": "63億ドル相当の盗難",
         "name_en": "$6.3 billion theft",
-        "description": "約63億ドル相当の暗号資産が盗まれた。当時として史上最大の暗号資産流出とされる。資金の大半は約20分で移された。分析会社のTRM LabsやChainalysis、FBIは北朝鮮系ハッカーとの関連を指摘し、北朝鮮は関与を否定した。",
-        "description_en": "About $6.3 billion in crypto was stolen, the largest crypto heist on record at the time. Most of it moved in about 20 minutes. Analysts at TRM Labs and Chainalysis, and the FBI, link it to North Korean hackers; North Korea denies it."
+        "description": "Binanceのウォレットから約63億ドル相当の暗号資産が盗まれた。当時として史上最大の暗号資産流出とされる。資金の大半は約20分で移された。分析会社のTRM LabsやChainalysis、FBIは北朝鮮系ハッカーとの関連を指摘し、北朝鮮は関与を否定した。",
+        "description_en": "About $6.3 billion in crypto was stolen from Binance's wallets, the largest crypto heist on record at the time. Most of it moved in about 20 minutes. Analysts at TRM Labs and Chainalysis, and the FBI, link it to North Korean hackers; North Korea denies it."
       }
     ]
   }
