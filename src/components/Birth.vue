@@ -469,6 +469,16 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
           <p class="desc">
             {{ locale === "en" && item.description_en ? item.description_en : item.description }}
           </p>
+          <details v-if="item.incidents" class="incidents">
+            <summary>{{ $t("incidents", { count: item.incidents.length }) }}</summary>
+            <div v-for="x in item.incidents" :key="x.date + x.name" class="incident">
+              <h4 class="incident-name">
+                <span class="incident-date">{{ x.date }}</span>
+                {{ locale === "en" ? x.name_en : x.name }}
+              </h4>
+              <p class="incident-desc">{{ locale === "en" ? x.description_en : x.description }}</p>
+            </div>
+          </details>
           <div v-if="targetSlug === slugOf(item)" class="share-row card-share">
             <a
               :href="xIntent(cardShareText(item), shareUrl(route))"
@@ -723,6 +733,44 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
 .card-link:focus-visible {
   opacity: 1;
   border-color: var(--flag-border);
+}
+
+.incidents {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+}
+
+.incidents summary {
+  padding: 0.4rem 0.8rem;
+  font-weight: bold;
+  border: var(--border-width) solid var(--text-color);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+}
+
+.incidents summary:hover {
+  background-color: var(--hover-bg);
+}
+
+.incident {
+  padding: 0.8rem 0.2rem 0;
+}
+
+.incident-name {
+  margin: 0 0 0.3rem;
+  font-size: 0.9rem;
+}
+
+.incident-date {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.incident-desc {
+  margin: 0;
+  line-height: 1.5;
+  color: var(--muted-color);
 }
 
 .card-share {

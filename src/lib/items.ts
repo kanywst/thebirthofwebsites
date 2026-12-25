@@ -2,6 +2,15 @@ import data from "../../info.json"
 
 export type Era = "明治" | "大正" | "昭和" | "平成" | "令和"
 
+/** Something that happened to a company or service, shown inside its card. */
+export interface Incident {
+  readonly date: string
+  readonly name: string
+  readonly name_en: string
+  readonly description: string
+  readonly description_en: string
+}
+
 export interface Item {
   readonly date: string
   readonly name: string
@@ -11,6 +20,7 @@ export interface Item {
   readonly description: string
   readonly description_en: string
   readonly ended?: string
+  readonly incidents?: readonly Incident[]
 }
 
 export const items: readonly Item[] = data as readonly Item[]
@@ -18,11 +28,11 @@ export const items: readonly Item[] = data as readonly Item[]
 export function searchByKeyword(items: readonly Item[], keyword: string): Item[] {
   if (keyword === "") return [...items]
   const lower = keyword.toLowerCase()
+  const hit = (...texts: string[]) => texts.some((text) => text.toLowerCase().includes(lower))
   return items.filter(
     (item) =>
-      item.name.toLowerCase().includes(lower) ||
-      item.description.toLowerCase().includes(lower) ||
-      item.description_en.toLowerCase().includes(lower),
+      hit(item.name, item.description, item.description_en) ||
+      item.incidents?.some((x) => hit(x.name, x.name_en, x.description, x.description_en)),
   )
 }
 
