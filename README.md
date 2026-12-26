@@ -1,3 +1,5 @@
+<img src="public/logo.svg" alt="" width="140">
+
 # The Birth of Websites
 
 > _A visual timeline of IT history._

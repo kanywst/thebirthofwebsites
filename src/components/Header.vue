@@ -4,6 +4,8 @@ import type { Locale } from "@/i18n"
 
 const { locale } = useI18n<{ message: Record<string, unknown> }, Locale>()
 
+const logo = `${import.meta.env.BASE_URL}logo.svg`
+
 function toggleLanguage() {
   locale.value = locale.value === "ja" ? "en" : "ja"
 }
@@ -13,8 +15,11 @@ function toggleLanguage() {
   <header class="site-header">
     <div class="header-inner">
       <div class="brand">
-        <h1>{{ $t("header.title") }}</h1>
-        <p class="subtitle">{{ $t("header.description") }}</p>
+        <img :src="logo" alt="" width="64" height="64">
+        <div>
+          <h1>{{ $t("header.title") }}</h1>
+          <p class="subtitle">{{ $t("header.description") }}</p>
+        </div>
       </div>
       <div class="controls">
         <button
@@ -52,6 +57,16 @@ function toggleLanguage() {
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand img {
+  flex: none;
 }
 
 .brand h1 {
@@ -102,6 +117,10 @@ function toggleLanguage() {
   .header-inner {
     flex-direction: column;
     text-align: center;
+  }
+  .brand {
+    flex-direction: column;
+    gap: 0.25rem;
   }
   .lang-btn {
     margin-top: 0.5rem;
