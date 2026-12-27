@@ -2,31 +2,49 @@
 
 # The Birth of Websites
 
-> _A visual timeline of IT history._
+> _When was Google born? What about Python, Nintendo or ChatGPT?_
 
 [![CI](https://github.com/kanywst/thebirthofwebsites/actions/workflows/deploy.yml/badge.svg)](https://github.com/kanywst/thebirthofwebsites/actions/workflows/deploy.yml)
-[![Vue](https://img.shields.io/badge/vue-3.5-42b883)](https://vuejs.org)
-[![Vite](https://img.shields.io/badge/vite-8-646cff)](https://vite.dev)
-[![TypeScript](https://img.shields.io/badge/typescript-6.0-3178c6)](https://www.typescriptlang.org)
-[![pnpm](https://img.shields.io/badge/pnpm-11-f69220)](https://pnpm.io)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
-From 1860s telecom makers to today's AI models — around 300 cards covering companies, services,
-programming languages, and tools, filterable by category, country, and
-Japanese era 元号. EN / JP, light & dark.
+A timeline of IT history in about 300 cards, from telecom makers founded in the 1860s to this year's AI models. It covers companies, web services, programming languages, operating systems and security incidents, in English and Japanese.
 
-**[Try it live →](https://kanywst.github.io/thebirthofwebsites/)**
+**[Open the timeline →](https://kanywst.github.io/thebirthofwebsites/)**
+
+[<img src="public/og/site.png" alt="Preview of The Birth of Websites" width="600">](https://kanywst.github.io/thebirthofwebsites/)
+
+## What you can do
+
+- **Compare it with your age.** Enter your birth year to see which services are younger than you, for example [1995](https://kanywst.github.io/thebirthofwebsites/born/1995/).
+- **Visit the [graveyard](https://kanywst.github.io/thebirthofwebsites/graveyard/).** Services that shut down, and how long each one lived.
+- **Search and filter** by category, country or Japanese era (元号).
+- **Link to any card**, such as [GitHub](https://kanywst.github.io/thebirthofwebsites/c/github/). Each has its own preview image.
+
+## Data
+
+Every card is an entry in [`info.json`](./info.json). Found a wrong date or a missing service? [Open an issue](https://github.com/kanywst/thebirthofwebsites/issues), ideally with a link to a source.
 
 ## Develop
 
-|                  |                                   |
-| ---------------- | --------------------------------- |
-| `pnpm dev`       | dev server                        |
-| `pnpm build`     | production build into `./dist`    |
-| `pnpm preview`   | serve `./dist`                    |
-| `pnpm lint`      | Biome check (`lint:fix` to write) |
-| `pnpm typecheck` | `vue-tsc --noEmit`                |
-| `pnpm test`      | Vitest                            |
+Built with Vue 3, Vite and TypeScript. Needs Node 22.18+ and pnpm 11.
+
+```sh
+pnpm install
+pnpm dev
+```
+
+| Command          | What it does                                |
+| ---------------- | ------------------------------------------- |
+| `pnpm build`     | Type-check and build into `./dist`          |
+| `pnpm preview`   | Serve `./dist`                              |
+| `pnpm lint`      | Biome check (`pnpm lint:fix` applies fixes) |
+| `pnpm typecheck` | `vue-tsc`                                   |
+| `pnpm test`      | Vitest                                      |
+
+## History
+
+Started in April 2019 with 50 cards, then rebuilt in 2026.
 
 ## License
 
-[MIT](./LICENSE) © kanywst
+[MIT](./LICENSE) © kanywst. Logos and trademarks belong to their owners.
