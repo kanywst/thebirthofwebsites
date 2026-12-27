@@ -6,7 +6,7 @@
   "license": "MIT",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.33.2",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b --noEmit && vite build && node scripts/build-pages.mjs",
@@ -38,12 +38,6 @@
   },
   "engines": {
     "node": ">=22.18.0",
-    "pnpm": ">=10.0.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "glob@<14": "^14.0.4",
-      "minimatch@<11.0.1": "^11.0.5"
-    }
+    "pnpm": ">=12.0.0"
   }
 }
