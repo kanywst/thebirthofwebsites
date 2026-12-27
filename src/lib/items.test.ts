@@ -1,5 +1,17 @@
 import { describe, expect, test } from "vitest"
-import { countByTag, filterByTag, type Item, searchByKeyword, sortByDate } from "./items"
+import {
+  countByTag,
+  DECADES,
+  decadeOf,
+  filterByDecade,
+  filterByRegion,
+  filterByTag,
+  type Item,
+  items,
+  searchByKeyword,
+  sortByDate,
+} from "./items"
+import { COUNTRIES, REGION_KEYS } from "./regions"
 
 const sample: Item[] = [
   {
@@ -45,7 +57,7 @@ describe("searchByKeyword", () => {
     expect(searchByKeyword(sample, "ハードウェア").map((i) => i.name)).toEqual(["Apple"])
   })
   test("matches Latin words inside Japanese descriptions case-insensitively", () => {
-    const items: Item[] = [
+    const cards: Item[] = [
       {
         date: "2024-01-01",
         name: "Mixed",
@@ -56,7 +68,7 @@ describe("searchByKeyword", () => {
         description_en: "AI service using Google search",
       },
     ]
-    expect(searchByKeyword(items, "google")).toHaveLength(1)
+    expect(searchByKeyword(cards, "google")).toHaveLength(1)
   })
   test("matches an incident inside a card", () => {
     const [chatgpt, ...rest] = sample
@@ -67,9 +79,9 @@ describe("searchByKeyword", () => {
       description: "流出",
       description_en: "A heist",
     }
-    const items = [{ ...chatgpt, incidents: [incident] }, ...rest] as Item[]
+    const cards = [{ ...chatgpt, incidents: [incident] }, ...rest] as Item[]
     for (const word of ["theft", "heist", "盗難", "流出"]) {
-      expect(searchByKeyword(items, word).map((i) => i.name)).toEqual(["ChatGPT"])
+      expect(searchByKeyword(cards, word).map((i) => i.name)).toEqual(["ChatGPT"])
     }
   })
   test("returns empty array when no match", () => {
@@ -99,7 +111,7 @@ describe("filterByTag", () => {
     expect(filterByTag(sample, "令和").map((i) => i.name)).toEqual(["ChatGPT"])
   })
   test("does not match substrings (regression for previous indexOf bug)", () => {
-    const items: Item[] = [
+    const cards: Item[] = [
       {
         date: "2010-01-01",
         name: "Substring trap",
@@ -110,7 +122,7 @@ describe("filterByTag", () => {
         description_en: "x",
       },
     ]
-    expect(filterByTag(items, "AI")).toEqual([])
+    expect(filterByTag(cards, "AI")).toEqual([])
   })
 })
 
@@ -135,5 +147,37 @@ describe("countByTag", () => {
   })
   test("returns 0 for unknown tag", () => {
     expect(countByTag(sample, "nonexistent")).toBe(0)
+  })
+})
+
+describe("decades", () => {
+  test("by calendar decade, partial dates included", () => {
+    expect(decadeOf("1999-12-31")).toBe("1990s")
+    expect(decadeOf("2000-01-01")).toBe("2000s")
+    expect(decadeOf("1989")).toBe("1980s")
+    expect(decadeOf("1949-12-31")).toBe("pre1950")
+    expect(decadeOf("1865-05-12")).toBe("pre1950")
+  })
+  test("filters", () => {
+    expect(filterByDecade(sample, "1990s").map((i) => i.name)).toEqual(["Yahoo Japan"])
+  })
+  test("every card is in exactly one decade", () => {
+    const sum = DECADES.reduce((acc, d) => acc + filterByDecade(items, d).length, 0)
+    expect(sum).toBe(items.length)
+  })
+})
+
+describe("regions", () => {
+  test("filters by any country of the region", () => {
+    expect(filterByRegion(sample, "northAmerica").map((i) => i.name)).toEqual(["ChatGPT", "Apple"])
+    expect(filterByRegion(sample, "eastAsia").map((i) => i.name)).toEqual(["Yahoo Japan"])
+  })
+  test("every card has exactly one country, in exactly one region", () => {
+    const tags = (x: Item) => x.type.filter((t) => (COUNTRIES as readonly string[]).includes(t))
+    expect(items.filter((x) => tags(x).length !== 1).map((x) => x.name)).toEqual([])
+    expect(new Set(COUNTRIES).size).toBe(COUNTRIES.length)
+  })
+  test("no empty region", () => {
+    expect(REGION_KEYS.filter((r) => filterByRegion(items, r).length === 0)).toEqual([])
   })
 })
