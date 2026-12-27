@@ -3954,5 +3954,83 @@
         "description_en": "About $6.3 billion in crypto was stolen from Binance's wallets, the largest crypto heist on record at the time. Most of it moved in about 20 minutes. Analysts at TRM Labs and Chainalysis, and the FBI, link it to North Korean hackers; North Korea denies it."
       }
     ]
+  },
+  {
+    "date": "2018-01-03",
+    "name": "Meltdown / Spectre",
+    "type": [
+      "Security",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "meltdownspectre.svg",
+    "nationality": "United-States-of-America",
+    "description": "2018年1月3日に公表された、CPUの設計そのものに潜む脆弱性。高速化のための投機的実行などを悪用し、本来読めないはずのメモリの中身を盗み出せる。Meltdownは主にIntel製、SpectreはIntel・AMD・ARMのCPUで確認された。発見者はGoogle Project Zeroのヤン・ホーンやグラーツ工科大学の研究者ら。1月9日の公表予定が、報道と憶測の広がりで前倒しされた。",
+    "description_en": "Flaws in the design of CPUs themselves, disclosed on January 3, 2018. They abuse speed-up tricks such as speculative execution to read memory that should be off limits. Meltdown mainly affects Intel chips; Spectre was verified on Intel, AMD and ARM. Finders include Jann Horn of Google Project Zero and researchers at Graz University of Technology. Disclosure was planned for January 9 but moved up as press reports and speculation spread."
+  },
+  {
+    "date": "2018-10-05",
+    "name": "PayPay",
+    "type": [
+      "FinTech",
+      "日本",
+      "平成"
+    ],
+    "img": "paypay.svg",
+    "nationality": "Japan",
+    "description": "ソフトバンクとヤフーの共同出資会社が2018年10月5日に始めた、バーコード・QRコードを使うスマホ決済サービス。店側・客側のどちらがコードを読み取っても支払える。開始時は加盟店の決済手数料を期間限定で無料にした。",
+    "description_en": "Japanese smartphone payment service using barcodes and QR codes, launched on October 5, 2018 by a joint venture of SoftBank and Yahoo Japan. Either the shop or the customer can scan the code. At launch it waived merchant fees for a limited period."
+  },
+  {
+    "date": "2018-12-04",
+    "name": "Flutter",
+    "type": [
+      "tool",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "flutter.svg",
+    "nationality": "United-States-of-America",
+    "description": "Googleが開発するオープンソースのUIフレームワーク。2017年5月にアルファ版が登場し、2018年12月4日にロンドンのイベントで1.0が公開された。Dart言語で書いた1つのコードから、iOS、Android、Web、デスクトップ向けのアプリを作れる。",
+    "description_en": "Google's open-source UI framework. An alpha appeared in May 2017, and version 1.0 was released on December 4, 2018 at an event in London. A single codebase written in Dart can target iOS, Android, the web and desktop."
+  },
+  {
+    "date": "2018-12-06",
+    "name": "Epic Games Store",
+    "type": [
+      "Game",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "epicgames.svg",
+    "nationality": "United-States-of-America",
+    "description": "「フォートナイト」のEpic Gamesが2018年12月6日に開設したPCゲームのオンラインストア。Steamの30%に対して手数料を12%に抑え、無料ゲームの定期配布でも利用者を集めた。",
+    "description_en": "PC game store opened on December 6, 2018 by Epic Games, the maker of Fortnite. It took a 12% cut of sales against Steam's 30%, and drew players with regular free games."
+  },
+  {
+    "date": "2019-02-14",
+    "name": "GPT-2",
+    "type": [
+      "AI",
+      "アメリカ",
+      "平成"
+    ],
+    "img": "gpt2.svg",
+    "nationality": "United-States-of-America",
+    "description": "OpenAIが2019年2月14日に発表した、15億パラメータの言語モデル。悪用の恐れを理由に最初は小型版だけを公開し、「危険すぎて公開できないAI」として議論を呼んだ。段階的な公開を経て、同年11月5日に完全版が公開された。",
+    "description_en": "A 1.5-billion-parameter language model announced by OpenAI on February 14, 2019. Citing the risk of malicious use, OpenAI first released only a smaller version, which set off a debate over AI \"too dangerous to release\". After a staged release, the full model came out on November 5, 2019."
+  },
+  {
+    "date": "2019-11-12",
+    "name": "Disney+",
+    "type": [
+      "video",
+      "アメリカ",
+      "令和"
+    ],
+    "img": "disneyplus.svg",
+    "nationality": "United-States-of-America",
+    "description": "ディズニーが2019年11月12日にアメリカ、カナダ、オランダで始めた定額制の動画配信サービス。ディズニー、ピクサー、マーベル、スター・ウォーズなどの作品を揃え、初日だけで登録者が1000万人を超えた。日本では2020年6月11日に開始した。",
+    "description_en": "Disney's subscription streaming service, launched on November 12, 2019 in the US, Canada and the Netherlands. With Disney, Pixar, Marvel and Star Wars titles, it passed 10 million sign-ups on its first day. It reached Japan on June 11, 2020."
   }
 ]

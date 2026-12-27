@@ -82,6 +82,7 @@ function fallbackSvg(text) {
 const MAP = {
   // OpenAI products: lobehub openai mark + brand purple
   "chatgpt.svg": { lh: "openai", hex: "412991", fallback: "C" },
+  "gpt2.svg": { lh: "openai", hex: "412991", fallback: "G2" },
   "gpt4.svg": { lh: "openai", hex: "412991", fallback: "G" },
   "openaio1.svg": { lh: "openai", hex: "412991", fallback: "o1" },
   "openaio3.svg": { lh: "openai", hex: "412991", fallback: "o3" },
@@ -160,6 +161,8 @@ const MAP = {
   "googlereader.svg": { fallback: "GR" },
 
   "binance.svg": { si: "binance" },
+  "epicgames.svg": { si: "epicgames" },
+  "flutter.svg": { si: "flutter" },
 
   // Malware / security incidents — no brand logos exist, use glyph fallbacks
   "stuxnet.svg": { fallback: "SX" },
