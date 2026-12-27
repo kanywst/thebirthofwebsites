@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Generate colorful SVG logos under ./public for the 2022-2026 entries.
+ * Generate the SVG logos in ./public/logos that have a source in an icon package.
  *
  * Resolution order per brand:
  *   1. @lobehub/icons-static-svg `<spec.lh>.svg` — copied as-is for the
@@ -22,12 +22,12 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { resolve } from "node:path"
 
-const PUBLIC_DIR = resolve(process.cwd(), "public")
+const LOGO_DIR = resolve(process.cwd(), "public", "logos")
 const SI_ICONS = resolve(process.cwd(), "node_modules", "simple-icons", "icons")
 const SI_DATA = resolve(process.cwd(), "node_modules", "simple-icons", "data", "simple-icons.json")
 const LH_ICONS = resolve(process.cwd(), "node_modules", "@lobehub", "icons-static-svg", "icons")
 
-mkdirSync(PUBLIC_DIR, { recursive: true })
+mkdirSync(LOGO_DIR, { recursive: true })
 
 const siBySlug = Object.fromEntries(
   JSON.parse(readFileSync(SI_DATA, "utf8")).map((i) => [i.slug, i]),
@@ -186,7 +186,7 @@ const counters = { lh: 0, si: 0, fallback: 0 }
 const missing = []
 
 for (const [filename, spec] of Object.entries(MAP)) {
-  const dest = resolve(PUBLIC_DIR, filename)
+  const dest = resolve(LOGO_DIR, filename)
   let content = null
   let source = ""
 

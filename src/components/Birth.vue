@@ -466,7 +466,7 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
         <div class="card-body">
           <div class="logo-container">
             <img
-              :src="`${publicPath}${item.img}`"
+              :src="`${publicPath}logos/${item.img}`"
               :alt="item.name"
               class="logo"
               loading="lazy"
