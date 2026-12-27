@@ -8,7 +8,7 @@
 [![Vue](https://img.shields.io/badge/vue-3.5-42b883)](https://vuejs.org)
 [![Vite](https://img.shields.io/badge/vite-8-646cff)](https://vite.dev)
 [![TypeScript](https://img.shields.io/badge/typescript-6.0-3178c6)](https://www.typescriptlang.org)
-[![pnpm](https://img.shields.io/badge/pnpm-12-f69220)](https://pnpm.io)
+[![pnpm](https://img.shields.io/badge/pnpm-11-f69220)](https://pnpm.io)
 
 From 1860s telecom makers to today's AI models — nearly 300 cards covering companies, services,
 programming languages, and tools, filterable by category, country, and
