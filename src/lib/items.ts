@@ -41,10 +41,6 @@ export function filterByTag(items: readonly Item[], tag: string): Item[] {
   return items.filter((item) => item.type.includes(tag))
 }
 
-export function filterEnded(items: readonly Item[]): Item[] {
-  return items.filter((item) => item.ended != null)
-}
-
 export function countEnded(items: readonly Item[]): number {
   return items.reduce((acc, item) => (item.ended != null ? acc + 1 : acc), 0)
 }
