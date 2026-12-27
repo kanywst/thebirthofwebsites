@@ -25,7 +25,6 @@ import AppHeader from "@/components/Header.vue"
   --ended-badge-text: light-dark(#8a3b63, #ffd9e8);
   --ended-badge-border: light-dark(#e58bb0, #b56c8c);
   --ended-badge-shadow: light-dark(#e58bb0, #00000055);
-  --accent-color: var(--text-color);
   --border-width: 2px;
   --border-radius: 8px;
   --shadow-offset: 4px;

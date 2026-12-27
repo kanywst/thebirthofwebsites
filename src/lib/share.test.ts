@@ -156,3 +156,14 @@ describe("pageTitle", () => {
     expect(pageTitle({ kind: "card", slug: "nope" }, sample)).toBe("The Birth of websites")
   })
 })
+
+describe("card images", () => {
+  test("every card has its logo and flag in public/", () => {
+    const pub = (...p: string[]) => existsSync(resolve(__dirname, "../../public", ...p))
+    const missing = items.flatMap((x) => [
+      ...(pub("logos", x.img) ? [] : [`logos/${x.img}`]),
+      ...(pub("flag", `${x.nationality}.png`) ? [] : [`flag/${x.nationality}.png`]),
+    ])
+    expect(missing).toEqual([])
+  })
+})

@@ -55,7 +55,7 @@ const MIME = {
 const logoCache = new Map()
 function logoHref(item) {
   if (!logoCache.has(item.img)) {
-    const buf = readFileSync(join(PUBLIC, item.img))
+    const buf = readFileSync(join(PUBLIC, "logos", item.img))
     logoCache.set(
       item.img,
       `data:${MIME[extname(item.img).toLowerCase()]};base64,${buf.toString("base64")}`,
