@@ -459,11 +459,19 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
             :src="`${publicPath}flag/${item.nationality}.png`"
             class="flag"
             :alt="item.nationality"
+            loading="lazy"
+            decoding="async"
           >
         </header>
         <div class="card-body">
           <div class="logo-container">
-            <img :src="`${publicPath}${item.img}`" :alt="item.name" class="logo">
+            <img
+              :src="`${publicPath}${item.img}`"
+              :alt="item.name"
+              class="logo"
+              loading="lazy"
+              decoding="async"
+            >
           </div>
           <h3 class="name">{{ item.name }}</h3>
           <p class="desc">
