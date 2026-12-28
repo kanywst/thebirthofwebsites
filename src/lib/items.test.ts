@@ -11,7 +11,7 @@ import {
   searchByKeyword,
   sortByDate,
 } from "./items"
-import { COUNTRIES, REGION_KEYS } from "./regions"
+import { COUNTRIES, countryOf, REGION_KEYS } from "./regions"
 
 const sample: Item[] = [
   {
@@ -176,6 +176,11 @@ describe("regions", () => {
     const tags = (x: Item) => x.type.filter((t) => (COUNTRIES as readonly string[]).includes(t))
     expect(items.filter((x) => tags(x).length !== 1).map((x) => x.name)).toEqual([])
     expect(new Set(COUNTRIES).size).toBe(COUNTRIES.length)
+  })
+  test("country tag and flag agree one to one", () => {
+    const pairs = new Set(items.map((x) => `${countryOf(x)}|${x.nationality}`))
+    expect(pairs.size).toBe(COUNTRIES.length)
+    expect(new Set(items.map((x) => x.nationality)).size).toBe(COUNTRIES.length)
   })
   test("no country without cards", () => {
     expect(COUNTRIES.filter((c) => countByTag(items, c) === 0)).toEqual([])
