@@ -177,6 +177,9 @@ describe("regions", () => {
     expect(items.filter((x) => tags(x).length !== 1).map((x) => x.name)).toEqual([])
     expect(new Set(COUNTRIES).size).toBe(COUNTRIES.length)
   })
+  test("no country without cards", () => {
+    expect(COUNTRIES.filter((c) => countByTag(items, c) === 0)).toEqual([])
+  })
   test("no empty region", () => {
     expect(REGION_KEYS.filter((r) => filterByRegion(items, r).length === 0)).toEqual([])
   })
