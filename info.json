@@ -1734,8 +1734,8 @@
     ],
     "img": "stripe.svg",
     "nationality": "United-States-of-America",
-    "description": "コリソン兄弟によって設立されたオンライン決済処理プラットフォーム。開発者向けの使いやすいAPIを提供し、インターネットビジネスの決済インフラとして急速に普及した。",
-    "description_en": "A financial infrastructure platform for the internet. Millions of companies use Stripe to accept payments, send payouts, and manage their businesses."
+    "description": "コリソン兄弟が2010年に設立し、2011年9月に一般公開したオンライン決済処理プラットフォーム。開発者向けの使いやすいAPIを提供し、インターネットビジネスの決済インフラとして急速に普及した。",
+    "description_en": "A financial infrastructure platform for the internet, founded by the Collison brothers in 2010 and opened to the public in September 2011. Millions of companies use it to accept payments, send payouts, and manage their businesses."
   },
   {
     "date": "2015-05-13",
