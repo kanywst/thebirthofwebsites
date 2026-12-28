@@ -228,7 +228,7 @@
   "c/grok": "Grok|2023-11-04||grok.svg|United-States-of-America",
   "c/grok-4": "Grok 4|2025-07-09||grok4.svg|United-States-of-America",
   "c/groupon": "GROUPON|2008-11||groupon.svg|United-States-of-America",
-  "c/gsm": "GSM|1991-07-01||gsm.svg|Finland",
+  "c/gsm": "GSM|1991-07-01||gsm.svg|Multi-national",
   "c/haskell": "Haskell|1990-04-01||haskell.svg|United-Kingdom",
   "c/heartbleed": "Heartbleed|2014-04-07||heartbleed.svg|Multi-national",
   "c/helm": "Helm|2015-11-02||helm.svg|United-States-of-America",
@@ -462,5 +462,5 @@
   "c/zoom": "Zoom|2011-04-21||zoom.svg|United-States-of-America",
   "c/zx-spectrum": "ZX Spectrum|1982-04-23||zxspectrum.svg|United-Kingdom",
   "graveyard": "35|Skype:skype.svg:21,Stadia:stadia.svg:3,Internet Explorer:internetexplorer.svg:26,Google+:googleplus.svg:7,Vine:vine.svg:3,GeoCities:geocities.svg:14",
-  "site": "371|1865|2026"
+  "site": "371|1865|2026|43"
 }
