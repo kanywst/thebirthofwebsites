@@ -1,4 +1,5 @@
 import data from "../../info.json"
+import { REGIONS, type Region } from "./regions"
 
 export type Era = "明治" | "大正" | "昭和" | "平成" | "令和"
 
@@ -39,6 +40,35 @@ export function searchByKeyword(items: readonly Item[], keyword: string): Item[]
 export function filterByTag(items: readonly Item[], tag: string): Item[] {
   if (tag === "" || tag === "All") return [...items]
   return items.filter((item) => item.type.includes(tag))
+}
+
+export const DECADES = [
+  "2020s",
+  "2010s",
+  "2000s",
+  "1990s",
+  "1980s",
+  "1970s",
+  "1960s",
+  "1950s",
+  "pre1950",
+] as const
+
+export type Decade = (typeof DECADES)[number]
+
+/** Derived from the date, so cards carry no decade tag. */
+export function decadeOf(date: string): Decade {
+  const decade = `${date.slice(0, 3)}0s`
+  return DECADES.find((d) => d === decade) ?? "pre1950"
+}
+
+export function filterByDecade(items: readonly Item[], decade: Decade): Item[] {
+  return items.filter((item) => decadeOf(item.date) === decade)
+}
+
+export function filterByRegion(items: readonly Item[], region: Region): Item[] {
+  const countries: readonly string[] = REGIONS[region]
+  return items.filter((item) => item.type.some((tag) => countries.includes(tag)))
 }
 
 export function countEnded(items: readonly Item[]): number {

@@ -40,6 +40,12 @@ export const FAMOUS = [
   "Spotify",
   "Discord",
   "Zoom",
+  "Email",
+  "Tetris",
+  "Minecraft",
+  "Google Maps",
+  "WhatsApp",
+  "Wi-Fi",
 ] as const
 
 export type Route =
@@ -168,8 +174,6 @@ export function graveyardPicks(items: readonly Item[], n = 6): Item[] {
     .slice(0, n)
 }
 
-const ERAS = ["令和", "平成", "昭和", "大正", "明治"]
-
 /**
  * Every OG image path (without .png) mapped to the data it is drawn from.
  * scripts/build-og.mjs stores these in public/og/manifest.json next to the
@@ -180,7 +184,8 @@ export function ogFingerprints(items: readonly Item[]): Map<string, string> {
   const out = new Map<string, string>()
   const total = items.length
   const years = items.map((x) => yearOf(x.date))
-  out.set("site", `${total}|${Math.min(...years)}|${Math.max(...years)}`)
+  const countries = new Set(items.map((x) => x.nationality)).size
+  out.set("site", `${total}|${Math.min(...years)}|${Math.max(...years)}|${countries}`)
   const dead = graveyard(items)
   out.set(
     "graveyard",
@@ -194,8 +199,10 @@ export function ogFingerprints(items: readonly Item[]): Map<string, string> {
     out.set(`born/${y}`, `${total}|${younger}|${names.join(",")}`)
   }
   for (const x of items) {
-    const era = x.type.find((t) => ERAS.includes(t)) ?? ""
-    out.set(`c/${slugify(x.name)}`, `${x.name}|${x.date}|${x.ended ?? ""}|${x.img}|${era}`)
+    out.set(
+      `c/${slugify(x.name)}`,
+      `${x.name}|${x.date}|${x.ended ?? ""}|${x.img}|${x.nationality}`,
+    )
   }
   return out
 }

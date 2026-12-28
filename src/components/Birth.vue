@@ -5,11 +5,16 @@ import {
   items as allItems,
   countByTag,
   countEnded,
+  DECADES,
+  type Decade,
+  filterByDecade,
+  filterByRegion,
   filterByTag,
   type Item,
   searchByKeyword,
   sortByDate,
 } from "@/lib/items"
+import { COUNTRIES, countryOf, REGION_KEYS, REGIONS, type Region } from "@/lib/regions"
 import {
   famousYounger,
   graveyard as graveyardOf,
@@ -58,38 +63,7 @@ const TYPE_FILTERS = [
   "Dark Web",
 ] as const
 
-const NATIONALITY_FILTERS = [
-  "日本",
-  "アメリカ",
-  "ドイツ",
-  "アイルランド",
-  "中国",
-  "韓国",
-  "カナダ",
-  "ハンガリー",
-  "オランダ",
-  "フランス",
-  "イギリス",
-  "エストニア",
-  "スウェーデン",
-  "ロシア",
-  "ウクライナ",
-  "オーストラリア",
-  "スイス",
-  "フィンランド",
-  "台湾",
-  "シンガポール",
-  "インドネシア",
-  "アルゼンチン",
-  "ケニア",
-  "インド",
-  "カザフスタン",
-  "香港",
-  "フィリピン",
-  "北朝鮮",
-  "Multi-national",
-] as const
-
+// Japanese eras: an extra row for Japanese readers only; everyone gets DECADES.
 const ERA_FILTERS = ["令和", "平成", "昭和", "大正", "明治"] as const
 
 const { locale, t } = useI18n()
@@ -128,6 +102,9 @@ watch(route, (r) => {
 
 const onPopState = () => {
   route.value = parseRoute(currentPath(), slugSet)
+  if (route.value.kind === "graveyard") activeFilter.value = "All"
+  // The browser restores the old scroll position after popstate; go last.
+  requestAnimationFrame(() => requestAnimationFrame(rescroll))
 }
 
 // ---- Birth year
@@ -182,7 +159,12 @@ async function scrollToTarget(behavior: ScrollBehavior = "smooth") {
     keyword.value = ""
   }
   await nextTick()
-  document.getElementById(`card-${slug}`)?.scrollIntoView({ block: "start", behavior })
+  const el = document.getElementById(`card-${slug}`)
+  if (el == null) return
+  // The sticky header wraps on narrow screens, so its height varies.
+  const header = document.querySelector<HTMLElement>(".site-header")?.offsetHeight ?? 0
+  el.style.scrollMarginTop = `${header + 24}px`
+  el.scrollIntoView({ block: "start", behavior })
 }
 
 watch(targetSlug, () => scrollToTarget())
@@ -255,24 +237,73 @@ const bornShareText = computed(() =>
 )
 
 // ---- Filtering
+// One filter is active at a time: a tag (category, country, era), a decade or a region.
+const isDecade = (filter: string): filter is Decade =>
+  (DECADES as readonly string[]).includes(filter)
+const isRegion = (filter: string): filter is Region =>
+  (REGION_KEYS as readonly string[]).includes(filter)
+
+function applyFilter(filter: string): Item[] {
+  if (isDecade(filter)) return filterByDecade(sortedItems, filter)
+  if (isRegion(filter)) return filterByRegion(sortedItems, filter)
+  return filterByTag(sortedItems, filter)
+}
+
 const filteredItems = computed(() => {
-  let list = isGraveyard.value ? graveyardItems : filterByTag(sortedItems, activeFilter.value)
+  let list = isGraveyard.value ? graveyardItems : applyFilter(activeFilter.value)
   if (onlyYounger.value && bornYear.value != null) list = list.filter(isYounger)
   return searchByKeyword(list, keyword.value)
 })
+
+// The graveyard replaces the filters, so no chip is active there, not even "All".
+const isActive = (filter: string) => !isGraveyard.value && activeFilter.value === filter
 
 function selectFilter(filter: string) {
   activeFilter.value = activeFilter.value === filter ? "All" : filter
   if (isGraveyard.value) navigate({ kind: "home" })
 }
 
+// Clicking the active country goes back to its whole region.
+function selectCountry(country: string) {
+  selectFilter(activeFilter.value === country ? (openRegion.value ?? "All") : country)
+}
+
 // Counts are over the full, constant dataset, so they never change — compute
 // them once instead of re-running countByTag on every render inside v-for.
 const endedCount = countEnded(allItems)
 const counts: Record<string, number> = {}
-for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) {
+for (const filter of [...TYPE_FILTERS, ...COUNTRIES, ...ERA_FILTERS]) {
   counts[filter] = countByTag(allItems, filter)
 }
+for (const filter of [...DECADES, ...REGION_KEYS]) {
+  counts[filter] = applyFilter(filter).length
+}
+
+const byCount = (a: string, b: string) => (counts[b] ?? 0) - (counts[a] ?? 0)
+const regionFilters = [...REGION_KEYS].sort(byCount)
+
+// The countries of the selected region, or of the selected country's region.
+const openRegion = computed(() =>
+  REGION_KEYS.find(
+    (r) =>
+      r === activeFilter.value || (REGIONS[r] as readonly string[]).includes(activeFilter.value),
+  ),
+)
+const countryFilters = computed(() =>
+  openRegion.value ? [...REGIONS[openRegion.value]].sort(byCount) : [],
+)
+
+function countryName(item: Item): string {
+  const country = countryOf(item)
+  return country ? t(`filters.nationalities.${country}`) : ""
+}
+
+// The era row is hidden outside Japanese, so do not leave its filter on.
+watch(locale, (next) => {
+  if (next !== "ja" && (ERA_FILTERS as readonly string[]).includes(activeFilter.value)) {
+    activeFilter.value = "All"
+  }
+})
 </script>
 
 <template>
@@ -336,8 +367,8 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
             v-for="filter in TYPE_FILTERS"
             :key="filter"
             type="button"
-            :aria-pressed="activeFilter === filter"
-            :class="['filter-chip', { active: activeFilter === filter }]"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', { active: isActive(filter) }]"
             @click="selectFilter(filter)"
           >
             {{ $t(`filters.types.${filter}`) }}
@@ -352,12 +383,31 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
         </h2>
         <div class="filter-scroll" role="group" aria-labelledby="filter-label-nationality">
           <button
-            v-for="filter in NATIONALITY_FILTERS"
+            v-for="filter in regionFilters"
             :key="filter"
             type="button"
-            :aria-pressed="activeFilter === filter"
-            :class="['filter-chip', { active: activeFilter === filter }]"
+            :aria-pressed="openRegion === filter"
+            :class="['filter-chip', { active: openRegion === filter }]"
             @click="selectFilter(filter)"
+          >
+            {{ $t(`filters.regions.${filter}`) }}
+            <span class="count">{{ counts[filter] }}</span>
+          </button>
+        </div>
+        <div
+          v-if="countryFilters.length > 1"
+          :key="openRegion"
+          class="filter-scroll"
+          role="group"
+          :aria-label="$t(`filters.regions.${openRegion}`)"
+        >
+          <button
+            v-for="filter in countryFilters"
+            :key="filter"
+            type="button"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', 'chip-country', { active: isActive(filter) }]"
+            @click="selectCountry(filter)"
           >
             {{ $t(`filters.nationalities.${filter}`) }}
             <span class="count">{{ counts[filter] }}</span>
@@ -366,6 +416,25 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
       </div>
 
       <div class="filter-group">
+        <h2 id="filter-label-decade" class="filter-label">
+          {{ $t("filters.label.decade") }}
+        </h2>
+        <div class="filter-scroll" role="group" aria-labelledby="filter-label-decade">
+          <button
+            v-for="filter in DECADES"
+            :key="filter"
+            type="button"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', { active: isActive(filter) }]"
+            @click="selectFilter(filter)"
+          >
+            {{ $t(`filters.decades.${filter}`) }}
+            <span class="count">{{ counts[filter] }}</span>
+          </button>
+        </div>
+      </div>
+
+      <div v-if="locale === 'ja'" class="filter-group">
         <h2 id="filter-label-era" class="filter-label">
           {{ $t("filters.label.era") }}
         </h2>
@@ -374,8 +443,8 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
             v-for="filter in ERA_FILTERS"
             :key="filter"
             type="button"
-            :aria-pressed="activeFilter === filter"
-            :class="['filter-chip', { active: activeFilter === filter }]"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', { active: isActive(filter) }]"
             @click="selectFilter(filter)"
           >
             {{ $t(`filters.eras.${filter}`) }}
@@ -458,7 +527,8 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
           <img
             :src="`${publicPath}flag/${item.nationality}.png`"
             class="flag"
-            :alt="item.nationality"
+            :alt="countryName(item)"
+            :title="countryName(item)"
             loading="lazy"
             decoding="async"
           >
@@ -584,6 +654,11 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
   white-space: nowrap;
 }
 
+.filter-chip.chip-country {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+}
+
 .filter-chip:hover {
   background-color: var(--hover-bg);
 }
@@ -592,6 +667,14 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
   background-color: var(--text-color);
   color: var(--bg-color);
   box-shadow: 2px 2px 0px var(--text-color);
+}
+
+@media (forced-colors: active) {
+  .filter-chip.active {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    color: HighlightText;
+  }
 }
 
 .filter-chip .count {
@@ -705,17 +788,9 @@ for (const filter of [...TYPE_FILTERS, ...NATIONALITY_FILTERS, ...ERA_FILTERS]) 
 }
 
 .card.is-target {
-  scroll-margin-top: 130px;
   animation: target-pulse 1.2s ease 2;
   outline: 4px solid #f5a623;
   outline-offset: 4px;
-}
-
-/* The header stacks into three rows on narrow screens (see Header.vue). */
-@media (max-width: 600px) {
-  .card.is-target {
-    scroll-margin-top: 215px;
-  }
 }
 
 @keyframes target-pulse {

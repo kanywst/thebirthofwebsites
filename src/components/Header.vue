@@ -1,8 +1,14 @@
 <script setup lang="ts">
+import { watchEffect } from "vue"
 import { useI18n } from "vue-i18n"
 import type { Locale } from "@/i18n"
 
 const { locale } = useI18n<{ message: Record<string, unknown> }, Locale>()
+
+// Keep <html lang> on the language being shown, for screen readers.
+watchEffect(() => {
+  document.documentElement.lang = locale.value
+})
 
 const logo = `${import.meta.env.BASE_URL}logo.svg`
 

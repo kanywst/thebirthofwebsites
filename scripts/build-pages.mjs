@@ -35,18 +35,20 @@ const list = (names) =>
 
 function render({ path, title, description, image }) {
   const url = ORIGIN + path
+  // Keeps the opening part of the tag. A replacer function, because a replacement
+  // string would expand the "$1" in text such as "$1.65 billion".
   const set = (html, re, value) => {
     if (!re.test(html)) throw new Error(`build-pages: ${re} not found in dist/index.html`)
-    return html.replace(re, value)
+    return html.replace(re, (_, open) => open + value)
   }
   let html = template
-  html = set(html, /<title>[^<]*<\/title>/, `<title>${attr(title)}</title>`)
-  html = set(html, /(<meta name="description" content=")[^"]*/, `$1${attr(description)}`)
-  html = set(html, /(<meta property="og:title" content=")[^"]*/, `$1${attr(title)}`)
-  html = set(html, /(<meta property="og:description" content=")[^"]*/, `$1${attr(description)}`)
-  html = set(html, /(<meta property="og:url" content=")[^"]*/, `$1${url}`)
-  html = set(html, /(<meta property="og:image" content=")[^"]*/, `$1${ORIGIN}og/${image}`)
-  html = set(html, /(<link rel="canonical" href=")[^"]*/, `$1${url}`)
+  html = set(html, /(<title>)[^<]*/, attr(title))
+  html = set(html, /(<meta name="description" content=")[^"]*/, attr(description))
+  html = set(html, /(<meta property="og:title" content=")[^"]*/, attr(title))
+  html = set(html, /(<meta property="og:description" content=")[^"]*/, attr(description))
+  html = set(html, /(<meta property="og:url" content=")[^"]*/, url)
+  html = set(html, /(<meta property="og:image" content=")[^"]*/, `${ORIGIN}og/${image}`)
+  html = set(html, /(<link rel="canonical" href=")[^"]*/, url)
   const out = join(DIST, path, "index.html")
   mkdirSync(dirname(out), { recursive: true })
   writeFileSync(out, html)

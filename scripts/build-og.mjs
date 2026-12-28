@@ -5,17 +5,29 @@
  *
  * Local only: needs `rsvg-convert` (librsvg) and `magick` (ImageMagick) on
  * PATH. The PNGs are committed, so CI and Pages never run this. Re-run it
- * after adding, renaming or re-dating cards; src/lib/share.test.ts fails
- * when an image is missing or public/og/manifest.json shows it was drawn
- * from different data.
+ * after adding, renaming, re-dating or ending a card, or changing its country
+ * or logo. src/lib/share.test.ts fails when an image is missing or
+ * public/og/manifest.json shows it was drawn from different data; it cannot
+ * see a logo file replaced under the same name.
  *
  *   node scripts/build-og.mjs            # everything
  *   node scripts/build-og.mjs c/google   # one image (path without .png)
  */
-import { execFileSync } from "node:child_process"
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
-import { tmpdir } from "node:os"
+import { execFile } from "node:child_process"
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs"
+import { availableParallelism, tmpdir } from "node:os"
 import { dirname, extname, join, resolve } from "node:path"
+import { promisify } from "node:util"
+import { messages } from "../src/i18n.ts"
+import { countryOf } from "../src/lib/regions.ts"
 import {
   famousYounger,
   graveyard,
@@ -28,12 +40,14 @@ import {
   youngerThan,
 } from "../src/lib/share.ts"
 
+const run = promisify(execFile)
 const ROOT = resolve(import.meta.dirname, "..")
 const PUBLIC = join(ROOT, "public")
 const OUT = join(PUBLIC, "og")
 const items = JSON.parse(readFileSync(join(ROOT, "info.json"), "utf8"))
 const byName = new Map(items.map((x) => [x.name, x]))
 const total = items.length
+const countries = new Set(items.map((x) => x.nationality)).size - 1 // without "Multi-national"
 const W = 1200
 const H = 630
 const FONT = "'Helvetica Neue', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', Arial, sans-serif"
@@ -119,10 +133,16 @@ function site() {
         40,
         { anchor: "middle", weight: 400 },
       ) +
-      text(`IT企業・サービス・言語の誕生日 ${total}件`, 600, 280, 34, {
-        anchor: "middle",
-        weight: 400,
-      }) +
+      text(
+        `Companies, services, languages and more, from ${countries} countries and regions`,
+        600,
+        280,
+        34,
+        {
+          anchor: "middle",
+          weight: 400,
+        },
+      ) +
       logoRow(picks, 350, 118, 22),
   )
 }
@@ -133,7 +153,7 @@ function born(year) {
   return page(
     text(`Born in ${year}`, 600, 110, 60, { anchor: "middle" }) +
       text(`${younger} / ${total}`, 600, 250, 150, { anchor: "middle" }) +
-      text(`are younger than you  ·  ${year}年生まれより年下`, 600, 312, 36, {
+      text(`IT services are younger than you`, 600, 312, 36, {
         anchor: "middle",
         weight: 400,
       }) +
@@ -158,7 +178,7 @@ function graveyardImg() {
     `<path d="M70 220 v-80 a70 70 0 0 1 140 0 v80 z" fill="#ddd" stroke="#000" stroke-width="5"/>` +
       text("R.I.P.", 140, 175, 30, { anchor: "middle" }) +
       text(`${dead.length} services that died`, 250, 150, 64) +
-      text(`サービス終了 ${dead.length}件  ·  how long each one lived`, 250, 210, 34, {
+      text(`and how long each one lived`, 250, 210, 34, {
         weight: 400,
       }) +
       logoRow(picks, 300, 130, 30, true) +
@@ -174,32 +194,34 @@ function graveyardImg() {
   )
 }
 
-const ERA_START = { 令和: 2018, 平成: 1988, 昭和: 1925, 大正: 1911, 明治: 1867 }
-function wareki(item) {
-  const era = item.type.find((t) => t in ERA_START)
-  if (!era) return ""
-  const n = Number(item.date.slice(0, 4)) - ERA_START[era]
-  // A year before the era began (Nokia, 1865, is tagged 明治) has no wareki.
-  if (n < 1) return ""
-  return `${era}${n === 1 ? "元" : n}年生まれ`
+const flagHref = (item) =>
+  `data:image/png;base64,${readFileSync(join(PUBLIC, "flag", `${item.nationality}.png`)).toString("base64")}`
+
+function country(item, y) {
+  return (
+    `<image href="${flagHref(item)}" x="510" y="${y - 32}" width="54" height="36" preserveAspectRatio="xMidYMid meet"/>` +
+    text(messages.en.filters.nationalities[countryOf(item)], 580, y, 36, {
+      weight: 400,
+      opacity: 0.8,
+    })
+  )
 }
 
 function card(item) {
   const life = lifespanYears(item)
   const nameSize = fontFor(item.name, 560, 76)
+  const died = { weight: 400, fill: "#8a3b63" }
   return page(
     frame(70, 110, 380, 380, "#fff", item.ended != null) +
       logo(item, 110, 150, 300, item.ended != null) +
-      text(item.name, 510, 210, nameSize) +
-      text(`Born ${item.date}`, 510, 290, 44, { weight: 400 }) +
+      text(item.name, 510, 200, nameSize) +
+      text(`Born ${item.date}`, 510, 270, 44, { weight: 400 }) +
       (item.ended
-        ? text(`R.I.P. ${item.ended}`, 510, 350, 44, { weight: 400, fill: "#8a3b63" }) +
-          text(`lived ${life} year${life === 1 ? "" : "s"}`, 510, 410, 36, {
-            weight: 400,
-            fill: "#8a3b63",
-          })
-        : text(wareki(item), 510, 350, 40, { weight: 400, opacity: 0.7 })) +
-      text("The Birth of Websites", 510, 480, 30, { opacity: 0.8 }),
+        ? text(`R.I.P. ${item.ended}`, 510, 328, 44, died) +
+          text(`lived ${life} year${life === 1 ? "" : "s"}`, 510, 380, 36, died) +
+          country(item, 434)
+        : country(item, 335)) +
+      text("The Birth of Websites", 510, 490, 30, { opacity: 0.8 }),
     item.ended ? "#fbf7f9" : "#fffdf5",
   )
 }
@@ -212,19 +234,30 @@ for (let y = MIN_BORN_YEAR; y <= MAX_BORN_YEAR; y++) jobs.set(`born/${y}`, () =>
 for (const item of items) jobs.set(`c/${slugify(item.name)}`, () => card(item))
 
 const only = process.argv.slice(2)
+const unknown = only.filter((path) => !jobs.has(path))
+if (unknown.length) {
+  console.error(`build-og: no such image: ${unknown.join(", ")}`)
+  process.exit(1)
+}
 const tmp = mkdtempSync(join(tmpdir(), "og-"))
-let n = 0
-try {
-  for (const [path, render] of jobs) {
-    if (only.length && !only.includes(path)) continue
-    const svg = join(tmp, "in.svg")
+const queue = [...jobs].filter(([path]) => !only.length || only.includes(path))
+const n = queue.length
+async function worker(id) {
+  for (let job = queue.shift(); job; job = queue.shift()) {
+    const [path, render] = job
+    const svg = join(tmp, `${id}.svg`)
+    const png = join(tmp, `${id}.png`)
     const out = join(OUT, `${path}.png`)
     mkdirSync(dirname(out), { recursive: true })
     writeFileSync(svg, render())
-    execFileSync("rsvg-convert", ["-w", String(W), "-h", String(H), svg, "-o", out])
-    execFileSync("magick", [out, "-strip", "-colors", "128", `PNG8:${out}`])
-    n++
+    await run("rsvg-convert", ["-w", String(W), "-h", String(H), svg, "-o", png])
+    await run("magick", [png, "-strip", "-colors", "128", `PNG8:${png}`])
+    copyFileSync(png, out)
   }
+}
+try {
+  const workers = Math.max(1, Math.min(6, availableParallelism() - 2))
+  await Promise.all(Array.from({ length: workers }, (_, id) => worker(id)))
 } finally {
   rmSync(tmp, { recursive: true, force: true })
 }
