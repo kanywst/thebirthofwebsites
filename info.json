@@ -4372,8 +4372,8 @@
     ],
     "img": "waze.svg",
     "nationality": "Israel",
-    "description": "運転者どうしで渋滞や事故、取り締まりの情報を知らせ合うカーナビアプリ。走行データから地図も作る。2013年に Google が買収した。",
-    "description_en": "A navigation app where drivers warn each other about jams, accidents and police. Its maps are also built from users' driving data. Google bought it in 2013."
+    "description": "運転者どうしで渋滞や事故、取り締まりの情報を知らせ合うカーナビアプリ。2006年に始まった地図作りの市民プロジェクト FreeMap Israel が前身で、2009年1月に Waze として公開された。2013年に Google が買収した。",
+    "description_en": "A navigation app where drivers warn each other about jams, accidents and police. It grew out of FreeMap Israel, a community mapping project from 2006, and launched as Waze in January 2009. Google bought it in 2013."
   },
   {
     "date": "2012-07",
