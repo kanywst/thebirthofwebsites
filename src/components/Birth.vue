@@ -103,6 +103,8 @@ watch(route, (r) => {
 const onPopState = () => {
   route.value = parseRoute(currentPath(), slugSet)
   if (route.value.kind === "graveyard") activeFilter.value = "All"
+  // The browser restores the old scroll position after popstate; go last.
+  requestAnimationFrame(() => requestAnimationFrame(rescroll))
 }
 
 // ---- Birth year
@@ -157,7 +159,12 @@ async function scrollToTarget(behavior: ScrollBehavior = "smooth") {
     keyword.value = ""
   }
   await nextTick()
-  document.getElementById(`card-${slug}`)?.scrollIntoView({ block: "start", behavior })
+  const el = document.getElementById(`card-${slug}`)
+  if (el == null) return
+  // The sticky header wraps on narrow screens, so its height varies.
+  const header = document.querySelector<HTMLElement>(".site-header")?.offsetHeight ?? 0
+  el.style.scrollMarginTop = `${header + 24}px`
+  el.scrollIntoView({ block: "start", behavior })
 }
 
 watch(targetSlug, () => scrollToTarget())
@@ -247,6 +254,9 @@ const filteredItems = computed(() => {
   if (onlyYounger.value && bornYear.value != null) list = list.filter(isYounger)
   return searchByKeyword(list, keyword.value)
 })
+
+// The graveyard replaces the filters, so no chip is active there, not even "All".
+const isActive = (filter: string) => !isGraveyard.value && activeFilter.value === filter
 
 function selectFilter(filter: string) {
   activeFilter.value = activeFilter.value === filter ? "All" : filter
@@ -357,8 +367,8 @@ watch(locale, (next) => {
             v-for="filter in TYPE_FILTERS"
             :key="filter"
             type="button"
-            :aria-pressed="activeFilter === filter"
-            :class="['filter-chip', { active: activeFilter === filter }]"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', { active: isActive(filter) }]"
             @click="selectFilter(filter)"
           >
             {{ $t(`filters.types.${filter}`) }}
@@ -386,6 +396,7 @@ watch(locale, (next) => {
         </div>
         <div
           v-if="countryFilters.length > 1"
+          :key="openRegion"
           class="filter-scroll"
           role="group"
           :aria-label="$t(`filters.regions.${openRegion}`)"
@@ -394,8 +405,8 @@ watch(locale, (next) => {
             v-for="filter in countryFilters"
             :key="filter"
             type="button"
-            :aria-pressed="activeFilter === filter"
-            :class="['filter-chip', 'chip-country', { active: activeFilter === filter }]"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', 'chip-country', { active: isActive(filter) }]"
             @click="selectCountry(filter)"
           >
             {{ $t(`filters.nationalities.${filter}`) }}
@@ -413,8 +424,8 @@ watch(locale, (next) => {
             v-for="filter in DECADES"
             :key="filter"
             type="button"
-            :aria-pressed="activeFilter === filter"
-            :class="['filter-chip', { active: activeFilter === filter }]"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', { active: isActive(filter) }]"
             @click="selectFilter(filter)"
           >
             {{ $t(`filters.decades.${filter}`) }}
@@ -432,8 +443,8 @@ watch(locale, (next) => {
             v-for="filter in ERA_FILTERS"
             :key="filter"
             type="button"
-            :aria-pressed="activeFilter === filter"
-            :class="['filter-chip', { active: activeFilter === filter }]"
+            :aria-pressed="isActive(filter)"
+            :class="['filter-chip', { active: isActive(filter) }]"
             @click="selectFilter(filter)"
           >
             {{ $t(`filters.eras.${filter}`) }}
@@ -658,6 +669,14 @@ watch(locale, (next) => {
   box-shadow: 2px 2px 0px var(--text-color);
 }
 
+@media (forced-colors: active) {
+  .filter-chip.active {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    color: HighlightText;
+  }
+}
+
 .filter-chip .count {
   font-size: 0.8em;
   margin-left: 4px;
@@ -769,17 +788,9 @@ watch(locale, (next) => {
 }
 
 .card.is-target {
-  scroll-margin-top: 130px;
   animation: target-pulse 1.2s ease 2;
   outline: 4px solid #f5a623;
   outline-offset: 4px;
-}
-
-/* The header stacks into three rows on narrow screens (see Header.vue). */
-@media (max-width: 600px) {
-  .card.is-target {
-    scroll-margin-top: 215px;
-  }
 }
 
 @keyframes target-pulse {
