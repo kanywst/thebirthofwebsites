@@ -184,7 +184,8 @@ export function ogFingerprints(items: readonly Item[]): Map<string, string> {
   const out = new Map<string, string>()
   const total = items.length
   const years = items.map((x) => yearOf(x.date))
-  out.set("site", `${total}|${Math.min(...years)}|${Math.max(...years)}`)
+  const countries = new Set(items.map((x) => x.nationality)).size
+  out.set("site", `${total}|${Math.min(...years)}|${Math.max(...years)}|${countries}`)
   const dead = graveyard(items)
   out.set(
     "graveyard",
