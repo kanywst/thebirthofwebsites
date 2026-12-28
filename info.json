@@ -893,7 +893,7 @@
     "type": [
       "IT",
       "アメリカ",
-      "昭和"
+      "平成"
     ],
     "img": "accenture.svg",
     "nationality": "United-States-of-America",
@@ -1287,7 +1287,7 @@
     ],
     "img": "livedoor.svg",
     "nationality": "Japan",
-    "description": "無料のインターネット接続として始まり、2002年に堀江貴文の会社エッジが事業を引き継いだ。ブログやニュースで伸びたが、2006年に証券取引法違反事件が起きた。ブログなどは LINE の運営会社に引き継がれた。",
+    "description": "無料のインターネット接続として始まり、2002年に堀江貴文の会社オン・ザ・エッヂが事業を引き継いだ。ブログやニュースで伸びたが、2006年に証券取引法違反事件が起きた。ブログなどは LINE の運営会社に引き継がれた。",
     "description_en": "A Japanese web portal that began as a free internet provider and was taken over in 2002 by entrepreneur Takafumi Horie's company. Blogs and news drove growth until a 2006 accounting fraud case that shook the Tokyo stock market. Its media later passed to the company behind LINE."
   },
   {
@@ -1526,7 +1526,7 @@
     "img": "excite.png",
     "nationality": "United-States-of-America",
     "description": "スタンフォード大学の学生6人が Architext として始めた検索ポータル。1990年代後半には Yahoo! と並ぶ人気だったが、2001年に親会社の Excite@Home が破綻した。米国のサイトは2026年8月に閉鎖され、日本のエキサイトは別会社として続く。",
-    "description_en": "A search portal begun as Architext by six Stanford students. It rivaled Yahoo! in the late 1990s, but parent Excite@Home went bankrupt in 2001. The US site closed in August 2026.",
+    "description_en": "A search portal begun as Architext by six Stanford students. It rivaled Yahoo! in the late 1990s, but parent Excite@Home went bankrupt in 2001. The US site closed in August 2026; a separate company still runs Excite in Japan.",
     "ended": "2026-08"
   },
   {
@@ -1724,7 +1724,7 @@
     ]
   },
   {
-    "date": "2010-09-29",
+    "date": "2011-09-29",
     "name": "Stripe",
     "type": [
       "IT",
@@ -2928,8 +2928,8 @@
     ],
     "img": "anthropic.svg",
     "nationality": "United-States-of-America",
-    "description": "OpenAIの元研究幹部であるダリオ・アモデイ、ダニエラ・アモデイ兄妹らによって設立されたAI安全性・研究企業。「Claude」シリーズを開発し、AIの憲法（Constitutional AI）などの概念で、安全性と有益性を重視したAI開発を推進している。2026年11月19日にNasdaqへ上場した（ティッカーANT）。調達額は約813億ドルで、史上最大級のIPOとなった。",
-    "description_en": "An AI safety and research company founded by former OpenAI executives Dario and Daniela Amodei. Developer of the \"Claude\" series, promoting helpful and harmless AI development through concepts like Constitutional AI. It listed on Nasdaq on November 19, 2026 under the ticker ANT, raising about $81 billion in one of the largest IPOs in history."
+    "description": "OpenAIの元研究幹部であるダリオ・アモデイ、ダニエラ・アモデイ兄妹らによって設立されたAI安全性・研究企業。「Claude」シリーズを開発し、AIの憲法（Constitutional AI）などの概念で、安全性と有益性を重視したAI開発を推進している。2026年11月19日にNasdaqへ上場した（ティッカーANT）。調達額は約813億ドルで、史上最大のIPOとなった。",
+    "description_en": "An AI safety and research company founded by former OpenAI executives Dario and Daniela Amodei. Developer of the \"Claude\" series, promoting helpful and harmless AI development through concepts like Constitutional AI. It listed on Nasdaq on November 19, 2026 under the ticker ANT, raising about $81 billion in the largest IPO in history."
   },
   {
     "date": "2005-10-07",
@@ -4096,21 +4096,21 @@
     ],
     "img": "jio.svg",
     "nationality": "India",
-    "description": "リライアンス財閥がインド全土で始めた4G専用の携帯電話網。開始から約半年、通話もデータも無料にして価格競争を起こし、何億人ものインド人をネットにつないだ。",
-    "description_en": "A 4G-only mobile network opened across India by the Reliance group. Calls and data were free for roughly the first six months, setting off a price war that brought hundreds of millions of Indians online."
+    "description": "リライアンス財閥がインド全土で始めた4G専用の携帯電話網。開始から約7か月、通話もデータも無料にして価格競争を起こし、何億人ものインド人をネットにつないだ。",
+    "description_en": "A 4G-only mobile network opened across India by the Reliance group. Calls and data were free for roughly the first seven months, setting off a price war that brought hundreds of millions of Indians online."
   },
   {
     "date": "1996",
     "name": "Zoho",
     "type": [
       "SaaS",
-      "インド",
+      "アメリカ",
       "平成"
     ],
     "img": "zoho.svg",
-    "nationality": "India",
-    "description": "シュリダール・ヴェンブらが AdventNet として始めたソフトウェア会社。外部の出資を受けずに育ち、メールから会計まで揃う業務ソフトをチェンナイから世界に売る。",
-    "description_en": "A software company begun as AdventNet by Sridhar Vembu and others. Grown without outside investors, it sells business software, from email to accounting, to the world from Chennai."
+    "nationality": "United-States-of-America",
+    "description": "シュリダール・ヴェンブらが米ニュージャージー州で AdventNet として始めたソフトウェア会社。外部の出資を受けずに育ち、今はメールから会計まで揃う業務ソフトをチェンナイから世界に売る。",
+    "description_en": "A software company begun in New Jersey as AdventNet by Sridhar Vembu and others. Grown without outside investors, it now sells business software, from email to accounting, to the world from Chennai."
   },
   {
     "date": "1986",
@@ -4187,7 +4187,7 @@
     ],
     "img": "flappybird.svg",
     "nationality": "Vietnam",
-    "description": "ハノイのドン・グエンが一人で作ったスマートフォンゲーム。鳥を土管の間に通すだけの難しさで世界中を夢中にさせたが、作者は人気の絶頂で自ら配信をやめた。",
+    "description": "ハノイのドン・グエンが一人で作ったスマートフォンゲーム。鳥を土管の間に通すだけなのにひどく難しく、世界中を夢中にさせたが、作者は人気の絶頂で自ら配信をやめた。",
     "description_en": "A phone game made by one man, Dong Nguyen of Hanoi. Steering a bird between pipes was maddeningly hard and hooked the world, but he pulled it from the stores at the height of its fame.",
     "ended": "2014-02-10"
   },
@@ -4242,7 +4242,7 @@
     "img": "huawei.svg",
     "nationality": "China",
     "description": "任正非が深圳で創業した通信機器メーカー。世界最大級の基地局メーカーになり、スマートフォンでも上位に入った。2019年からの米国の規制で、独自の OS と半導体に力を入れる。",
-    "description_en": "A telecom equipment maker founded in Shenzhen by Ren Zhengfei. It became one of the largest suppliers of mobile networks and a top phone brand. US restrictions from 2019 pushed it to build its own OS and chips."
+    "description_en": "A telecom equipment maker founded in Shenzhen by Ren Zhengfei. It became one of the largest suppliers of mobile networks and a top phone brand. US restrictions from 2019 pushed it to rely on its own OS and chips."
   },
   {
     "date": "2010-04-06",
@@ -4271,7 +4271,7 @@
     "description_en": "A drone maker founded in Shenzhen by Frank Wang. It put aerial filming within anyone's reach and came to dominate the consumer drone market."
   },
   {
-    "date": "2009-06-26",
+    "date": "2009-06",
     "name": "Bilibili",
     "type": [
       "video",
@@ -4424,11 +4424,11 @@
     ],
     "img": "jumia.png",
     "nationality": "Nigeria",
-    "description": "ラゴスで始まったアフリカの通販サイト。代金引換と自前の配送で、カードや住所の仕組みが整わない地域に広げた。2019年にニューヨーク証券取引所に上場した。",
-    "description_en": "An African online store that began in Lagos. With cash on delivery and its own couriers, it reached places where cards and street addresses are scarce. It listed on the New York Stock Exchange in 2019."
+    "description": "ラゴスで始まったアフリカの通販サイト。代金引換と地元の配送会社との連携で、カードや住所の仕組みが整わない地域に広げた。2019年にニューヨーク証券取引所に上場した。",
+    "description_en": "An African online store that began in Lagos. With cash on delivery and a network of local delivery partners, it reached places where cards and street addresses are scarce. It listed on the New York Stock Exchange in 2019."
   },
   {
-    "date": "2016-05",
+    "date": "2016",
     "name": "Flutterwave",
     "type": [
       "FinTech",
@@ -4437,8 +4437,8 @@
     ],
     "img": "flutterwave.png",
     "nationality": "Nigeria",
-    "description": "イイノルワ・アボイェジ、オルグベンガ・アグボーラらが始めた決済サービス。国ごとにばらばらなアフリカの決済手段を1つの窓口にまとめ、海外企業との取引もつないだ。",
-    "description_en": "A payments company started by Iyinoluwa Aboyeji, Olugbenga Agboola and others. It joined Africa's many separate payment methods behind one connection and linked them to companies abroad."
+    "description": "イイノルワ・アボイェジ、オルグベンガ・アグボーラらが始めた決済サービス。国ごとにばらばらなアフリカの決済手段を1つの窓口にまとめた。",
+    "description_en": "A payments company started by Iyinoluwa Aboyeji, Olugbenga Agboola and others. It joined Africa's many separate payment methods behind one connection."
   },
   {
     "date": "2008-01-09",
@@ -4662,8 +4662,8 @@
     ],
     "img": "tetris.svg",
     "nationality": "Russia",
-    "description": "ソ連の科学アカデミーの技術者アレクセイ・パジトノフが、仕事の合間に作ったパズルゲーム。フロッピーで国外に広まり、ゲームボーイで世界的なヒットになった。最初の版は1985年とする説もある。",
-    "description_en": "A puzzle game made by Alexey Pajitnov, an engineer at the Soviet Academy of Sciences, between his work tasks. It spread abroad on floppy disks and became a worldwide hit on the Game Boy. Some accounts date the first version to 1985."
+    "description": "ソ連の科学アカデミーの技術者アレクセイ・パジトノフが、仕事の合間に作ったパズルゲーム。フロッピーで国外に広まり、ゲームボーイで世界的なヒットになった。1984年は公式の年で、最初の版は1985年とする資料も多い。",
+    "description_en": "A puzzle game made by Alexey Pajitnov, an engineer at the Soviet Academy of Sciences, between his work tasks. It spread abroad on floppy disks and became a worldwide hit on the Game Boy. 1984 is the official year, but many accounts put the first version in 1985."
   },
   {
     "date": "1995",
@@ -4741,7 +4741,7 @@
     ],
     "img": "vlc.svg",
     "nationality": "France",
-    "description": "パリの工科学校エコール・サントラルの学生プロジェクトから生まれた動画プレーヤー。どんな形式も再生でき、広告もない。三角コーンのアイコンで知られ、ダウンロードは70億回を超えた。",
+    "description": "パリの工科学校エコール・サントラルの学生プロジェクトから生まれた動画プレーヤー。ほとんどの形式を再生でき、広告もない。三角コーンのアイコンで知られ、ダウンロードは70億回を超えた。",
     "description_en": "A video player born from a student project at École Centrale Paris. It plays almost any format, with no ads. Known for its traffic cone icon, it has been downloaded more than 7 billion times."
   },
   {
@@ -4755,8 +4755,8 @@
     ],
     "img": "protonmail.svg",
     "nationality": "Switzerland",
-    "description": "CERN で出会った科学者たちが始めた暗号化メール。運営者でも中身を読めない。スノーデン事件の翌年に公開され、最初の週末に約1万人が登録した。",
-    "description_en": "Encrypted email started by scientists who met at CERN; not even the company can read the messages. It opened the year after the Snowden leaks and drew about 10,000 sign-ups in its first weekend."
+    "description": "CERN で出会った科学者たちが始めた暗号化メール。保存されたメールは運営者でも読めない。スノーデン事件の翌年に公開され、最初の週末に約1万人が登録した。",
+    "description_en": "Encrypted email started by scientists who met at CERN; not even the company can read stored messages. It opened the year after the Snowden leaks and drew about 10,000 sign-ups in its first weekend."
   },
   {
     "date": "1997-06-26",
@@ -4783,7 +4783,7 @@
     "img": "gsm.svg",
     "nationality": "Multi-national",
     "description": "ヨーロッパ各国が共同で作ったデジタル携帯電話の規格。この日フィンランドの元首相が Nokia の電話で最初の公式通話をした。SIM カードと国境を越えた利用を広め、世界の携帯電話の標準になった。",
-    "description_en": "A digital mobile phone standard developed jointly across Europe. A former Finnish prime minister made the first official call on this day on a Nokia phone. It brought SIM cards and roaming, and became the standard for most of the world."
+    "description_en": "A digital mobile phone standard developed jointly across Europe. A former Finnish prime minister made the first official call on this day on a Nokia phone. It popularized SIM cards and roaming, and became the standard for most of the world."
   },
   {
     "date": "2001-12-17",
