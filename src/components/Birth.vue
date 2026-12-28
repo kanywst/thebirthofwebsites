@@ -102,6 +102,7 @@ watch(route, (r) => {
 
 const onPopState = () => {
   route.value = parseRoute(currentPath(), slugSet)
+  if (route.value.kind === "graveyard") activeFilter.value = "All"
 }
 
 // ---- Birth year
