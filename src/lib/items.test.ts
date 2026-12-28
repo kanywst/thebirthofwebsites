@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest"
+import { messages } from "../i18n"
 import {
   countByTag,
   DECADES,
@@ -187,5 +188,40 @@ describe("regions", () => {
   })
   test("no empty region", () => {
     expect(REGION_KEYS.filter((r) => filterByRegion(items, r).length === 0)).toEqual([])
+  })
+})
+
+describe("filters cover the data", () => {
+  test.each(Object.entries(messages))("%s labels match the filters", (_, { filters }) => {
+    expect(Object.keys(filters.regions).sort()).toEqual([...REGION_KEYS].sort())
+    expect(Object.keys(filters.nationalities).sort()).toEqual([...COUNTRIES].sort())
+    expect(Object.keys(filters.decades).sort()).toEqual([...DECADES].sort())
+    const known = [filters.types, filters.nationalities, filters.eras].flatMap(Object.keys)
+    expect(items.flatMap((x) => x.type).filter((t) => !known.includes(t))).toEqual([])
+  })
+  test("only cards from before 1950 fall back to pre1950", () => {
+    expect(items.filter((x) => decadeOf(x.date) === "pre1950" && x.date >= "1950")).toEqual([])
+  })
+  test("a region covers all of its countries", () => {
+    const africa = filterByRegion(items, "africa").map((x) => x.name)
+    expect(africa).toEqual(expect.arrayContaining(["M-Pesa", "Jumia", "Fawry", "Thawte"]))
+  })
+  test("era tags match the dates", () => {
+    // Year-only dates count as the era that covers the end of that year. Before Meiji there is no tag.
+    const starts = [
+      ["令和", "2019-05-01"],
+      ["平成", "1989-01-08"],
+      ["昭和", "1926-12-25"],
+      ["大正", "1912-07-30"],
+      ["明治", "1868-01-25"],
+    ] as const
+    const eraOf = (date: string) =>
+      starts.find(([, start]) => `${date}-12-31`.slice(0, 10) >= start)?.[0]
+    const eras = Object.keys(messages.en.filters.eras)
+    const wrong = items.filter((x) => {
+      const tags = x.type.filter((t) => eras.includes(t))
+      return tags.join() !== (eraOf(x.date) ?? "")
+    })
+    expect(wrong.map((x) => `${x.name} ${x.date}`)).toEqual([])
   })
 })
