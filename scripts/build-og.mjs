@@ -5,15 +5,24 @@
  *
  * Local only: needs `rsvg-convert` (librsvg) and `magick` (ImageMagick) on
  * PATH. The PNGs are committed, so CI and Pages never run this. Re-run it
- * after adding, renaming or re-dating cards; src/lib/share.test.ts fails
- * when an image is missing or public/og/manifest.json shows it was drawn
- * from different data.
+ * after adding, renaming, re-dating or ending a card, or changing its country
+ * or logo. src/lib/share.test.ts fails when an image is missing or
+ * public/og/manifest.json shows it was drawn from different data; it cannot
+ * see a logo file replaced under the same name.
  *
  *   node scripts/build-og.mjs            # everything
  *   node scripts/build-og.mjs c/google   # one image (path without .png)
  */
 import { execFile } from "node:child_process"
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs"
 import { availableParallelism, tmpdir } from "node:os"
 import { dirname, extname, join, resolve } from "node:path"
 import { promisify } from "node:util"
@@ -225,6 +234,11 @@ for (let y = MIN_BORN_YEAR; y <= MAX_BORN_YEAR; y++) jobs.set(`born/${y}`, () =>
 for (const item of items) jobs.set(`c/${slugify(item.name)}`, () => card(item))
 
 const only = process.argv.slice(2)
+const unknown = only.filter((path) => !jobs.has(path))
+if (unknown.length) {
+  console.error(`build-og: no such image: ${unknown.join(", ")}`)
+  process.exit(1)
+}
 const tmp = mkdtempSync(join(tmpdir(), "og-"))
 const queue = [...jobs].filter(([path]) => !only.length || only.includes(path))
 const n = queue.length
@@ -232,11 +246,13 @@ async function worker(id) {
   for (let job = queue.shift(); job; job = queue.shift()) {
     const [path, render] = job
     const svg = join(tmp, `${id}.svg`)
+    const png = join(tmp, `${id}.png`)
     const out = join(OUT, `${path}.png`)
     mkdirSync(dirname(out), { recursive: true })
     writeFileSync(svg, render())
-    await run("rsvg-convert", ["-w", String(W), "-h", String(H), svg, "-o", out])
-    await run("magick", [out, "-strip", "-colors", "128", `PNG8:${out}`])
+    await run("rsvg-convert", ["-w", String(W), "-h", String(H), svg, "-o", png])
+    await run("magick", [png, "-strip", "-colors", "128", `PNG8:${png}`])
+    copyFileSync(png, out)
   }
 }
 try {
