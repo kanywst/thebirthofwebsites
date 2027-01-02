@@ -1,4 +1,4 @@
-<img src="public/logo.svg" alt="" width="140">
+<img src="public/logo.svg" alt="" width="150" align="right">
 
 # The Birth of Websites
 
